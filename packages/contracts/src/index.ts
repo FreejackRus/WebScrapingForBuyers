@@ -342,6 +342,8 @@ export interface WatchItem {
 
 // --- Reliability (package D): source canaries and the weekly search-quality score. ---
 
+export type SourceCheckOutcome = "live" | "cached" | "fallback" | "rate_limited" | "paused" | "empty" | "timeout" | "error" | "unknown";
+
 export interface SourceCheck {
   source: string;
   ok: boolean;
@@ -349,6 +351,7 @@ export interface SourceCheck {
   ms: number;
   checkedAt: string;
   error?: string;
+  outcome?: SourceCheckOutcome;
 }
 
 export interface SourceHealth {
@@ -358,6 +361,7 @@ export interface SourceHealth {
   lastSuccessAt?: string;
   consecutiveFailures: number;
   history: SourceCheck[];
+  outcomeCounts?: Partial<Record<SourceCheckOutcome, number>>;
 }
 
 /** Live share of model explanations that passed the fact check, since the analysis service started. */

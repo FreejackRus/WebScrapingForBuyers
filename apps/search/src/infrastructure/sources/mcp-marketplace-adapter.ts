@@ -700,13 +700,16 @@ export function marketplaceSearchQueries(product: Product, kind: MarketplaceKind
   const brandModel = collapseWs([brand, product.model].filter(Boolean).join(" "));
   const mpnBrandModel = collapseWs([product.mpn, brand, product.model].filter(Boolean).join(" "));
   const mpn = collapseWs(product.mpn);
+  const repeatedArticle = mpn.toLowerCase() === collapseWs(product.model).toLowerCase();
   const preferTitle = kind === "citilink" || kind === "wb" || kind === "avito";
   // WB/Avito: never lead with Pale Grey MPN. Title, then brand+model.
   const ordered = preferTitle
     ? kind === "citilink"
-      ? [name, brandModel, ...(mpn.toLowerCase() === collapseWs(product.model).toLowerCase() ? [] : [mpnBrandModel]), mpn]
+      ? [name, brandModel, ...(repeatedArticle ? [] : [mpnBrandModel]), mpn]
       : [name, brandModel]
-    : [mpnBrandModel, name, brandModel];
+    : kind === "aliexpress" && repeatedArticle
+      ? [name, brandModel]
+      : [mpnBrandModel, name, brandModel];
   const seen = new Set<string>();
   const queries: string[] = [];
   for (const query of ordered) {

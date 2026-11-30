@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
-import { hasCurrentOfferData, type SourceCheck, type SourceHealth, type SourceHealthReport } from "@peremena/contracts";
+import { hasCurrentOfferData, type SourceCheck, type SourceCheckOutcome, type SourceHealth, type SourceHealthReport } from "@peremena/contracts";
 
 import type { SourceAdapter } from "../domain/source-adapter.js";
 import { productFromQuery } from "../domain/product-from-query.js";
@@ -30,11 +30,17 @@ export function summarizeSource(source: string, checks: SourceCheck[]): SourceHe
   for (let i = checks.length - 1; i >= 0 && !checks[i]!.ok; i -= 1) consecutiveFailures += 1;
   const lastSuccess = [...checks].reverse().find((check) => check.ok);
   const last = checks.at(-1);
+  const outcomeCounts: NonNullable<SourceHealth["outcomeCounts"]> = {};
+  for (const check of checks) {
+    const outcome = check.outcome ?? (check.ok ? "live" : "unknown");
+    outcomeCounts[outcome] = (outcomeCounts[outcome] ?? 0) + 1;
+  }
   return {
     source,
     canary: canaryFor(source),
     consecutiveFailures,
     history: checks,
+    outcomeCounts,
     ...(last ? { last } : {}),
     ...(lastSuccess ? { lastSuccessAt: lastSuccess.checkedAt } : {}),
   };
@@ -135,7 +141,14 @@ export class SourceMonitor {
   }
 }
 
-/** Calls the adapter directly (no SearchService, no cache) so the check sees the live source. */
+function checkErrorOutcome(message: string): SourceCheckOutcome {
+  if (/пауза после|автоматическая проверка при следующем поиске|проверка доступности уже выполняется/iu.test(message)) return "paused";
+  if (/\b429\b|лимит запросов|rate[- ]limit/iu.test(message)) return "rate_limited";
+  if (/нет ответа за|timeout|timed\s*out|aborted/iu.test(message)) return "timeout";
+  return "error";
+}
+
+/** Calls the adapter directly. It may still return its own cached or fallback offers. */
 export async function probe(source: SourceAdapter, timeoutMs: number, now: () => number = Date.now): Promise<SourceCheck> {
   const started = now();
   const controller = new AbortController();
@@ -150,23 +163,37 @@ export async function probe(source: SourceAdapter, timeoutMs: number, now: () =>
         }, timeoutMs);
       }),
     ]);
-    const rows = offers.filter((offer) => !offer.demo && hasCurrentOfferData(offer)).length;
+    const realOffers = offers.filter((offer) => !offer.demo);
+    const rows = realOffers.filter(hasCurrentOfferData).length;
+    const outcome = rows > 0 ? "live"
+      : realOffers.some((offer) => offer.freshness === "fallback") ? "fallback"
+      : realOffers.some((offer) => offer.freshness === "cached") ? "cached"
+      : offers.length > 0 ? "unknown" : "empty";
+    const notes = {
+      fallback: "Архивный ответ после сбоя, живой результат не подтверждён",
+      cached: "Свежий кеш, нового ответа магазина нет",
+      unknown: "Свежесть ответа не подтверждена",
+      empty: "Пустой ответ на контрольный запрос",
+    };
     return {
       source: source.name,
       ok: rows > 0,
       rows,
       ms: now() - started,
       checkedAt: new Date(now()).toISOString(),
-      ...(rows === 0 ? { error: offers.length ? "Ответ из кеша, живой результат не подтверждён" : "Пустой ответ на контрольный запрос" } : {}),
+      outcome,
+      ...(outcome !== "live" ? { error: notes[outcome] } : {}),
     };
   } catch (error) {
+    const message = error instanceof Error ? error.message : String(error);
     return {
       source: source.name,
       ok: false,
       rows: 0,
       ms: now() - started,
       checkedAt: new Date(now()).toISOString(),
-      error: (error instanceof Error ? error.message : String(error)).slice(0, 300),
+      outcome: checkErrorOutcome(message),
+      error: message.slice(0, 300),
     };
   } finally {
     if (timer) clearTimeout(timer);

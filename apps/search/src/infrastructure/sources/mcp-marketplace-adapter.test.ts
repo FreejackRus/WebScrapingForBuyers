@@ -1486,3 +1486,17 @@ it("does not add a Citilink variant that repeats the same exact article", () => 
   const p: Product = { ...product, name: "Kyocera 302N494021", brand: "Kyocera", model: "302N494021", mpn: "302n494021" };
   expect(marketplaceSearchQueries(p, "citilink")).toEqual(["Kyocera 302N494021", "302n494021"]);
 });
+
+
+it("avoids a redundant AliExpress formulation without consuming the clean-article retry", async () => {
+  const p: Product = { ...product, name: "Kyocera 302N494021", brand: "Kyocera", model: "302N494021", mpn: "302N494021" };
+  const callTool = vi.fn<MarketplaceToolCaller["callTool"]>().mockResolvedValue({ items: [] });
+  const ali = new McpMarketplaceAdapter({ callTool }, { name: "AliExpress", kind: "aliexpress", tool: "aliexpress_search", host: "aliexpress.ru" });
+  await ali.search(p);
+  expect(callTool.mock.calls.map(([, args]) => args.query)).toEqual(["Kyocera 302N494021", "302N494021"]);
+});
+
+it("keeps a numeric AliExpress article as a query when no dedicated retry applies", () => {
+  const p: Product = { ...product, name: "картридж 12345678", brand: "—", model: "12345678", mpn: "12345678" };
+  expect(marketplaceSearchQueries(p, "aliexpress")).toEqual(["картридж 12345678", "12345678"]);
+});

@@ -34,12 +34,36 @@ describe("source monitor", () => {
     expect(timedOut.error).toMatch(/Нет ответа/);
   });
 
-  it("does not report a cached or fallback response as a live result", async () => {
-    const source: SourceAdapter = {
-      name: "Ситилинк",
-      search: async () => [{ freshness: "cached" }, { freshness: "fallback" }] as Offer[],
-    };
-    expect(await probe(source, 1000)).toMatchObject({ ok: false, rows: 0, error: "Ответ из кеша, живой результат не подтверждён" });
+  it.each([
+    { freshness: "cached", outcome: "cached" },
+    { freshness: "fallback", outcome: "fallback" },
+    { freshness: "collected", outcome: "live" },
+    { freshness: "unknown", outcome: "unknown" },
+  ] as const)("reports $freshness as $outcome", async ({ freshness, outcome }) => {
+    const source: SourceAdapter = { name: "Ситилинк", search: async () => [{ freshness }] as Offer[] };
+    const live = outcome === "live";
+    expect(await probe(source, 1000)).toMatchObject({ outcome, ok: live, rows: Number(live) });
+  });
+
+  it.each([
+    ["офисный агент ответил 502 — citilink HTTP 429", "rate_limited"],
+    ["citilink: пауза после HTTP 429", "paused"],
+    ["Ситилинк: источник временно недоступен; автоматическая проверка при следующем поиске.", "paused"],
+    ["ECONNREFUSED", "error"],
+  ] as const)("distinguishes %s from other errors", async (message, outcome) => {
+    const source: SourceAdapter = { name: "Ситилинк", search: async () => { throw new Error(message); } };
+    expect(await probe(source, 1000)).toMatchObject({ outcome, ok: false });
+  });
+
+  it("counts new outcomes and leaves old ambiguous cache observations unknown", () => {
+    const report = summarizeSource("Ситилинк", [
+      check(true, "t1"),
+      { ...check(false, "t2"), error: "Ответ из кеша, живой результат не подтверждён" },
+      { ...check(false, "t3"), outcome: "cached" },
+      { ...check(false, "t4"), outcome: "fallback" },
+      { ...check(false, "t5"), outcome: "paused" },
+    ]);
+    expect(report.outcomeCounts).toEqual({ live: 1, unknown: 1, cached: 1, fallback: 1, paused: 1 });
   });
 
   it("runs canaries sequentially, keeps 24 checks and persists them", async () => {
