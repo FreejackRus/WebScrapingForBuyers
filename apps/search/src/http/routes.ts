@@ -26,7 +26,8 @@ function isDirectLookup(query: string, product: Product): boolean {
   const text = query.trim().toLowerCase();
   if (text === product.mpn.toLowerCase() && /[a-z]/u.test(text)) return true;
   const model = text.replace(/^процессор\s+|\s+процессор$/gu, "");
-  return product.category === "Процессоры" && /\d/u.test(model) && model === product.model.toLowerCase();
+  return product.category === "Процессоры" && /^[a-z0-9-]+$/u.test(model)
+    && /\d/u.test(model) && model === product.model.toLowerCase();
 }
 
 export const searchRoutes: FastifyPluginAsync<{
