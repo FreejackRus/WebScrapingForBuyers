@@ -1,4 +1,4 @@
-import type { SearchSourcesResponse } from "@peremena/contracts";
+import type { Product, SearchSourcesResponse } from "@peremena/contracts";
 import type { FastifyPluginAsync } from "fastify";
 
 import { exportSearch } from "../application/export-service.js";
@@ -21,6 +21,13 @@ const queryBodySchema = {
     query: { type: "string", minLength: 2, maxLength: 300 },
   },
 } as const;
+
+function isDirectLookup(query: string, product: Product): boolean {
+  const text = query.trim().toLowerCase();
+  if (text === product.mpn.toLowerCase() && /[a-z]/u.test(text)) return true;
+  const model = text.replace(/^процессор\s+|\s+процессор$/gu, "");
+  return product.category === "Процессоры" && /\d/u.test(model) && model === product.model.toLowerCase();
+}
 
 export const searchRoutes: FastifyPluginAsync<{
   searchService: SearchService;
@@ -86,14 +93,16 @@ export const searchRoutes: FastifyPluginAsync<{
       const wildcard = chosen ? undefined : parseWildcardArticle(request.body.query);
       let product = wildcard
         ? productForWildcard(productFromQuery(wildcard.sourceQuery, "query"), wildcard)
-        : chosen ??
-          (payload ? productFromQuery(payload.name, "query") : undefined) ??
-          (await suggestLiveProducts(request.body.query, 1))[0] ??
-          productFromQuery(request.body.query, "query");
-      // A product the buyer typed (not picked from suggestions): let the local AI read a long or unclear request.
-      if (!chosen && !wildcard && needsUnderstanding(request.body.query, product)) {
-        const understanding = await fetchUnderstanding(request.body.query);
-        if (understanding) product = mergeUnderstanding(product, understanding, request.body.query);
+        : chosen;
+      if (!product) {
+        const typed = productFromQuery(payload?.name ?? request.body.query, "query");
+        const direct = isDirectLookup(request.body.query, typed) && classifyQuery(typed) === "ok";
+        product = direct || payload ? typed : (await suggestLiveProducts(request.body.query, 1))[0] ?? typed;
+        // Let the local AI read a long or unclear request.
+        if (!direct && needsUnderstanding(request.body.query, product)) {
+          const understanding = await fetchUnderstanding(request.body.query);
+          if (understanding) product = mergeUnderstanding(product, understanding, request.body.query);
+        }
       }
       // The typed query is what lands in the history, so it is judged as well as the chosen product.
       if (classifyQuery(product) !== "ok" || isExplicitlyNonIt(request.body.query)) {
