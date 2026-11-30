@@ -154,6 +154,28 @@ describe("search", () => {
     expect(response.json().query).toBe(query);
   });
 
+  it.each([
+    ["302N494021", "302N494021"],
+    ["302K994020", "302K994020"],
+    ["12400F", "12400F"],
+    ["i5-12400F", "i5-12400F"],
+    ["процессор 12400F", "12400F"],
+  ])("starts an exact lookup for %s without network enrichment", async (query, model) => {
+    const fetchSpy = vi.fn(async () => new Response("{}", { status: 503 }));
+    vi.stubGlobal("fetch", fetchSpy);
+    const app = buildSearchApp({ sources: [new TestSource()] });
+    apps.push(app);
+    for (const payload of [
+      { query },
+      { query, product: { ...productPayload(query), characteristics: { источник: "typed" } } },
+    ]) {
+      const response = await app.inject({ method: "POST", url: "/searches", payload });
+      expect(response.statusCode).toBe(201);
+      expect(response.json()).toMatchObject({ query, product: { model, characteristics: { источник: "query" } } });
+    }
+    expect(fetchSpy).not.toHaveBeenCalled();
+  });
+
   it("collects offers", async () => {
     const app = buildSearchApp({ sources: [new TestSource()] });
     apps.push(app);
