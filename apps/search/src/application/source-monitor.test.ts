@@ -130,4 +130,32 @@ describe("source monitor", () => {
     const reloaded = await new SourceMonitor(() => [source], { file }).report();
     expect(reloaded.sources[0]?.history).toHaveLength(24);
   });
+
+  it("persists a completed check while the next source is still running", async () => {
+    const file = join(await mkdtemp(join(tmpdir(), "monitor-")), "m.json");
+    let startSecond!: () => void;
+    let finishSecond!: () => void;
+    const secondStarted = new Promise<void>((resolve) => { startSecond = resolve; });
+    const secondFinished = new Promise<void>((resolve) => { finishSecond = resolve; });
+    const sources: SourceAdapter[] = [
+      { name: "First", search: async () => [] },
+      { name: "Second", search: async () => {
+        startSecond();
+        await secondFinished;
+        return [];
+      } },
+    ];
+    const createMonitor = () => new SourceMonitor(() => sources, { file, pauseMs: 0 });
+    const round = createMonitor().runOnce();
+    try {
+      await secondStarted;
+      const reloaded = await createMonitor().report();
+      expect(reloaded.sources.map((source) => source.history.length)).toEqual([1, 0]);
+    } finally {
+      finishSecond();
+      await round;
+    }
+    const reloaded = await createMonitor().report();
+    expect(reloaded.sources.map((source) => source.history.length)).toEqual([1, 1]);
+  });
 });
