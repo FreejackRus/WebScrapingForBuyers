@@ -1,4 +1,4 @@
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rename, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
 import { hasCurrentOfferData, type SourceCheck, type SourceCheckOutcome, type SourceHealth, type SourceHealthReport } from "@peremena/contracts";
@@ -119,8 +119,8 @@ export class SourceMonitor {
       const check = await probe(source, this.options.timeoutMs ?? 60_000, now);
       const history = [...(this.checks.get(source.name) ?? []), check].slice(-HISTORY_PER_SOURCE);
       this.checks.set(source.name, history);
+      await this.save();
     }
-    await this.save();
   }
 
   private async load(): Promise<void> {
@@ -139,7 +139,9 @@ export class SourceMonitor {
     if (!this.options.file) return;
     try {
       await mkdir(dirname(this.options.file), { recursive: true });
-      await writeFile(this.options.file, JSON.stringify(Object.fromEntries(this.checks)));
+      const temporaryFile = `${this.options.file}.tmp`;
+      await writeFile(temporaryFile, JSON.stringify(Object.fromEntries(this.checks)), "utf8");
+      await rename(temporaryFile, this.options.file);
     } catch {
       // Monitoring must never take the search service down.
     }
