@@ -88,20 +88,25 @@ export class SourceMonitor {
     return this.running;
   }
 
-  /** Every `minutes` (0 disables), first round after `firstDelayMs`. */
+  /** Replaces the schedule. Zero disables it; the first round waits `firstDelayMs`. */
   schedule(minutes: number, firstDelayMs = 120_000): void {
+    this.stop();
     if (!(minutes > 0)) return;
     const tick = (delay: number) => {
-      this.timer = setTimeout(() => {
-        void this.runOnce().finally(() => tick(minutes * 60_000));
+      const timer = setTimeout(() => {
+        void this.runOnce().finally(() => {
+          if (this.timer === timer) tick(minutes * 60_000);
+        });
       }, delay);
-      this.timer.unref?.();
+      this.timer = timer;
+      timer.unref?.();
     };
     tick(firstDelayMs);
   }
 
   stop(): void {
-    if (this.timer) clearTimeout(this.timer);
+    clearTimeout(this.timer);
+    this.timer = undefined;
   }
 
   private async round(): Promise<void> {
