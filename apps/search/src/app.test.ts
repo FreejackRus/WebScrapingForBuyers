@@ -176,6 +176,20 @@ describe("search", () => {
     expect(fetchSpy).not.toHaveBeenCalled();
   });
 
+  it("still consults suggestions for a processor request with multiple models", async () => {
+    const fetchSpy = vi.fn(async () => new Response("{}", { status: 503 }));
+    vi.stubGlobal("fetch", fetchSpy);
+    const app = buildSearchApp({ sources: [new TestSource()] });
+    apps.push(app);
+    const response = await app.inject({
+      method: "POST",
+      url: "/searches",
+      payload: { query: "процессор 12400F или 13400F" },
+    });
+    expect(response.statusCode).toBe(201);
+    expect(fetchSpy).toHaveBeenCalled();
+  });
+
   it("collects offers", async () => {
     const app = buildSearchApp({ sources: [new TestSource()] });
     apps.push(app);
