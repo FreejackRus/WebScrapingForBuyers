@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import type { Offer, SourceCheck } from "@peremena/contracts";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 
 import type { SourceAdapter } from "../domain/source-adapter.js";
 import { canaryFor, DEFAULT_CANARY, probe, SourceMonitor, sourceAlerts, summarizeSource } from "./source-monitor.js";
@@ -64,6 +64,49 @@ describe("source monitor", () => {
       { ...check(false, "t5"), outcome: "paused" },
     ]);
     expect(report.outcomeCounts).toEqual({ live: 1, unknown: 1, cached: 1, fallback: 1, paused: 1 });
+  });
+
+  it("does not schedule another round when stopped during a check", async () => {
+    vi.useFakeTimers();
+    const search = vi.fn(async () => {
+      await new Promise((resolve) => setTimeout(resolve, 5));
+      return [];
+    });
+    const monitor = new SourceMonitor(() => [{ name: "Test", search }]);
+    try {
+      monitor.schedule(1, 10);
+      await vi.advanceTimersByTimeAsync(10);
+      expect(search).toHaveBeenCalledTimes(1);
+      monitor.stop();
+      await vi.advanceTimersByTimeAsync(60_020);
+      expect(search).toHaveBeenCalledTimes(1);
+      expect((await monitor.report()).sources[0]?.history).toHaveLength(1);
+    } finally {
+      monitor.stop();
+      vi.useRealTimers();
+    }
+  });
+
+  it("replaces the existing schedule and disables it when the interval is zero", async () => {
+    vi.useFakeTimers();
+    const search = vi.fn(async () => []);
+    const monitor = new SourceMonitor(() => [{ name: "Test", search }]);
+    try {
+      monitor.schedule(1, 10);
+      monitor.schedule(2, 20);
+      await vi.advanceTimersByTimeAsync(10);
+      expect(search).not.toHaveBeenCalled();
+      await vi.advanceTimersByTimeAsync(10);
+      expect(search).toHaveBeenCalledTimes(1);
+      await vi.advanceTimersByTimeAsync(120_000);
+      expect(search).toHaveBeenCalledTimes(2);
+      monitor.schedule(0);
+      await vi.advanceTimersByTimeAsync(120_000);
+      expect(search).toHaveBeenCalledTimes(2);
+    } finally {
+      monitor.stop();
+      vi.useRealTimers();
+    }
   });
 
   it("runs canaries sequentially, keeps 24 checks and persists them", async () => {
