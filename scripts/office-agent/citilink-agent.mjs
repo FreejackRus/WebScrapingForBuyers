@@ -8,7 +8,7 @@
  * relevance checks, ranking and everything else.
  *
  *   GET /health                      → { ok, browser, cached, lastError, pausedUntil? }
- *   GET /citilink/search?q=…&limit=  → { query, fetchedAt, stale?, items: [{ id, title, url, price, clubPrice?, inStock }] }
+ *   GET /citilink/search?q=…&limit=  → { query, fetchedAt, stale?, confirmedEmpty?, items: [{ id, title, url, price, clubPrice?, inStock }] }
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { createServer } from "node:http";
@@ -84,9 +84,17 @@ async function searchCitilink(query, limit) {
       // A search with no results renders a message instead of tiles.
       page.waitForSelector("text=/ничего не найдено|не нашлось/i", { timeout: 20_000 }).then(() => false),
     ]).catch(() => { throw new Error("citilink: no result tiles (layout changed or challenge)"); });
-    if (!found) return [];
+    if (!found) {
+      // A phrase anywhere on the page is enough to stop waiting, but not enough to skip the reserve route.
+      const state = await page.$$eval(`${filled}, main h1, main h2, main h3, main p, main [role="heading"]`, (elements) => ({
+        hasTiles: elements.some((element) => Boolean(element.getAttribute("data-meta-product-id"))),
+        emptyMessage: elements.some((element) =>
+          /^по (?:вашему )?запросу(?:\s+.+)?\s+ничего не (?:найдено|нашлось)[.!]?$/iu.test(element.textContent?.trim() ?? "")),
+      }));
+      if (!state.hasTiles) return { items: [], confirmedEmpty: status === 200 && state.emptyMessage };
+    }
     await page.waitForTimeout(800);
-    return await page.$$eval(filled, (tiles, max) => tiles.slice(0, max).flatMap((tile) => {
+    const items = await page.$$eval(filled, (tiles, max) => tiles.slice(0, max).flatMap((tile) => {
       const link = tile.querySelector("a[data-meta-name='Snippet__title']") ?? tile.querySelector("a[href*='/product/']");
       const priceNode = tile.querySelector("[data-meta-price]");
       const price = Number(priceNode?.getAttribute("data-meta-price"));
@@ -105,6 +113,7 @@ async function searchCitilink(query, limit) {
         inStock,
       }];
     }), limit);
+    return { items };
   } finally {
     await page.close().catch(() => undefined);
   }
@@ -124,8 +133,8 @@ function run(query, limit) {
       if (stale) return stale;
       throw new Error("citilink: пауза после HTTP 429");
     }
-    const items = await searchCitilink(query, limit);
-    const value = { query, fetchedAt: new Date().toISOString(), items };
+    const result = await searchCitilink(query, limit);
+    const value = { query, fetchedAt: new Date().toISOString(), ...result };
     cache.set(key, { at: Date.now(), value });
     if (cache.size > 300) cache.delete(cache.keys().next().value);
     saveCache();

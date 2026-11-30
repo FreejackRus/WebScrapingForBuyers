@@ -1,6 +1,6 @@
 import type { Offer, Product } from "@peremena/contracts";
 
-import type { SourceAdapter } from "../../domain/source-adapter.js";
+import { isConfirmedEmpty, rawFoundOf, type SourceAdapter } from "../../domain/source-adapter.js";
 import { BlockedSourceCooldownAdapter } from "./blocked-source-cooldown-adapter.js";
 import {
   isAntibotTransportError,
@@ -29,10 +29,15 @@ export class FallbackSourceAdapter implements SourceAdapter {
 
   async search(product: Product, signal?: AbortSignal, query?: string): Promise<Offer[]> {
     const errors: string[] = [];
-    for (const adapter of this.adapters) {
+    let bestEmpty: Offer[] = [];
+    for (const [index, adapter] of this.adapters.entries()) {
+      signal?.throwIfAborted();
       try {
         const offers = await adapter.search(product, signal, query);
-        if (offers.length > 0) return offers;
+        if (offers.length > 0 || isConfirmedEmpty(offers)) return offers;
+        const found = rawFoundOf(offers);
+        if (this.name === "Ситилинк" && index === this.adapters.length - 1 && found > 0) return offers;
+        if (found > rawFoundOf(bestEmpty)) bestEmpty = offers;
         // Live empty MCP is not a second catalog hit. After a stale
         // search-goods miss we already threw, so this path is live-empty.
         if (this.name === "Wildberries" && errors.length === 0) return [];
@@ -54,7 +59,7 @@ export class FallbackSourceAdapter implements SourceAdapter {
       }
     }
     if (errors.length > 0) throw new Error(presentChainedSourceErrors(this.name, errors));
-    return [];
+    return bestEmpty;
   }
 }
 

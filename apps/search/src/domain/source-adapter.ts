@@ -11,6 +11,16 @@ export interface SourceAdapter {
 }
 
 const RAW_FOUND = Symbol("rawFound");
+const CONFIRMED_EMPTY = Symbol("confirmedEmpty");
+
+/** The source explicitly confirmed an empty catalog result for this query. */
+export function confirmedEmptyOffers(): Offer[] {
+  return Object.defineProperty([], CONFIRMED_EMPTY, { value: true });
+}
+
+export function isConfirmedEmpty(offers: Offer[]): boolean {
+  return (offers as Offer[] & { [CONFIRMED_EMPTY]?: true })[CONFIRMED_EMPTY] === true;
+}
 
 /**
  * Lets an adapter that drops rows itself (marketplace relevance) say how many the source

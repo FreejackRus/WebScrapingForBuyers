@@ -55,7 +55,7 @@ const VERIFY_CARD_TIMEOUT_MS = 12_000;
 
 /** One slow or hung source must not keep a whole search in "running" forever. */
 export const DEFAULT_SOURCE_TIMEOUT_MS = 120_000;
-const AVITO_SOURCE_TIMEOUT_MS = 40_000;
+const SOURCE_TIMEOUT_LIMIT_MS = new Map([["Авито", 40_000], ["Ситилинк", 60_000]]);
 
 function withDeadline<T>(work: Promise<T>, ms: number, label: string): Promise<T> {
   let timer: NodeJS.Timeout | undefined;
@@ -208,7 +208,7 @@ export class SearchService {
     await Promise.allSettled(
       sources.map(async (source) => {
         const started = performance.now();
-        const timeoutMs = source.name === "Авито" ? Math.min(this.sourceTimeoutMs, AVITO_SOURCE_TIMEOUT_MS) : this.sourceTimeoutMs;
+        const timeoutMs = Math.min(this.sourceTimeoutMs, SOURCE_TIMEOUT_LIMIT_MS.get(source.name) ?? this.sourceTimeoutMs);
         const finishSource = (state: SourceState) => {
           console.info(JSON.stringify({
             msg: "source_result", searchId: id, source: source.name, outcome: state.outcome,

@@ -2,7 +2,7 @@ import { createHash } from "node:crypto";
 
 import type { MatchKind, Offer, Product } from "@peremena/contracts";
 
-import { OFFERS_PER_SOURCE, type SourceAdapter } from "../../domain/source-adapter.js";
+import { confirmedEmptyOffers, OFFERS_PER_SOURCE, type SourceAdapter, withRawFound } from "../../domain/source-adapter.js";
 import { assessMarketplaceOfferRelevance, marketplaceSearchQueries, preferRelevantOffers } from "./mcp-marketplace-adapter.js";
 
 /**
@@ -78,14 +78,26 @@ export class CitilinkAgentAdapter implements SourceAdapter {
     } catch (error) {
       throw new Error(`Ситилинк: офисный агент недоступен (${error instanceof Error ? error.message : String(error)})`);
     }
-    const body = (await response.json().catch(() => ({}))) as { items?: CitilinkAgentItem[]; fetchedAt?: string; cached?: boolean; stale?: boolean; error?: string };
-    if (!response.ok) throw new Error(`Ситилинк: офисный агент ответил ${response.status}${body.error ? ` — ${body.error}` : ""}`);
+    const body = (await response.json().catch(() => null)) as {
+      items?: CitilinkAgentItem[];
+      fetchedAt?: string;
+      cached?: boolean;
+      stale?: boolean;
+      confirmedEmpty?: boolean;
+      error?: string;
+    } | null;
+    if (!response.ok) throw new Error(`Ситилинк: офисный агент ответил ${response.status}${body?.error ? ` — ${body.error}` : ""}`);
+    if (!Array.isArray(body?.items)) throw new Error("Ситилинк: некорректный ответ офисного агента.");
+    if (body.items.length === 0 && body.confirmedEmpty === true && !body.cached && !body.stale) {
+      return confirmedEmptyOffers();
+    }
     const fetchedAt = body.fetchedAt ?? new Date().toISOString();
-    return (body.items ?? [])
+    const offers = body.items
       .flatMap((item) => toCitilinkOffer(item, product, fetchedAt) ?? [])
       .map((offer): Offer => body.stale ? { ...offer, freshness: "fallback" } : body.cached ? { ...offer, freshness: "cached" } : offer)
       .sort(preferRelevantOffers)
       .slice(0, OFFERS_PER_SOURCE);
+    return withRawFound(offers, body.items.length);
   }
 }
 

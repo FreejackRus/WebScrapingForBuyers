@@ -1059,6 +1059,23 @@ describe("McpMarketplaceAdapter", () => {
     });
   });
 
+  it("keeps the first Citilink card if another card exceeds the source deadline", async () => {
+    const stop = new AbortController();
+    const cardUrl = citilinkGraphite.url;
+    const callTool = vi.fn<MarketplaceToolCaller["callTool"]>(async (name, args) => {
+      if (name === "citilink_search") return {
+        items: [cardUrl, `${cardUrl}?variant=2`, `${cardUrl}?variant=3`].map((url) => ({ url })),
+      };
+      if (args.product_url === cardUrl) return citilinkGraphite;
+      setTimeout(() => stop.abort(), 0);
+      return new Promise(() => undefined);
+    });
+    const offers = await citilinkAdapter(callTool).search(paleGrey, stop.signal);
+    expect(offers).toHaveLength(1);
+    expect(offers[0]?.url).toBe(cardUrl);
+    expect(callTool.mock.calls.filter(([name]) => name === "citilink_card")).toHaveLength(2);
+  }, 500);
+
   it("drops brand-only WB mice and hobby/feed sellers for MX Master 3S", async () => {
     const callTool = vi.fn<MarketplaceToolCaller["callTool"]>(async () => ({
       items: [
@@ -1462,4 +1479,10 @@ describe("plain article retry", () => {
     await expect(ali(blocked).search(target)).rejects.toThrow();
     expect(blocked).toHaveBeenCalledTimes(1);
   });
+});
+
+
+it("does not add a Citilink variant that repeats the same exact article", () => {
+  const p: Product = { ...product, name: "Kyocera 302N494021", brand: "Kyocera", model: "302N494021", mpn: "302n494021" };
+  expect(marketplaceSearchQueries(p, "citilink")).toEqual(["Kyocera 302N494021", "302n494021"]);
 });

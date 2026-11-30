@@ -335,6 +335,21 @@ type OptionalFetch = {
   rankOffers?: (left: Offer, right: Offer) => number;
 };
 
+async function withOptionalDeadline<T>(signal: AbortSignal | undefined, work: () => Promise<T>): Promise<T> {
+  if (!signal) return work();
+  signal.throwIfAborted();
+  let onAbort: () => void = () => undefined;
+  const deadline = new Promise<never>((_resolve, reject) => {
+    onAbort = () => reject(new Error("Дополнительный запрос не ответил вовремя."));
+    signal.addEventListener("abort", onAbort, { once: true });
+  });
+  try {
+    return await Promise.race([work(), deadline]);
+  } finally {
+    signal.removeEventListener("abort", onAbort);
+  }
+}
+
 export class McpMarketplaceAdapter implements SourceAdapter {
   readonly name: string;
 
@@ -394,18 +409,7 @@ export class McpMarketplaceAdapter implements SourceAdapter {
   private async fetchOptionalOffers(
     query: string, product: Product, items: JsonObject[], page: number, options: OptionalFetch,
   ): Promise<Offer[]> {
-    const { signal } = options;
-    signal.throwIfAborted();
-    let onAbort: () => void = () => undefined;
-    const deadline = new Promise<never>((_resolve, reject) => {
-      onAbort = () => reject(new Error("Дополнительный запрос не ответил вовремя."));
-      signal.addEventListener("abort", onAbort, { once: true });
-    });
-    try {
-      return await Promise.race([this.fetchMappedOffers(query, product, items, () => undefined, page, options), deadline]);
-    } finally {
-      signal.removeEventListener("abort", onAbort);
-    }
+    return withOptionalDeadline(options.signal, () => this.fetchMappedOffers(query, product, items, () => undefined, page, options));
   }
 
   private async collect(product: Product, leftover: JsonObject[], attempted: Set<string>, signal?: AbortSignal): Promise<Offer[]> {
@@ -421,7 +425,7 @@ export class McpMarketplaceAdapter implements SourceAdapter {
       let wbHealthyItems = 0;
       let avitoPowRetried = false;
       for (let index = 0; index < limit; index += 1) {
-        if (this.source.kind === "avito") signal?.throwIfAborted();
+        if (this.source.kind === "avito" || this.source.kind === "citilink") signal?.throwIfAborted();
         const query = queries[index]!;
         attempted.add(query.toLocaleLowerCase("ru"));
         try {
@@ -484,7 +488,7 @@ export class McpMarketplaceAdapter implements SourceAdapter {
         }
       }
       if (this.source.kind === "citilink") {
-        const cardOffers = await this.fetchCitilinkCards(leftover, product);
+        const cardOffers = await this.fetchCitilinkCards(leftover, product, signal);
         if (cardOffers.length > 0) return cardOffers;
         if (leftover.length === 0) {
           throw new Error("Ситилинк: пустой каталог после живого ответа MCP. Повторите поиск один раз.");
@@ -552,12 +556,13 @@ export class McpMarketplaceAdapter implements SourceAdapter {
     );
   }
 
-  private async fetchCitilinkCards(items: JsonObject[], product: Product): Promise<Offer[]> {
+  private async fetchCitilinkCards(items: JsonObject[], product: Product, signal?: AbortSignal): Promise<Offer[]> {
     const urls = citilinkIdentityUrls(items, product);
     const offers: Offer[] = [];
     for (const url of urls.slice(0, 3)) {
+      if (signal?.aborted) break;
       try {
-        const payload = await this.client.callTool("citilink_card", { product_url: url });
+        const payload = await withOptionalDeadline(signal, () => this.client.callTool("citilink_card", { product_url: url }));
         const offer = this.toOffer(
           {
             ...payload,
@@ -699,7 +704,7 @@ export function marketplaceSearchQueries(product: Product, kind: MarketplaceKind
   // WB/Avito: never lead with Pale Grey MPN. Title, then brand+model.
   const ordered = preferTitle
     ? kind === "citilink"
-      ? [name, brandModel, mpnBrandModel, mpn]
+      ? [name, brandModel, ...(mpn.toLowerCase() === collapseWs(product.model).toLowerCase() ? [] : [mpnBrandModel]), mpn]
       : [name, brandModel]
     : [mpnBrandModel, name, brandModel];
   const seen = new Set<string>();

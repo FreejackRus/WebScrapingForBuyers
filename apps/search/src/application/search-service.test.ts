@@ -126,12 +126,12 @@ describe("SearchService IT scope logging", () => {
 });
 
 describe("SearchService source deadline", () => {
-  it("publishes fast offers while Avito waits and caps Avito collection at forty seconds", async () => {
+  it.each([["Авито", 40_000], ["Ситилинк", 60_000]] as const)("publishes fast offers while %s waits with budget %s", async (name, budget) => {
     vi.useFakeTimers();
     try {
-      const avito = source("Авито", () => new Promise<Offer[]>(() => undefined));
+      const slow = source(name, () => new Promise<Offer[]>(() => undefined));
       const fast = source("FAST", async () => [offer("FAST")]);
-      const service = new SearchService([avito, fast], undefined, Date.now, 120_000);
+      const service = new SearchService([slow, fast], undefined, Date.now, 120_000);
       const { id } = service.start("q", product);
       const events: string[] = [];
       const unsubscribe = service.subscribe(id, (event) => {
@@ -140,9 +140,9 @@ describe("SearchService source deadline", () => {
       await vi.advanceTimersByTimeAsync(1);
       expect(events).toEqual(["FAST"]);
       expect(service.get(id)?.status).toBe("running");
-      await vi.advanceTimersByTimeAsync(39_999);
+      await vi.advanceTimersByTimeAsync(budget - 1);
       expect(service.get(id)?.status).toBe("complete");
-      expect(service.get(id)?.sources.find((source) => source.source === "Авито")?.outcome).toBe("timeout");
+      expect(service.get(id)?.sources.find((source) => source.source === name)?.outcome).toBe("timeout");
       unsubscribe();
     } finally {
       vi.useRealTimers();

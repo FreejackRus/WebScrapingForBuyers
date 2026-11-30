@@ -1,7 +1,7 @@
 import type { Offer, Product } from "@peremena/contracts";
 import { describe, expect, it, vi } from "vitest";
 
-import type { SourceAdapter } from "../../domain/source-adapter.js";
+import { rawFoundOf, withRawFound, type SourceAdapter } from "../../domain/source-adapter.js";
 import { mergeSourceFallbacks, FallbackSourceAdapter } from "./fallback-source-adapter.js";
 
 const product: Product = {
@@ -39,6 +39,26 @@ describe("FallbackSourceAdapter", () => {
     await expect(source!.search(product)).rejects.toThrow("временно недоступен");
     expect(office).toHaveBeenCalledTimes(1);
     expect(mcp).not.toHaveBeenCalled();
+  });
+
+  it.each([false, true])("retains raw result counts after Citilink fallback filters every row (office failure: %s)", async (officeFailed) => {
+    const office = { name: "Ситилинк", search: async () => {
+      if (officeFailed) throw new Error("Ситилинк: офисный агент недоступен");
+      return [];
+    } };
+    const fallback = { name: "Ситилинк", search: async () => withRawFound([], 36) };
+    const offers = await new FallbackSourceAdapter("Ситилинк", [office, fallback]).search(product);
+    expect(offers).toEqual([]);
+    expect(rawFoundOf(offers)).toBe(36);
+  });
+
+  it("does not start another adapter after the parent deadline", async () => {
+    const stop = new AbortController();
+    const office = { name: "Ситилинк", search: async () => { stop.abort(); return []; } };
+    const fallback = vi.fn<SourceAdapter["search"]>().mockResolvedValue([]);
+    const source = new FallbackSourceAdapter("Ситилинк", [office, { name: "Ситилинк", search: fallback }]);
+    await expect(source.search(product, stop.signal)).rejects.toThrow();
+    expect(fallback).not.toHaveBeenCalled();
   });
 
   it("uses the next adapter after a transport error", async () => {
