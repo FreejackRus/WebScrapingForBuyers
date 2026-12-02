@@ -56,6 +56,7 @@ def raw_browser(monkeypatch):
     async def connect(url, **options):
         assert options["max_size"] == chrome_cdp._RAW_MAX_FRAME_BYTES
         assert options["open_timeout"] == chrome_cdp._RAW_CONNECT_TIMEOUT_S
+        assert options.get("ping_interval", 20) == 3
         kind = "browser" if url.endswith("/browser") else "page"
         if kind == "page":
             assert "browser" not in state.exited
