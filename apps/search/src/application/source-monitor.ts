@@ -17,6 +17,8 @@ const CANARIES: Record<string, string> = {
 };
 export const DEFAULT_CANARY = "Мышь Logitech M240";
 export const HISTORY_PER_SOURCE = 24;
+const DEFER_RECHECK_MS = 5_000;
+const DEFER_MAX_CHECKS = 12;
 /** Consecutive failed checks that raise an admin banner. */
 export const FAILURE_ALERT_THRESHOLD = 3;
 
@@ -127,8 +129,12 @@ export class SourceMonitor {
       : sources;
     for (const [index, source] of ordered.entries()) {
       if (index > 0 && pauseMs > 0) await new Promise((resolve) => setTimeout(resolve, pauseMs));
-      while (shouldContinue() && deferred?.name === source.name && deferred.isBusy()) {
-        await new Promise((resolve) => setTimeout(resolve, 5_000));
+      if (deferred?.name === source.name) {
+        for (let checks = 0; checks < DEFER_MAX_CHECKS && shouldContinue() && deferred.isBusy(); checks += 1) {
+          await new Promise((resolve) => setTimeout(resolve, DEFER_RECHECK_MS));
+        }
+        // A busy source can miss this round without creating a health observation.
+        if (deferred.isBusy()) continue;
       }
       if (!shouldContinue()) return;
       const check = await probe(source, this.options.timeoutMs ?? 60_000, now);
