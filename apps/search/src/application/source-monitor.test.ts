@@ -173,6 +173,27 @@ describe("source monitor", () => {
     }
   });
 
+  it("keeps checking other suppliers in later rounds under continuous load", async () => {
+    vi.useFakeTimers();
+    const ali = vi.fn(async () => []);
+    const distributor = vi.fn(async () => []);
+    const monitor = new SourceMonitor(() => [
+      { name: "AliExpress", search: ali },
+      { name: "NETLAB", search: distributor },
+    ], { pauseMs: 0, deferSource: { name: "AliExpress", isBusy: () => true } });
+    try {
+      monitor.schedule(1, 10);
+      await vi.advanceTimersByTimeAsync(120_020);
+      expect(distributor).toHaveBeenCalledTimes(2);
+      expect(ali).not.toHaveBeenCalled();
+      expect((await monitor.report()).sources[0]?.history).toHaveLength(0);
+    } finally {
+      monitor.stop();
+      await vi.advanceTimersByTimeAsync(5_000);
+      vi.useRealTimers();
+    }
+  });
+
   it("runs canaries sequentially, keeps 24 checks and persists them", async () => {
     const file = join(await mkdtemp(join(tmpdir(), "monitor-")), "m.json");
     const seen: string[] = [];
