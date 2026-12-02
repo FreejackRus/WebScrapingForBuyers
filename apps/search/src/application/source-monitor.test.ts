@@ -132,6 +132,27 @@ describe("source monitor", () => {
     }
   });
 
+  it("runs a replacement schedule after the deferred round exits", async () => {
+    vi.useFakeTimers();
+    const search = vi.fn(async () => []);
+    let busy = true;
+    const monitor = new SourceMonitor(() => [{ name: "AliExpress", search }], {
+      deferSource: () => busy,
+    });
+    try {
+      monitor.schedule(60, 10);
+      await vi.advanceTimersByTimeAsync(20);
+      monitor.schedule(60, 10);
+      await vi.advanceTimersByTimeAsync(10);
+      busy = false;
+      await vi.advanceTimersByTimeAsync(5_000);
+      expect(search).toHaveBeenCalledTimes(1);
+    } finally {
+      monitor.stop();
+      vi.useRealTimers();
+    }
+  });
+
   it("runs canaries sequentially, keeps 24 checks and persists them", async () => {
     const file = join(await mkdtemp(join(tmpdir(), "monitor-")), "m.json");
     const seen: string[] = [];
