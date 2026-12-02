@@ -109,6 +109,29 @@ describe("source monitor", () => {
     }
   });
 
+  it.each([false, true])("defers a busy source without recording a check (stopped: %s)", async (stop) => {
+    vi.useFakeTimers();
+    const search = vi.fn(async () => []);
+    let busy = true;
+    const monitor = new SourceMonitor(() => [{ name: "AliExpress", search }], {
+      deferSource: () => busy,
+    });
+    try {
+      monitor.schedule(60, 10);
+      await vi.advanceTimersByTimeAsync(5_020);
+      expect(search).not.toHaveBeenCalled();
+      expect((await monitor.report()).sources[0]?.history).toHaveLength(0);
+      if (stop) monitor.stop();
+      busy = false;
+      await vi.advanceTimersByTimeAsync(5_000);
+      expect(search).toHaveBeenCalledTimes(stop ? 0 : 1);
+      expect((await monitor.report()).running).toBe(false);
+    } finally {
+      monitor.stop();
+      vi.useRealTimers();
+    }
+  });
+
   it("runs canaries sequentially, keeps 24 checks and persists them", async () => {
     const file = join(await mkdtemp(join(tmpdir(), "monitor-")), "m.json");
     const seen: string[] = [];
