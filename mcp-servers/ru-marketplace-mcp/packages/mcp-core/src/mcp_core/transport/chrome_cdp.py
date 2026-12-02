@@ -541,6 +541,8 @@ async def probe_session(*, timeout_s: float = 15.0) -> dict[str, object]:
 # ---------------------------------------------------------------------------
 
 _RAW_CONNECT_TIMEOUT_S = 8.0
+# The local CDP proxy closes idle upstream sockets after 8 seconds.
+_RAW_PING_INTERVAL_S = 3.0
 _RAW_NAV_TIMEOUT_S = 20.0
 _RAW_MAX_FRAME_BYTES = max(
     64 * 1024, min(int(os.environ.get("CHROME_CDP_MAX_FRAME_BYTES", str(8 * 1024 * 1024))), 64 * 1024 * 1024)
@@ -920,7 +922,10 @@ async def _raw_cdp_page(url: str, wait_ms: int) -> AsyncIterator[_RawCdpPage]:
         raise RuntimeError(f"CDP endpoint on {CDP_HOST}:{CDP_PORT} returned no websocket URL")
 
     async with _websockets.connect(
-        browser_ws, max_size=_RAW_MAX_FRAME_BYTES, open_timeout=_RAW_CONNECT_TIMEOUT_S
+        browser_ws,
+        max_size=_RAW_MAX_FRAME_BYTES,
+        open_timeout=_RAW_CONNECT_TIMEOUT_S,
+        ping_interval=_RAW_PING_INTERVAL_S,
     ) as bws:
         # ``background`` keeps the new tab from activating the window: without
         # it Chrome comes to the front on every call (and macOS follows it to
@@ -955,7 +960,10 @@ async def _raw_cdp_page(url: str, wait_ms: int) -> AsyncIterator[_RawCdpPage]:
             page_ws = urlunsplit(parts._replace(netloc=f"{CDP_HOST}:{CDP_PORT}"))
 
             async with _websockets.connect(
-                page_ws, max_size=_RAW_MAX_FRAME_BYTES, open_timeout=_RAW_CONNECT_TIMEOUT_S
+                page_ws,
+                max_size=_RAW_MAX_FRAME_BYTES,
+                open_timeout=_RAW_CONNECT_TIMEOUT_S,
+                ping_interval=_RAW_PING_INTERVAL_S,
             ) as pws:
                 page = _RawCdpPage(pws, target_id)
                 await page._send("Page.enable", timeout=_RAW_CONNECT_TIMEOUT_S)
