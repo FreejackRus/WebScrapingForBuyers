@@ -95,7 +95,7 @@ export class SourceMonitor {
     if (!(minutes > 0)) return;
     const tick = (delay: number) => {
       const timer = setTimeout(() => {
-        void this.runOnce(() => this.timer === timer).finally(() => {
+        void this.runScheduledRound(timer).finally(() => {
           if (this.timer === timer) tick(minutes * 60_000);
         });
       }, delay);
@@ -108,6 +108,12 @@ export class SourceMonitor {
   stop(): void {
     clearTimeout(this.timer);
     this.timer = undefined;
+  }
+
+  private async runScheduledRound(timer: NodeJS.Timeout): Promise<void> {
+    // A replacement may fire while the old round is finishing its current check.
+    await this.running;
+    if (this.timer === timer) await this.runOnce(() => this.timer === timer);
   }
 
   private async round(shouldContinue: () => boolean): Promise<void> {
