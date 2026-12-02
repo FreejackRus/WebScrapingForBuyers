@@ -58,6 +58,7 @@ export interface SourceMonitorOptions {
   /** Pause between canaries: sequential and spaced so WB does not rate-limit the real users. */
   pauseMs?: number;
   now?: () => number;
+  deferSource?: (source: string) => boolean;
 }
 
 export class SourceMonitor {
@@ -81,8 +82,8 @@ export class SourceMonitor {
   }
 
   /** One canary round; concurrent calls share the round in flight. */
-  runOnce(): Promise<void> {
-    this.running ??= this.round().finally(() => {
+  runOnce(shouldContinue: () => boolean = () => true): Promise<void> {
+    this.running ??= this.round(shouldContinue).finally(() => {
       this.running = undefined;
     });
     return this.running;
@@ -94,7 +95,7 @@ export class SourceMonitor {
     if (!(minutes > 0)) return;
     const tick = (delay: number) => {
       const timer = setTimeout(() => {
-        void this.runOnce().finally(() => {
+        void this.runOnce(() => this.timer === timer).finally(() => {
           if (this.timer === timer) tick(minutes * 60_000);
         });
       }, delay);
@@ -109,13 +110,17 @@ export class SourceMonitor {
     this.timer = undefined;
   }
 
-  private async round(): Promise<void> {
+  private async round(shouldContinue: () => boolean): Promise<void> {
     await this.loaded;
     const now = this.options.now ?? Date.now;
     const pauseMs = this.options.pauseMs ?? 5_000;
     const sources = this.sources();
     for (const [index, source] of sources.entries()) {
       if (index > 0 && pauseMs > 0) await new Promise((resolve) => setTimeout(resolve, pauseMs));
+      while (shouldContinue() && this.options.deferSource?.(source.name)) {
+        await new Promise((resolve) => setTimeout(resolve, 5_000));
+      }
+      if (!shouldContinue()) return;
       const check = await probe(source, this.options.timeoutMs ?? 60_000, now);
       const history = [...(this.checks.get(source.name) ?? []), check].slice(-HISTORY_PER_SOURCE);
       this.checks.set(source.name, history);

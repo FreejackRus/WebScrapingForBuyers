@@ -58,6 +58,7 @@ export function buildSearchApp(options: { sources?: SourceAdapter[]; logger?: bo
 function registerReliability(app: ReturnType<typeof createService>, searchService: SearchService, schedule: boolean) {
   const monitor = new SourceMonitor(() => searchService.resolveSources(), {
     ...(process.env.SOURCE_MONITOR_FILE ? { file: process.env.SOURCE_MONITOR_FILE } : {}),
+    deferSource: (source) => source === "AliExpress" && searchService.hasRunningSearches(),
   });
   const quality = new QualityEvaluator(
     // Same product as a typed search, wildcard included («С13Т673*4А»).

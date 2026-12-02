@@ -105,6 +105,13 @@ export class SearchService {
     return this.resolveSources().map((source) => source.name);
   }
 
+  hasRunningSearches(): boolean {
+    for (const snapshot of this.searches.values()) {
+      if (snapshot.status === "running") return true;
+    }
+    return false;
+  }
+
   start(query: string, product: Product, sourceNames?: string[], options: StartOptions = {}): SearchSnapshot {
     const selected = this.resolveSources(sourceNames);
     const key = searchCacheKey(query, product, selected.map((source) => source.name));
