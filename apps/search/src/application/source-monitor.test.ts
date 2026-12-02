@@ -114,7 +114,7 @@ describe("source monitor", () => {
     const search = vi.fn(async () => []);
     let busy = true;
     const monitor = new SourceMonitor(() => [{ name: "AliExpress", search }], {
-      deferSource: () => busy,
+      deferSource: { name: "AliExpress", isBusy: () => busy },
     });
     try {
       monitor.schedule(60, 10);
@@ -137,7 +137,7 @@ describe("source monitor", () => {
     const search = vi.fn(async () => []);
     let busy = true;
     const monitor = new SourceMonitor(() => [{ name: "AliExpress", search }], {
-      deferSource: () => busy,
+      deferSource: { name: "AliExpress", isBusy: () => busy },
     });
     try {
       monitor.schedule(60, 10);
@@ -160,7 +160,7 @@ describe("source monitor", () => {
     const monitor = new SourceMonitor(() => [
       { name: "AliExpress", search: ali },
       { name: "NETLAB", search: distributor },
-    ], { pauseMs: 0, deferSource: () => true });
+    ], { pauseMs: 0, deferSource: { name: "AliExpress", isBusy: () => true } });
     try {
       monitor.schedule(60, 10);
       await vi.advanceTimersByTimeAsync(20);

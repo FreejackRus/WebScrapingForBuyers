@@ -58,7 +58,7 @@ export interface SourceMonitorOptions {
   /** Pause between canaries: sequential and spaced so WB does not rate-limit the real users. */
   pauseMs?: number;
   now?: () => number;
-  deferSource?: (source: string) => boolean;
+  deferSource?: { name: string; isBusy: () => boolean };
 }
 
 export class SourceMonitor {
@@ -121,9 +121,13 @@ export class SourceMonitor {
     const now = this.options.now ?? Date.now;
     const pauseMs = this.options.pauseMs ?? 5_000;
     const sources = this.sources();
-    for (const [index, source] of sources.entries()) {
+    const deferred = this.options.deferSource;
+    const ordered = deferred
+      ? [...sources.filter((source) => source.name !== deferred.name), ...sources.filter((source) => source.name === deferred.name)]
+      : sources;
+    for (const [index, source] of ordered.entries()) {
       if (index > 0 && pauseMs > 0) await new Promise((resolve) => setTimeout(resolve, pauseMs));
-      while (shouldContinue() && this.options.deferSource?.(source.name)) {
+      while (shouldContinue() && deferred?.name === source.name && deferred.isBusy()) {
         await new Promise((resolve) => setTimeout(resolve, 5_000));
       }
       if (!shouldContinue()) return;
