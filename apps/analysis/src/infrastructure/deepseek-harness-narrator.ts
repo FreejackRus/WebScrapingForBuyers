@@ -14,7 +14,7 @@ import * as NativeToolExecutor from "@deepseek-ai/dsh-tool-executor-native";
 import ToolRuntime from "@deepseek-ai/dsh-tools";
 
 import { NarrationError } from "../domain/narration-error.js";
-import { MAX_CONTEXT_CHARS } from "./ollama-analysis-narrator.js";
+import { MAX_CONTEXT_CHARS } from "./structured-narrator.js";
 import { VllmAnalysisNarrator } from "./vllm-analysis-narrator.js";
 
 type Complete = (system: string, payload: unknown, signal?: AbortSignal) => Promise<unknown>;

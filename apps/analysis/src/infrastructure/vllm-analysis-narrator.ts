@@ -4,10 +4,10 @@ import {
   MAX_CONTEXT_CHARS,
   MAX_RESPONSE_BYTES,
   object,
-  OllamaAnalysisNarrator,
+  StructuredNarrator,
   readResponse,
   UNTRUSTED_DATA_RULE,
-} from "./ollama-analysis-narrator.js";
+} from "./structured-narrator.js";
 
 // vLLM grammar backends do not support uniqueItems. The existing response
 // parsers still validate ID uniqueness; omit this keyword only on the wire.
@@ -19,11 +19,16 @@ function schemaForVllm(value: unknown): unknown {
 }
 
 /** vLLM transport over the existing bounded prompts, parsers, grounding, and history. */
-export class VllmAnalysisNarrator extends OllamaAnalysisNarrator {
+export class VllmAnalysisNarrator extends StructuredNarrator {
   override readonly name: string;
 
-  constructor(baseUrl: string, model: string, private readonly apiKey?: string) {
-    super(baseUrl, model);
+  constructor(
+    protected readonly baseUrl: string,
+    protected readonly model: string,
+    private readonly apiKey?: string,
+    private readonly sampling: { temperature: number; top_p: number; top_k?: number; min_p?: number; presence_penalty?: number } = { temperature: 0.3, top_p: 0.8 },
+  ) {
+    super();
     this.name = `vLLM · ${model}`;
   }
 
@@ -57,8 +62,7 @@ export class VllmAnalysisNarrator extends OllamaAnalysisNarrator {
         body: JSON.stringify({
           model: this.model,
           stream: false,
-          temperature: this.sampling.temperature,
-          top_p: this.sampling.top_p,
+          ...this.sampling,
           max_tokens: 1_024,
           chat_template_kwargs: { enable_thinking: false },
           response_format: {

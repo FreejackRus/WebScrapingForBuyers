@@ -43,10 +43,10 @@ describe("AnalysisChat composer", () => {
   });
 
   it("does not render a model identifier for a manager even with an old API payload", () => {
-    analysisState.analysis = { provider: "Ollama · hf.co/Qwen3", appliedFilters: [] };
+    analysisState.analysis = { provider: "vLLM · hf.co/Qwen3", appliedFilters: [] };
     const html = renderToStaticMarkup(<AnalysisChat />);
     expect(html).toContain("Закрытый контур ПЕРЕМЕНА");
-    expect(html).not.toContain("Ollama");
+    expect(html).not.toContain("vLLM");
     expect(html).not.toContain("Qwen3");
     analysisState.analysis = undefined;
   });

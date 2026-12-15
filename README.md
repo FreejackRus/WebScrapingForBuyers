@@ -42,7 +42,7 @@ apps/web                    MSD: pages / widgets / features / entities / composi
 apps/gateway                публичный /api/v1, cookie, RBAC
 apps/identity               вход и настройки пользователя
 apps/search                 каталог, SourceAdapter, SSE, Excel
-apps/analysis               детерминированный отбор + Ollama
+apps/analysis               детерминированный отбор + vLLM
 packages/contracts          общие TypeScript-контракты
 packages/service-kit        Fastify bootstrap
 ```
@@ -128,4 +128,4 @@ docker compose --env-file .env.production -f docker-compose.production.yml up -d
 - MERLION, NETLAB и OCS имеют live-клиенты и монтируются только с партнёрскими
   ключами. Остальные дистрибьюторы — stubs без фейковых цен (`docs/DISTRIBUTORS.md`).
 - Аналитическое объяснение формирует уже установленная локальная Qwen3 через
-  Ollama. Фильтрация и выбор строк выполняются детерминированным кодом.
+  vLLM. Фильтрация и выбор строк выполняются детерминированным кодом.

@@ -14,7 +14,7 @@ export const analysisApi = {
   /** Purchase justification memo for one row (AI text, or the template). */
   justify: (searchId: string, offerId: string) =>
     request<JustificationResponse>(apiUrl(`/searches/${searchId}/justify`), { method: "POST", body: JSON.stringify({ offerId }) }),
-  /** Free-form copilot chat via Ollama (no search snapshot required). */
+  /** Free-form copilot chat via vLLM (no search snapshot required). */
   chat: (prompt: string, history: ChatTurn[] = []) =>
     request<AnalysisResult>(apiUrl("/copilot/chat"), {
       method: "POST",

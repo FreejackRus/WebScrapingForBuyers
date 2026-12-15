@@ -5,7 +5,7 @@
 Краткая выжимка для Claude Code. Подробности — `README.md`, `docs/PROJECT_CONTEXT.md` (большой, читать по разделам), `docs/AI_SERVER.md`, `docs/MSD.md`, `docs/DISTRIBUTORS.md`, `docs/CHROME_VNC.md`.
 
 ## Проект
-ПЕРЕМЕНА Price Radar — внутренний сервис сравнения цен для отдела закупок: свободный запрос → уточнение модели → сбор предложений с маркетплейсов/дистрибьюторов (SSE) → фильтрация/анализ (детерминированный код + объяснение локальной LLM через Ollama) → экспорт в Excel.
+ПЕРЕМЕНА Price Radar — внутренний сервис сравнения цен для отдела закупок: свободный запрос → уточнение модели → сбор предложений с маркетплейсов/дистрибьюторов (SSE) → фильтрация/анализ (детерминированный код + объяснение локальной LLM через vLLM) → экспорт в Excel.
 
 ## Stack
 - npm workspaces (`package-lock.json`, lockfileVersion 3), Node ≥ 20, TypeScript 5.9 strict (`NodeNext`, `exactOptionalPropertyTypes`, `noUncheckedIndexedAccess`).
@@ -19,7 +19,7 @@
 apps/gateway    :3001  единственный внешний /api/v1, cookie-сессия, RBAC (manager/admin)
 apps/identity   :3002  вход, профиль, пароль (AUTH_USERS, AUTH_SECRET)
 apps/search     :3003  каталог, SourceAdapter'ы, SSE, Excel; парсинг источников ТОЛЬКО здесь
-apps/analysis   :3004  детерминированный отбор + Ollama-нарратор
+apps/analysis   :3004  детерминированный отбор + vLLM-нарратор
 apps/web        :5173  MSD: app / pages / widgets / features / entities / composition / shared
 packages/contracts     общие типы API/UI, без инфраструктуры
 packages/service-kit   Fastify bootstrap, без доменной логики

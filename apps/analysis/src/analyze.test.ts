@@ -7,7 +7,7 @@ import type {
   CopilotChatInput,
   RelevanceFilterInput,
 } from "./domain/analysis-narrator.js";
-import { toExplanationRow } from "./infrastructure/ollama-analysis-narrator.js";
+import { toExplanationRow } from "./infrastructure/structured-narrator.js";
 
 function offer(overrides: Partial<Offer> & Pick<Offer, "id" | "source" | "price" | "demo">): Offer {
   return {
@@ -129,7 +129,7 @@ describe("analyzeSnapshot", () => {
     let seen: AnalysisNarration | undefined;
 
     const result = await analyzeSnapshot(snapshot([review, match]), "Выбери лучшее предложение", {
-      name: "Ollama · mock",
+      name: "vLLM · mock",
       filterRelevance: async () => {
         filterCalled = true;
         return { rejectedOfferIds: [match.id], warnings: [] };
@@ -156,7 +156,7 @@ describe("analyzeSnapshot", () => {
     let seen: CopilotChatInput | undefined;
 
     await analyzeSnapshot(snapshot([review, match]), "помоги разобраться", {
-      name: "Ollama · mock",
+      name: "vLLM · mock",
       summarize: async () => ({ summary: "unused", warnings: [] }),
       answer: async (input) => {
         seen = input;
@@ -177,7 +177,7 @@ describe("analyzeSnapshot", () => {
     let filterCalled = false;
 
     const result = await analyzeSnapshot(snapshot([review, wbReal]), "Выбери лучшее предложение", {
-      name: "Ollama · mock",
+      name: "vLLM · mock",
       filterRelevance: async () => {
         filterCalled = true;
         return { rejectedOfferIds: [], warnings: [] };
@@ -409,7 +409,7 @@ describe("analyzeSnapshot", () => {
       snapshot([wbReal]),
       "Кто ты?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async (input) => {
           seen = input;
@@ -498,7 +498,7 @@ describe("analyzeSnapshot", () => {
       snapshot([accessory, relevant]),
       "Выбери лучшее предложение",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "Лучший — MX Master.", warnings: [] }),
         filterRelevance: async (input) => {
           seen = input;
@@ -516,7 +516,7 @@ describe("analyzeSnapshot", () => {
       snapshot([wbReal]),
       "Выбери лучшее предложение",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "WB", warnings: [] }),
         filterRelevance: async () => {
           throw new Error("timeout");
@@ -584,7 +584,7 @@ describe("analyzeSnapshot", () => {
       snapshot([wbReal]),
       "Как подключиться к VCN и M.C.P?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => {
           called = true;
@@ -608,7 +608,7 @@ describe("analyzeSnapshot", () => {
       withSources,
       "Какие источники в снимке?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async (input) => {
           seen = input;
@@ -629,7 +629,7 @@ describe("analyzeSnapshot", () => {
       withSources,
       "Какие источники в снимке?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => ({
           summary: "Площадка упала. VNC: ssh -L 5901:127.0.0.1:5901, MCP wb_search.",
@@ -719,7 +719,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "привет",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async (input) => {
           seen = input;
@@ -728,7 +728,7 @@ describe("answerCopilot", () => {
       },
       { userName: "Администратор", userRole: "admin" },
     );
-    expect(result.provider).not.toBe("Ollama · mock");
+    expect(result.provider).not.toBe("vLLM · mock");
     expect(result.intent).toBe("help");
     expect(result.summary).toMatch(/Здравствуйте/i);
     expect(seen).toBeUndefined();
@@ -738,7 +738,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Найди мышь logitech g102",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => ({
           summary: "Уточняю модель Logitech G102 в каталоге.",
@@ -758,7 +758,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Объясни, почему первое предложение лучше остальных",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => { throw new Error("model must not explain unseen offers"); },
       },
@@ -773,7 +773,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Только ноутбуки по всем источникам, без игровых консолей",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => { throw new Error("model must not filter without offers"); },
       },
@@ -801,7 +801,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Почему лучше первый вариант?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => { throw new Error("model must not evaluate unseen offers"); },
       },
@@ -815,7 +815,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Как подключиться к VNC и открыть MCP?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => ({
           summary: "Найду MCP VNC",
@@ -835,7 +835,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Найди Logitech K380",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => { throw new Error("invalid_response"); },
       },
@@ -849,7 +849,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Найди Logitech K380",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => ({
           summary: "Источник временно недоступен, но цена 100 ₽.",
@@ -879,7 +879,7 @@ describe("answerCopilot", () => {
     const result = await answerCopilot(
       "Почему пусто по WB?",
       {
-        name: "Ollama · mock",
+        name: "vLLM · mock",
         summarize: async () => ({ summary: "unused", warnings: [] }),
         answer: async () => ({
           summary: "Нужен прогрев. VNC: ssh -L 5901:127.0.0.1:5901, MCP wb_search.",

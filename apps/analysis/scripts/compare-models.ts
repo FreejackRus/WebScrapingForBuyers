@@ -1,7 +1,7 @@
 /**
- * A/B of Ollama models on the real analysis pipeline.
+ * A/B of Vllm models on the real analysis pipeline.
  *
- *   OLLAMA_BASE_URL=http://127.0.0.1:11434 \
+ *   VLLM_BASE_URL=http://127.0.0.1:8000/v1 \
  *   npx tsx apps/analysis/scripts/compare-models.ts snapshots.json out.md modelA modelB ...
  *
  * snapshots.json — array of SearchSnapshot captured from the search service.
@@ -17,18 +17,16 @@ import type { AnalysisResult, SearchSnapshot } from "@peremena/contracts";
 import { analyzeSnapshot, answerCopilot } from "../src/application/analyze.js";
 import { hasInfraLeak } from "../src/application/infra-leak.js";
 import type { AnalysisNarrator } from "../src/domain/analysis-narrator.js";
-import {
-  DEFAULT_SAMPLING,
-  OllamaAnalysisNarrator,
-  type SamplingOptions,
-} from "../src/infrastructure/ollama-analysis-narrator.js";
+import { VllmAnalysisNarrator } from "../src/infrastructure/vllm-analysis-narrator.js";
+
+type SamplingOptions = NonNullable<ConstructorParameters<typeof VllmAnalysisNarrator>[3]>;
 
 /**
  * `model@preset` compares sampling settings of one model. `vendor` is Qwen 3.8's
  * documented non-thinking recommendation; `mid` sits between it and our default.
  */
 const PRESETS: Record<string, SamplingOptions> = {
-  current: DEFAULT_SAMPLING,
+  current: { temperature: 0.3, top_p: 0.8 },
   old: { temperature: 0.1, top_p: 0.9 },
   vendor: { temperature: 0.7, top_p: 0.8, top_k: 20, min_p: 0, presence_penalty: 1.5 },
   mid: { temperature: 0.3, top_p: 0.8, top_k: 20, min_p: 0 },
@@ -38,7 +36,7 @@ function narratorFor(spec: string, baseUrl: string) {
   const [model, preset = "current"] = spec.split("@");
   const sampling = PRESETS[preset];
   if (!model || !sampling) throw new Error(`unknown model spec ${spec}`);
-  return new OllamaAnalysisNarrator(baseUrl, model, sampling, -1);
+  return new VllmAnalysisNarrator(baseUrl, model, process.env.VLLM_API_KEY, sampling);
 }
 
 const SNAPSHOT_PROMPTS = ["Сравни лучшие предложения", "Что есть в наличии?", "Покажи самую низкую цену"];
@@ -97,7 +95,7 @@ function cyrillicShare(text: string): number {
 }
 
 /** Records every narrator call: latency, failure, raw user-facing text. */
-function recording(inner: OllamaAnalysisNarrator, calls: Call[]): AnalysisNarrator {
+function recording(inner: VllmAnalysisNarrator, calls: Call[]): AnalysisNarrator {
   const wrap =
     <A, R>(method: string, fn: (arg: A) => Promise<R>) =>
     async (arg: A): Promise<R> => {
@@ -180,9 +178,9 @@ async function evaluate(model: string, snapshots: SearchSnapshot[], baseUrl: str
 
 async function main() {
   const [snapshotsPath, outPath, ...models] = process.argv.slice(2);
-  const baseUrl = process.env.OLLAMA_BASE_URL;
+  const baseUrl = process.env.VLLM_BASE_URL;
   if (!snapshotsPath || !outPath || models.length < 1 || !baseUrl) {
-    throw new Error("usage: OLLAMA_BASE_URL=… compare-models.ts snapshots.json out.md modelA [modelB …]");
+    throw new Error("usage: VLLM_BASE_URL=… compare-models.ts snapshots.json out.md modelA [modelB …]");
   }
   const snapshots = (JSON.parse(readFileSync(snapshotsPath, "utf8")) as SearchSnapshot[]).filter(
     (s) => s.offers.length > 0,

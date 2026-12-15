@@ -6,11 +6,6 @@ import { analyzeSnapshot, answerCopilot } from "./application/analyze.js";
 import { justifyBasket, splitRequest } from "./application/basket-tools.js";
 import { narrationStats } from "./application/narration-stats.js";
 import type { AnalysisNarrator } from "./domain/analysis-narrator.js";
-import {
-  keepAliveFromEnv,
-  OllamaAnalysisNarrator,
-  samplingFromEnv,
-} from "./infrastructure/ollama-analysis-narrator.js";
 import { VllmAnalysisNarrator } from "./infrastructure/vllm-analysis-narrator.js";
 import { DeepseekHarnessNarrator } from "./infrastructure/deepseek-harness-narrator.js";
 
@@ -58,18 +53,8 @@ function narratorFromEnv(): AnalysisNarrator | undefined {
     const Narrator = harness === "deepseek" ? DeepseekHarnessNarrator : VllmAnalysisNarrator;
     return new Narrator(process.env.VLLM_BASE_URL, process.env.VLLM_MODEL, process.env.VLLM_API_KEY);
   }
-  if (provider && provider !== "ollama") throw new Error(`Unsupported AI_PROVIDER: ${provider}`);
-  if (provider === "ollama" && (!process.env.OLLAMA_BASE_URL || !process.env.OLLAMA_MODEL)) {
-    throw new Error("OLLAMA_BASE_URL and OLLAMA_MODEL are required when AI_PROVIDER=ollama");
-  }
-  return process.env.OLLAMA_BASE_URL && process.env.OLLAMA_MODEL
-    ? new OllamaAnalysisNarrator(
-        process.env.OLLAMA_BASE_URL,
-        process.env.OLLAMA_MODEL,
-        samplingFromEnv(process.env.OLLAMA_SAMPLING),
-        keepAliveFromEnv(process.env.OLLAMA_KEEP_ALIVE),
-      )
-    : undefined;
+  if (provider) throw new Error("Unsupported AI_PROVIDER");
+  return undefined;
 }
 
 export function buildAnalysisApp(options: { narrator?: AnalysisNarrator; logger?: boolean } = {}) {

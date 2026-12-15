@@ -65,7 +65,7 @@ export interface AnalyzeOptions {
   searchId?: string;
 }
 
-/** Cap rows sent to Ollama relevance filter (latency). */
+/** Cap rows sent to model relevance filter (latency). */
 const RELEVANCE_CANDIDATE_CAP = 40;
 
 function money(price: number) {

@@ -328,110 +328,14 @@ function historyPayload(history: ChatTurn[] | undefined) {
   return (history ?? []).slice(-HISTORY_TURNS).map((turn) => ({ role: turn.role, text: clip(turn.text, HISTORY_TEXT_CHARS) }));
 }
 
-/** Ollama sampling options; everything except num_ctx/num_predict is tunable per deployment. */
-export interface SamplingOptions {
-  temperature: number;
-  top_p: number;
-  top_k?: number;
-  min_p?: number;
-  presence_penalty?: number;
-  repeat_penalty?: number;
-}
+export abstract class StructuredNarrator implements AnalysisNarrator {
+  abstract readonly name: string;
 
-/**
- * Chosen by A/B on 6 live snapshots (2026-10-06, compare-models.ts, Qwen 3.8 27B):
- * 0.3 / 0.8 / top_k 20 gave 0 non-Russian answers vs 3 at 0.1 / 0.9 and 2 at the
- * vendor's 0.7 / presence 1.5, same latency and 18/18 conversation checks.
- */
-export const DEFAULT_SAMPLING: SamplingOptions = { temperature: 0.3, top_p: 0.8, top_k: 20, min_p: 0 };
-
-/** OLLAMA_SAMPLING='{"temperature":0.3,"top_k":20}' overrides the default; bad JSON is ignored. */
-export function samplingFromEnv(raw: string | undefined): SamplingOptions {
-  if (!raw?.trim()) return DEFAULT_SAMPLING;
-  try {
-    const parsed = JSON.parse(raw) as Record<string, unknown>;
-    const out: Record<string, number> = { ...DEFAULT_SAMPLING };
-    for (const key of ["temperature", "top_p", "top_k", "min_p", "presence_penalty", "repeat_penalty"]) {
-      const value = parsed[key];
-      if (typeof value === "number" && Number.isFinite(value)) out[key] = value;
-    }
-    return out as unknown as SamplingOptions;
-  } catch {
-    return DEFAULT_SAMPLING;
-  }
-}
-
-/** OLLAMA_KEEP_ALIVE: "-1" keeps the model resident (dedicated GPU host), "10m" by default. */
-export function keepAliveFromEnv(raw: string | undefined): string | number {
-  const value = raw?.trim();
-  if (!value) return "10m";
-  return /^-?\d+$/.test(value) ? Number(value) : value;
-}
-
-export class OllamaAnalysisNarrator implements AnalysisNarrator {
-  readonly name: string;
-
-  constructor(
-    protected readonly baseUrl: string,
-    protected readonly model: string,
-    protected readonly sampling: SamplingOptions = DEFAULT_SAMPLING,
-    /** How long Ollama keeps the model in VRAM after a call; -1 = until Ollama restarts. */
-    private readonly keepAlive: string | number = "10m",
-  ) {
-    this.name = `Ollama · ${model}`;
-  }
-
-  protected async chatJson(
+  protected abstract chatJson(
     system: string,
     userPayload: unknown,
     format: Record<string, unknown>,
-  ): Promise<unknown> {
-    const userContent = JSON.stringify(userPayload);
-    if (userContent.length > MAX_CONTEXT_CHARS) throw new NarrationError("context_limit");
-    try {
-      const response = await fetch(`${this.baseUrl.replace(/\/$/, "")}/api/chat`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      signal: AbortSignal.timeout(120_000),
-      body: JSON.stringify({
-        model: this.model,
-        stream: false,
-        think: false,
-        keep_alive: this.keepAlive,
-        options: { ...this.sampling, num_ctx: 8_192, num_predict: 1_024 },
-        format,
-        messages: [
-          { role: "system", content: `${UNTRUSTED_DATA_RULE}${system}` },
-          { role: "user", content: userContent },
-        ],
-      }),
-      });
-      if (!response.ok) {
-        await response.body?.cancel();
-        throw new NarrationError("unavailable");
-      }
-      const payload = object(await readResponse(response));
-      // A syntactically valid JSON prefix is not a completed model response.
-      if (payload.done !== true || payload.done_reason !== "stop") {
-        throw new NarrationError("incomplete");
-      }
-      const message = object(payload.message);
-      if (message.role !== "assistant") throw new NarrationError("invalid_response");
-      const content = boundedString(message.content, MAX_RESPONSE_BYTES);
-      try {
-        return JSON.parse(content) as unknown;
-      } catch {
-        throw new NarrationError("invalid_response");
-      }
-    } catch (error) {
-      if (error instanceof NarrationError) throw error;
-      throw new NarrationError(
-        error instanceof Error && (error.name === "TimeoutError" || error.name === "AbortError")
-          ? "timeout"
-          : "unavailable",
-      );
-    }
-  }
+  ): Promise<unknown>;
 
   private async narrateWithRussianRetry<T extends StructuredAnalysis>(
     system: string,
