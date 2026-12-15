@@ -42,18 +42,19 @@ describe("analysis provider configuration", () => {
     expect((await app.inject({ method: "GET", url: "/health" })).json().provider).toBe("vLLM · Qwen/Qwen3");
   });
 
-  it("keeps Ollama as the legacy default", async () => {
+  it("ignores old environment variables when AI is disabled", async () => {
     vi.stubEnv("AI_PROVIDER", "");
     vi.stubEnv("OLLAMA_BASE_URL", "http://ollama:11434");
     vi.stubEnv("OLLAMA_MODEL", "qwen3.8:27b-q8_0");
     const app = buildAnalysisApp();
     apps.push(app);
-    expect((await app.inject({ method: "GET", url: "/health" })).json().provider).toBe("Ollama · qwen3.8:27b-q8_0");
+    expect((await app.inject({ method: "GET", url: "/health" })).json().provider).toBe("Анализ Price Radar без AI");
   });
 
   it.each([
     ["missing vLLM URL", { AI_PROVIDER: "vllm", VLLM_BASE_URL: "", VLLM_MODEL: "qwen" }],
     ["missing vLLM model", { AI_PROVIDER: "vllm", VLLM_BASE_URL: "http://vllm/v1", VLLM_MODEL: "" }],
+    ["retired provider", { AI_PROVIDER: "ollama", OLLAMA_MODEL: "old", OLLAMA_BASE_URL: "http://legacy" }],
     ["unknown provider", { AI_PROVIDER: "paid-cloud" }],
   ])("fails explicitly for %s", (_case, env) => {
     for (const [key, value] of Object.entries(env)) vi.stubEnv(key, value);
