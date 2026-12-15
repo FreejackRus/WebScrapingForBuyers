@@ -12,7 +12,7 @@ tags:
 # _scored_prices()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[Split glyph-attached candidates into (regular prices, coupon value). Returns…]] - `rationale_for` [EXTRACTED]
 - [[_card_prices()]] - `calls` [EXTRACTED]
 - [[_tile_prices()]] - `calls` [EXTRACTED]

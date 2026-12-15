@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/shape_reference.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/shape_reference.py"
 type: "code"
-community: "taobao_connector/server.py"
-location: "L66"
+community: "lamoda-connector/tests/test_shape_reference.py"
+location: "L49"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao_connector/serverpy
+  - community/lamoda-connector/tests/test_shape_referencepy
 ---
 
 # _family_present()
 
 ## Connections
 - [[A family is present when some signature entry extends one of its paths. Entries…]] - `rationale_for` [EXTRACTED]
-- [[missing_required_families()_1]] - `calls` [EXTRACTED]
-- [[taobao_connectorshape_reference.py]] - `contains` [EXTRACTED]
+- [[lamoda_connectorshape_reference.py]] - `contains` [EXTRACTED]
+- [[missing_required_families()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/lamoda-connector/tests/test_shape_referencepy

@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "dns_card"
+community: "pydantic"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/pydantic
 ---
 
 # min_length
 
 ## Connections
-- [[dns_card()]] - `references` [EXTRACTED]
-- [[dns_search()]] - `references` [EXTRACTED]
+- [[yandex_card()]] - `references` [EXTRACTED]
+- [[yandex_search()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns_card
+#graphify/code #graphify/EXTRACTED #community/pydantic

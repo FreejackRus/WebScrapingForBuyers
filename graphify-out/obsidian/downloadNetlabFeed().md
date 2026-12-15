@@ -12,7 +12,7 @@ tags:
 # downloadNetlabFeed()
 
 ## Connections
-- [[dot-load()_2]] - `calls` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
 - [[dot-push()]] - `calls` [EXTRACTED]
 - [[NetlabXmlCollector]] - `calls` [EXTRACTED]
 - [[inflateFirstZipEntry()]] - `calls` [EXTRACTED]

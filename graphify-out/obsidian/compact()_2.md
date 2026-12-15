@@ -1,18 +1,19 @@
 ---
-source_file: "apps/search/src/domain/query-understanding.ts"
+source_file: "apps/search/src/domain/offer-grouping.ts"
 type: "code"
-community: "product-from-query.ts"
-location: "L5"
+community: "marketplace-relevance.ts"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/product-from-queryts
+  - community/marketplace-relevancets
 ---
 
 # compact()
 
 ## Connections
-- [[mergeUnderstanding()]] - `calls` [EXTRACTED]
-- [[query-understanding.ts]] - `contains` [EXTRACTED]
+- [[normaliseArticleText()]] - `calls` [EXTRACTED]
+- [[offer-grouping.ts]] - `contains` [EXTRACTED]
+- [[offerModelKey()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/product-from-queryts
+#graphify/code #graphify/EXTRACTED #community/marketplace-relevancets

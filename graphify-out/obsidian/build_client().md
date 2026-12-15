@@ -12,7 +12,7 @@ tags:
 # build_client()
 
 ## Connections
-- [[AsyncClient_2]] - `references` [EXTRACTED]
+- [[AsyncClient_3]] - `references` [EXTRACTED]
 - [[Construct an ``AsyncClient`` configured for marketplace catalog reads.…]] - `rationale_for` [EXTRACTED]
 - [[_graphql_card()]] - `calls` [INFERRED]
 - [[fetch()_2]] - `calls` [INFERRED]

@@ -1,22 +1,22 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/errors.py"
 type: "code"
-community: "TransportDownError"
+community: "wb_connector/server.py"
 location: "L93"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/TransportDownError
+  - community/wb_connector/serverpy
 ---
 
 # ParserDriftError
 
 ## Connections
-- [[dot-__init__()_32]] - `method` [EXTRACTED]
+- [[dot-__init__()_31]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[_cdp_render()]] - `uses` [INFERRED]
-- [[_cdp_render()_1]] - `uses` [INFERRED]
 - [[_cdp_render()_2]] - `uses` [INFERRED]
+- [[_cdp_render()_1]] - `uses` [INFERRED]
 - [[_cdp_render_search()_1]] - `uses` [INFERRED]
 - [[_fetch_json()]] - `uses` [INFERRED]
 - [[_graphql_card()]] - `uses` [INFERRED]
@@ -51,15 +51,15 @@ tags:
 - [[read()]] - `calls` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]
 - [[taobao_card()]] - `uses` [INFERRED]
-- [[taobao_search()]] - `uses` [INFERRED]
+- [[taobao_search()_1]] - `uses` [INFERRED]
 - [[wb_card()]] - `uses` [INFERRED]
 - [[wb_categories()]] - `uses` [INFERRED]
 - [[wb_category_products()]] - `uses` [INFERRED]
 - [[wb_questions()]] - `uses` [INFERRED]
 - [[wb_reviews()]] - `uses` [INFERRED]
 - [[wb_root_info()]] - `uses` [INFERRED]
-- [[wb_search()_1]] - `uses` [INFERRED]
+- [[wb_search()]] - `uses` [INFERRED]
 - [[wb_seller()]] - `uses` [INFERRED]
 - [[yandex_card()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/TransportDownError
+#graphify/code #graphify/INFERRED #community/wb_connector/serverpy

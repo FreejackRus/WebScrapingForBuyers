@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/src/aliexpress_connector/server.py"
 type: "code"
-community: "aliexpress_connector/server.py"
+community: "aliexpress_card"
 location: "L619"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/aliexpress_card
 ---
 
 # aliexpress_card()
@@ -15,8 +15,8 @@ tags:
 - [[AliCardResponse]] - `uses` [INFERRED]
 - [[BadRequestError]] - `uses` [INFERRED]
 - [[Fetch one AliExpress product card, rendered in the operator's Chrome. Review…]] - `rationale_for` [EXTRACTED]
-- [[Field_1]] - `references` [EXTRACTED]
-- [[MetaOut_1]] - `uses` [INFERRED]
+- [[Field_5]] - `references` [EXTRACTED]
+- [[MetaOut_5]] - `uses` [INFERRED]
 - [[NavBlocked]] - `uses` [INFERRED]
 - [[ParserDriftError]] - `uses` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
@@ -26,12 +26,12 @@ tags:
 - [[_extract_item_id()]] - `calls` [EXTRACTED]
 - [[_is_punish()]] - `calls` [EXTRACTED]
 - [[aliexpress_connectorserver.py]] - `contains` [EXTRACTED]
-- [[description_1]] - `references` [EXTRACTED]
+- [[description_7]] - `references` [EXTRACTED]
 - [[log_event()]] - `calls` [EXTRACTED]
-- [[max_length_1]] - `references` [EXTRACTED]
-- [[min_length_1]] - `references` [EXTRACTED]
+- [[max_length_5]] - `references` [EXTRACTED]
+- [[min_length_5]] - `references` [EXTRACTED]
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
-- [[tool_1]] - `references` [EXTRACTED]
-- [[Добавлено_3]] - `references` [INFERRED]
+- [[tool_5]] - `references` [EXTRACTED]
+- [[Добавлено_8]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/aliexpress_card

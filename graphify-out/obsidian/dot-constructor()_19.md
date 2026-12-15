@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/src/domain/narration-error.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L374"
+community: "structured-narrator.ts"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # .constructor()
 
 ## Connections
-- [[OllamaAnalysisNarrator]] - `method` [EXTRACTED]
+- [[NarrationError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

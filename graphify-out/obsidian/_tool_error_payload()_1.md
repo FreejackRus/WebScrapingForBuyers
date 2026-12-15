@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[raise_tool_error serializes a ConnectorError as JSON inside ToolError._1]] - `rationale_for` [EXTRACTED]
-- [[scenario()_77]] - `calls` [EXTRACTED]
+- [[scenario()_76]] - `calls` [EXTRACTED]
 - [[scenario()_47]] - `calls` [EXTRACTED]
 - [[scenario()_48]] - `calls` [EXTRACTED]
 - [[scenario()_34]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/infrastructure/looks-strongly-english.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
+community: "structured-narrator.ts"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # looksStronglyEnglish()
@@ -17,4 +17,4 @@ tags:
 - [[looks-strongly-english.ts]] - `contains` [EXTRACTED]
 - [[narrationNeedsRussianRetry()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

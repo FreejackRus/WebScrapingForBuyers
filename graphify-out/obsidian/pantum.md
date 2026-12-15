@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/origin-intent.test.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "offer-assessment.ts"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offer-assessmentts
 ---
 
 # pantum
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[origin-intent.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

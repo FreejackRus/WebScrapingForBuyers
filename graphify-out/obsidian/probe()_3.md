@@ -1,22 +1,17 @@
 ---
-source_file: "apps/search/src/application/source-monitor.ts"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
 type: "code"
-community: "SourceAdapter"
-location: "L139"
+community: "test_helpers.py"
+location: "L2373"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SourceAdapter
+  - graphify/INFERRED
+  - community/test_helperspy
 ---
 
 # probe()
 
 ## Connections
-- [[dot-round()]] - `calls` [EXTRACTED]
-- [[dot-search()_11]] - `calls` [INFERRED]
-- [[canaryFor()]] - `calls` [EXTRACTED]
-- [[productFromQuery()]] - `calls` [EXTRACTED]
-- [[source-monitor.test.ts]] - `imports` [EXTRACTED]
-- [[source-monitor.ts]] - `contains` [EXTRACTED]
+- [[test_attach_image_urls_uses_a_probed_host_for_new_vols()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/INFERRED #community/test_helperspy

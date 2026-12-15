@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-collect()]] - `calls` [EXTRACTED]
-- [[dot-search()_14]] - `calls` [EXTRACTED]
+- [[dot-search()_13]] - `calls` [EXTRACTED]
 - [[fallback-source-adapter.ts]] - `imports` [EXTRACTED]
 - [[isAvitoPowError()]] - `calls` [EXTRACTED]
 - [[isMegamarketWafError()]] - `calls` [EXTRACTED]

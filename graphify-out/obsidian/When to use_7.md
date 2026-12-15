@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/megamarket-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/dns-connector/SKILL.md"
 type: "document"
-community: "Megamarket Connector"
-location: "L15"
+community: "DNS-Shop Connector"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Megamarket_Connector
+  - community/DNS-Shop_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[Megamarket Connector]] - `contains` [EXTRACTED]
+- [[DNS-Shop Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Megamarket_Connector
+#graphify/document #graphify/EXTRACTED #community/DNS-Shop_Connector

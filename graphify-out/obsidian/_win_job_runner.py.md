@@ -17,7 +17,7 @@ tags:
 - [[_ExtendedLimits]] - `contains` [EXTRACTED]
 - [[_IoCounters]] - `contains` [EXTRACTED]
 - [[ctypes]] - `imports_from` [EXTRACTED]
-- [[main()_30]] - `contains` [EXTRACTED]
+- [[main()_12]] - `contains` [EXTRACTED]
 - [[subprocess]] - `imports` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 

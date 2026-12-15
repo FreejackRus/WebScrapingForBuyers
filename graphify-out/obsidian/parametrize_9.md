@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_verification_records.py"
+community: "test_handoff_liveness_consistency.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/test_handoff_liveness_consistencypy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_zone_search_keeps_distinct_skus_and_dedupes_repeated_variant_before_limit()]] - `references` [EXTRACTED]
+- [[test_compose_service_passes_http_startup_auth_gate()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/test_handoff_liveness_consistencypy

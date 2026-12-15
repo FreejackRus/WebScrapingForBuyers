@@ -1,23 +1,23 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/tests/test_search_extractor_dom.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/tests/test_anti_bot_challenge_dom.py"
 type: "code"
-community: "taobao-connector/tests/test_search_extractor_dom.py"
-location: "L45"
+community: "test_anti_bot_challenge_dom.py"
+location: "L57"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao-connector/tests/test_search_extractor_dompy
+  - community/test_anti_bot_challenge_dompy
 ---
 
 # _extract()
 
 ## Connections
 - [[JsdomUnavailable]] - `uses` [INFERRED]
+- [[Path_12]] - `references` [EXTRACTED]
 - [[run_extractor()]] - `calls` [EXTRACTED]
-- [[taobao-connectorteststest_search_extractor_dom.py]] - `contains` [EXTRACTED]
-- [[test_a_hidden_price_is_none_never_zero()]] - `calls` [EXTRACTED]
-- [[test_items_carry_the_wire_shape()]] - `calls` [EXTRACTED]
-- [[test_search_extractor_reads_the_real_grid()]] - `calls` [EXTRACTED]
-- [[test_yuan_glued_price_is_read_from_the_card()]] - `calls` [EXTRACTED]
+- [[test_a_genuine_challenge_page_reads_as_blocked()]] - `calls` [EXTRACTED]
+- [[test_a_healthy_grid_with_a_hidden_challenge_widget_is_not_blocked()]] - `calls` [EXTRACTED]
+- [[test_anti_bot_challenge_dom.py]] - `contains` [EXTRACTED]
+- [[test_script_text_cannot_fake_a_challenge()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao-connector/tests/test_search_extractor_dompy
+#graphify/code #graphify/EXTRACTED #community/test_anti_bot_challenge_dompy

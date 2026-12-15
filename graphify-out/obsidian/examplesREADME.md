@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/examples/README.md"
 type: "document"
-community: "examples/README.md"
+community: "ru-marketplace-mcp/README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/examples/READMEmd
+  - community/ru-marketplace-mcp/READMEmd
 ---
 
 # examples/README.md
@@ -16,4 +16,4 @@ tags:
 - [[Examples_1]] - `contains` [EXTRACTED]
 - [[Примеры]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/examples/READMEmd
+#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp/READMEmd

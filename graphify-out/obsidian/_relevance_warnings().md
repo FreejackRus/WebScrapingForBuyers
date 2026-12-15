@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py"
 type: "code"
-community: "_relevance_warnings"
+community: "compare_prices"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_relevance_warnings
+  - community/compare_prices
 ---
 
 # _relevance_warnings()
@@ -19,4 +19,4 @@ tags:
 - [[compare_connectorserver.py]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_relevance_warnings
+#graphify/code #graphify/EXTRACTED #community/compare_prices

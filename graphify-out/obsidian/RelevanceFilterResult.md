@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/domain/analysis-narrator.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
+community: "analysis-narrator.ts"
 location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/analysis-narratorts
 ---
 
 # RelevanceFilterResult
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[dot-filterRelevance()]] - `references` [EXTRACTED]
 - [[analysis-narrator.ts]] - `contains` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/analysis-narratorts

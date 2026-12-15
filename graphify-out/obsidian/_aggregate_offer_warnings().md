@@ -16,6 +16,6 @@ tags:
 - [[wb_card()]] - `calls` [EXTRACTED]
 - [[wb_category_products()]] - `calls` [EXTRACTED]
 - [[wb_connectorserver.py]] - `contains` [EXTRACTED]
-- [[wb_search()_1]] - `calls` [EXTRACTED]
+- [[wb_search()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

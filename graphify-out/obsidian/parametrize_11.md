@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "get_text_budgeted"
+community: "test_http_tier.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/get_text_budgeted
+  - community/test_http_tierpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_http_statuses_are_never_retried()]] - `references` [EXTRACTED]
+- [[test_gateway_statuses_are_retried()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/get_text_budgeted
+#graphify/code #graphify/EXTRACTED #community/test_http_tierpy

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[8а. Навыки по одному на коннектор]] - `references` [INFERRED]
-- [[Added_3]] - `references` [INFERRED]
+- [[Added_14]] - `references` [INFERRED]
 - [[Browse the Wildberries catalog tree. Use this to discover what exists before…]] - `rationale_for` [EXTRACTED]
 - [[Field]] - `references` [EXTRACTED]
 - [[MetaOut]] - `uses` [INFERRED]

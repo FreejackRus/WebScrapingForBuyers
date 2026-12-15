@@ -12,7 +12,7 @@ tags:
 # _zone_shop_name()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Shop title out of the payload's ``signals`` — shipped on some rows only.]] - `rationale_for` [EXTRACTED]
 - [[_as_list()_1]] - `calls` [EXTRACTED]
 - [[parse_zone_items()]] - `calls` [EXTRACTED]

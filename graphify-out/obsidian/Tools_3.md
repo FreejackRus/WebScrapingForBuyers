@@ -1,18 +1,21 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/compare-prices/SKILL.md"
 type: "document"
-community: "yandex_card"
-location: "L23"
+community: "compare_prices"
+location: "L29"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/yandex_card
+  - graphify/INFERRED
+  - community/compare_prices
 ---
 
 # Tools
 
 ## Connections
-- [[Yandex Market Connector_1]] - `contains` [EXTRACTED]
-- [[yandex_selfcheck()]] - `references` [INFERRED]
+- [[Cross-Marketplace Price Comparison]] - `contains` [EXTRACTED]
+- [[compare_prices()]] - `references` [INFERRED]
+- [[compare_sources()]] - `references` [INFERRED]
+- [[compare_verify_offer()]] - `references` [INFERRED]
+- [[source()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/INFERRED #community/compare_prices

@@ -1,19 +1,19 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "aliexpress_selfcheck"
-location: "L809"
+community: "ru-marketplace-mcp"
+location: "L382"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/aliexpress_selfcheck
+  - community/ru-marketplace-mcp
 ---
 
 # AliExpress — `aliexpress_*`
 
 ## Connections
-- [[The tools]] - `contains` [EXTRACTED]
 - [[aliexpress_selfcheck()]] - `references` [INFERRED]
 - [[compare_prices()]] - `references` [INFERRED]
+- [[Инструменты]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/aliexpress_selfcheck
+#graphify/document #graphify/INFERRED #community/ru-marketplace-mcp

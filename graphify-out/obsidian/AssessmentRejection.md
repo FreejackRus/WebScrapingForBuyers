@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/offer-assessment.ts"
 type: "code"
-community: "search-service.ts"
+community: "offer-assessment.ts"
 location: "L246"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/search-servicets
+  - community/offer-assessmentts
 ---
 
 # AssessmentRejection
@@ -16,4 +16,4 @@ tags:
 - [[offer-assessment.ts]] - `contains` [EXTRACTED]
 - [[search-service.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/search-servicets
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

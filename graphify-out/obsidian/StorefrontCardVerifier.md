@@ -12,7 +12,7 @@ tags:
 # StorefrontCardVerifier
 
 ## Connections
-- [[dot-constructor()_16]] - `method` [EXTRACTED]
+- [[dot-constructor()_18]] - `method` [EXTRACTED]
 - [[dot-fetch()_2]] - `method` [EXTRACTED]
 - [[dot-supports()_2]] - `method` [EXTRACTED]
 - [[2026-10-12 — v0.0.3 артикулы из прайса, группировка, проверка карточек дистрибуторов, характеристики]] - `references` [INFERRED]

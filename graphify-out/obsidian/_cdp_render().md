@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py"
 type: "code"
-community: "citilink_card"
+community: "citilink_connector/server.py"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/citilink_connector/serverpy
 ---
 
 # _cdp_render()
 
 ## Connections
-- [[Any_16]] - `references` [EXTRACTED]
+- [[Any_9]] - `references` [EXTRACTED]
 - [[Open ``url`` in the operator's Chrome, let Qrator pass, extract. The first…]] - `rationale_for` [EXTRACTED]
 - [[ParserDriftError]] - `uses` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
@@ -21,6 +21,6 @@ tags:
 - [[citilink_card()]] - `calls` [EXTRACTED]
 - [[citilink_connectorserver.py]] - `contains` [EXTRACTED]
 - [[citilink_search()]] - `calls` [EXTRACTED]
-- [[open_page()]] - `calls` [EXTRACTED]
+- [[open_page()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

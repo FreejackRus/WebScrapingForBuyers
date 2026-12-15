@@ -1,19 +1,22 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/models_output.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/models_output.py"
 type: "code"
-community: "ozon_connector/server.py"
-location: "L19"
+community: "taobao_connector/server.py"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/taobao_connector/serverpy
 ---
 
 # MetaOut
 
 ## Connections
 - [[MetaOutBase]] - `inherits` [EXTRACTED]
-- [[Ozon carries the shared envelope unchanged.]] - `rationale_for` [EXTRACTED]
-- [[ozon_connectormodels_output.py]] - `contains` [EXTRACTED]
+- [[Taobao carries the shared envelope unchanged.]] - `rationale_for` [EXTRACTED]
+- [[taobao_card()]] - `uses` [INFERRED]
+- [[taobao_connectormodels_output.py]] - `contains` [EXTRACTED]
+- [[taobao_connectorserver.py]] - `imports` [EXTRACTED]
+- [[taobao_search()_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

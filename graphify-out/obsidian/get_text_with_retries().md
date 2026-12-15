@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/http_tier.py"
 type: "code"
-community: "test_http_tier.py"
+community: "TransportDownError"
 location: "L114"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_http_tierpy
+  - community/TransportDownError
 ---
 
 # get_text_with_retries()
 
 ## Connections
-- [[AsyncClient_2]] - `references` [EXTRACTED]
+- [[AsyncClient_3]] - `references` [EXTRACTED]
 - [[GET ``url`` and return ``(status_code, body_text)``. Retries genuine transport…]] - `rationale_for` [EXTRACTED]
 - [[RateLimiter]] - `references` [EXTRACTED]
 - [[fetch()_2]] - `calls` [INFERRED]
@@ -31,4 +31,4 @@ tags:
 - [[test_transport_error_propagates_when_budget_exhausted()]] - `calls` [INFERRED]
 - [[transport__init__.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_http_tierpy
+#graphify/code #graphify/INFERRED #community/TransportDownError

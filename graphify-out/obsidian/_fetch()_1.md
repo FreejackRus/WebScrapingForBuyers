@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/server.py"
 type: "code"
-community: "raise_tool_error"
+community: "avito_connector/server.py"
 location: "L320"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/avito_connector/serverpy
 ---
 
 # _fetch()
@@ -18,11 +18,11 @@ tags:
 - [[_check()_1]] - `calls` [EXTRACTED]
 - [[_looks_like_json()]] - `calls` [EXTRACTED]
 - [[_polite_wait()_2]] - `calls` [EXTRACTED]
-- [[_proxy()_4]] - `calls` [EXTRACTED]
-- [[_sync_curl_get()_1]] - `indirect_call` [INFERRED]
+- [[_proxy()_2]] - `calls` [EXTRACTED]
+- [[_sync_curl_get()]] - `indirect_call` [INFERRED]
 - [[avito_card()]] - `calls` [EXTRACTED]
 - [[avito_connectorserver.py]] - `contains` [EXTRACTED]
 - [[avito_search()_1]] - `calls` [EXTRACTED]
 - [[avito_seller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

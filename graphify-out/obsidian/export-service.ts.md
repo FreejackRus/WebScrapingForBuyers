@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/application/export-service.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "product-from-query.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/product-from-queryts
 ---
 
 # export-service.ts
@@ -20,4 +20,4 @@ tags:
 - [[packages_contracts_dist_index_searchsnapshot]] - `imports` [EXTRACTED]
 - [[searchsrchttproutes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/product-from-queryts

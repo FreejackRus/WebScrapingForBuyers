@@ -1,19 +1,21 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py"
 type: "code"
-community: "test_tier1_proxy_is_passed_as_an_argument_not_an_env_var"
-location: "L903"
+community: "test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach"
+location: "L359"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_tier1_proxy_is_passed_as_an_argument_not_an_env_var
+  - graphify/INFERRED
+  - community/test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach
 ---
 
 # scenario()
 
 ## Connections
-- [[_patch_tier1()]] - `calls` [EXTRACTED]
-- [[capturing_get()]] - `indirect_call` [INFERRED]
-- [[test_tier1_proxy_is_passed_as_an_argument_not_an_env_var()]] - `contains` [EXTRACTED]
+- [[fake_raw_page()]] - `indirect_call` [INFERRED]
+- [[incompatible_playwright()]] - `indirect_call` [INFERRED]
+- [[no_wait()_37]] - `indirect_call` [INFERRED]
+- [[refetch_must_not_run()]] - `indirect_call` [INFERRED]
+- [[test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_tier1_proxy_is_passed_as_an_argument_not_an_env_var
+#graphify/code #graphify/INFERRED #community/test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach

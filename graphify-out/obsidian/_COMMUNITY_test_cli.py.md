@@ -16,7 +16,7 @@ members: 29
 - [[Installed as a wheel there is no checkout, so uv run --directory is wrong.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
 - [[Offline tests for the operator CLI. Selfchecks are monkeypatched out — doctor's…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
 - [[dsh does not read claude_desktop_config.json; print its patch format.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
-- [[parametrize_33]] - code
+- [[parametrize_29]] - code
 - [[test_a_healthy_check_stays_terse()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
 - [[test_cli.py]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
 - [[test_config_block_covers_all_servers()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_cli.py
@@ -49,13 +49,14 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_fake_selfcheck]]
-- 4 edges to [[_COMMUNITY_json]]
+- 3 edges to [[_COMMUNITY_json]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 - 1 edge to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
 - 1 edge to [[_COMMUNITY_offline_cdp_probe]]
 - 1 edge to [[_COMMUNITY_marketplace_connector__init__.py]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
+- 1 edge to [[_COMMUNITY_types]]
 
 ## Top bridge nodes
 - [[test_cli.py]] - degree 36, connects to 7 communities

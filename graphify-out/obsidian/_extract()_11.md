@@ -1,22 +1,23 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_domtest_utf8.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/tests/test_card_extractor_dom.py"
 type: "code"
-community: "pytest"
-location: "L29"
+community: "dns-connector/tests/test_search_extractor_dom.py"
+location: "L31"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pytest
+  - community/dns-connector/tests/test_search_extractor_dompy
 ---
 
 # _extract()
 
 ## Connections
 - [[JsdomUnavailable]] - `uses` [INFERRED]
+- [[dns-connectorteststest_card_extractor_dom.py]] - `contains` [EXTRACTED]
 - [[run_extractor()]] - `calls` [EXTRACTED]
-- [[test_broken_json_is_refused_loudly()]] - `calls` [EXTRACTED]
-- [[test_cyrillic_stderr_reaches_the_assertion_intact()]] - `calls` [EXTRACTED]
-- [[test_cyrillic_stdout_survives_the_run()]] - `calls` [EXTRACTED]
-- [[test_domtest_utf8.py]] - `contains` [EXTRACTED]
+- [[test_availability_is_read_from_the_avail_wrap()]] - `calls` [EXTRACTED]
+- [[test_card_extractor_reads_the_product_card()_1]] - `calls` [EXTRACTED]
+- [[test_card_mapping_produces_the_wire_shape()]] - `calls` [EXTRACTED]
+- [[test_the_instalment_line_is_never_the_card_price()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pytest
+#graphify/code #graphify/EXTRACTED #community/dns-connector/tests/test_search_extractor_dompy

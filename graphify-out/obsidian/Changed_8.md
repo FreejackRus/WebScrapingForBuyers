@@ -1,17 +1,19 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "[2.2.0] — 2026-09-11"
-location: "L614"
+community: "ozon_connector/server.py"
+location: "L2143"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/220__2026-09-11
+  - graphify/INFERRED
+  - community/ozon_connector/serverpy
 ---
 
 # Changed
 
 ## Connections
-- [[2.2.0 — 2026-09-11]] - `contains` [EXTRACTED]
+- [[1.1.0 — 2026-07-26 (English)]] - `contains` [EXTRACTED]
+- [[_card_item_dict()]] - `references` [INFERRED]
+- [[get_text_budgeted()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/220__2026-09-11
+#graphify/document #graphify/INFERRED #community/ozon_connector/serverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/procurement-rank.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # normalizeOfferCondition()
@@ -16,4 +16,4 @@ tags:
 - [[procurement-rank.test.ts]] - `imports` [EXTRACTED]
 - [[procurement-rank.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

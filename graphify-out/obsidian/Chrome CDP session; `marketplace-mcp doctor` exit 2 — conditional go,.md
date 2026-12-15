@@ -12,6 +12,6 @@ tags:
 # Chrome CDP session; `marketplace-mcp doctor` exit 2 — conditional go,
 
 ## Connections
-- [[Verification]] - `contains` [EXTRACTED]
+- [[Verification_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/220__2026-09-11

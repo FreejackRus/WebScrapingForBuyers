@@ -1,19 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "compare_verify_offer"
+community: "taobao_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare_verify_offer
+  - community/taobao_connector/serverpy
 ---
 
 # tool
 
 ## Connections
-- [[compare_browser_snapshot()]] - `references` [EXTRACTED]
-- [[compare_prices()]] - `references` [EXTRACTED]
-- [[compare_sources()]] - `references` [EXTRACTED]
-- [[compare_verify_offer()]] - `references` [EXTRACTED]
+- [[taobao_card()]] - `references` [EXTRACTED]
+- [[taobao_search()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compare_verify_offer
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

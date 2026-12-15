@@ -47,13 +47,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_b2b-distributor-adapter.ts]]
-- 2 edges to [[_COMMUNITY_packages_contracts_dist_index]]
-- 1 edge to [[_COMMUNITY_SourceAdapter]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index_product]]
-- 1 edge to [[_COMMUNITY_watchlist-checker.ts]]
+- 3 edges to [[_COMMUNITY_packages_contracts_dist_index]]
+- 2 edges to [[_COMMUNITY_storefront-distributor-adapter.ts]]
 
 ## Top bridge nodes
-- [[merlion-client.ts]] - degree 32, connects to 5 communities
+- [[merlion-client.ts]] - degree 32, connects to 3 communities
 - [[searchMerlion()]] - degree 9, connects to 1 community
 - [[dot-search()_5]] - degree 3, connects to 1 community
 - [[merlionConfigFromEnv()]] - degree 3, connects to 1 community

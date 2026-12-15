@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py"
 type: "code"
-community: "TransportDownError"
+community: "wb_connector/server.py"
 location: "L1636"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TransportDownError
+  - community/wb_connector/serverpy
 ---
 
 # _verify_storefront_capture()
@@ -23,4 +23,4 @@ tags:
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 - [[wb_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TransportDownError
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

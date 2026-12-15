@@ -11,6 +11,6 @@ tags:
 # BaseSettings
 
 ## Connections
-- [[OzonSettings]] - `inherits` [EXTRACTED]
+- [[TaobaoSettings]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/functools

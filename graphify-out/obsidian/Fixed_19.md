@@ -1,19 +1,24 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "ozon_connector/server.py"
-location: "L2130"
+community: "Fixed"
+location: "L1831"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/ozon_connector/serverpy
+  - community/Fixed
 ---
 
 # Fixed
 
 ## Connections
-- [[OzonSearchItemOut]] - `references` [INFERRED]
-- [[1.1.0 — 2026-07-26 (English)]] - `contains` [EXTRACTED]
-- [[detmir_card()]] - `references` [INFERRED]
+- [[Pacer]] - `references` [INFERRED]
+- [[1.2.0 — 2026-07-28 (English)]] - `contains` [EXTRACTED]
+- [[citilink_card()]] - `references` [INFERRED]
+- [[compare_prices()]] - `references` [INFERRED]
+- [[dns_card()]] - `references` [INFERRED]
+- [[marketplace_sources()]] - `references` [INFERRED]
+- [[result()]] - `references` [INFERRED]
+- [[shape_signature()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/ozon_connector/serverpy
+#graphify/document #graphify/INFERRED #community/Fixed

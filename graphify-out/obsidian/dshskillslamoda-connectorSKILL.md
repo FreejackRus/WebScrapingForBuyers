@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
+community: "marketplace_sources"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/marketplace_sources
 ---
 
 # dsh/skills/lamoda-connector/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Lamoda Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/package.json"
 type: "code"
-community: "analysis/package.json"
+community: "deepseek-harness-narrator.ts"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/packagejson
+  - community/deepseek-harness-narratorts
 ---
 
 # scripts
@@ -19,4 +19,4 @@ tags:
 - [[test]] - `contains` [EXTRACTED]
 - [[typecheck]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/packagejson
+#graphify/code #graphify/EXTRACTED #community/deepseek-harness-narratorts

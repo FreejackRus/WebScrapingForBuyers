@@ -1,19 +1,20 @@
 ---
 source_file: "apps/search/src/application/source-monitor.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L86"
+community: "search/src/app.ts"
+location: "L95"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # .schedule()
 
 ## Connections
-- [[dot-runOnce()]] - `calls` [EXTRACTED]
+- [[dot-runScheduledRound()]] - `calls` [EXTRACTED]
+- [[dot-stop()_1]] - `calls` [EXTRACTED]
 - [[SourceMonitor]] - `method` [EXTRACTED]
 - [[registerReliability()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/avito-connector/SKILL.md"
 type: "document"
-community: "_cian_selfcheck_impl"
-location: "L22"
+community: "marketplace_sources"
+location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_cian_selfcheck_impl
+  - community/marketplace_sources
 ---
 
 # Tools available
 
 ## Connections
-- [[Cian Connector]] - `contains` [EXTRACTED]
-- [[cian_selfcheck()]] - `references` [INFERRED]
+- [[Avito Connector_1]] - `contains` [EXTRACTED]
+- [[avito_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/_cian_selfcheck_impl
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

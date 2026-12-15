@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py"
 type: "code"
-community: "detmir_categories"
+community: "detmir_connector/server.py"
 location: "L248"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/detmir_connector/serverpy
 ---
 
 # _parse_product()
 
 ## Connections
-- [[Any_9]] - `references` [EXTRACTED]
+- [[Any_8]] - `references` [EXTRACTED]
 - [[DetmirProduct]] - `calls` [EXTRACTED]
 - [[Flatten one raw API product into the connector's output shape.]] - `rationale_for` [EXTRACTED]
 - [[_as_dict()_1]] - `calls` [EXTRACTED]
@@ -23,4 +23,4 @@ tags:
 - [[detmir_category()]] - `calls` [EXTRACTED]
 - [[detmir_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detmir_categories
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

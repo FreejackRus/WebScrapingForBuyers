@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/src/user-cache.ts"
+source_file: "apps/search/src/infrastructure/sources/netlab-price-feed.ts"
 type: "code"
-community: "resilience.test.ts"
-location: "L15"
+community: "netlab-price-feed.ts"
+location: "L346"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/resiliencetestts
+  - community/netlab-price-feedts
 ---
 
 # .constructor()
 
 ## Connections
-- [[UserCache]] - `method` [EXTRACTED]
+- [[NetlabPriceFeedAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/resiliencetestts
+#graphify/code #graphify/EXTRACTED #community/netlab-price-feedts

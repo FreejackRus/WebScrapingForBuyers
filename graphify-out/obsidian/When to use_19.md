@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/lamoda-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/compare-prices/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
-location: "L14"
+community: "Cross-Marketplace Price Comparison"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/Cross-Marketplace_Price_Comparison
 ---
 
 # When to use
 
 ## Connections
-- [[Lamoda Connector_1]] - `contains` [EXTRACTED]
+- [[Cross-Marketplace Price Comparison_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/Cross-Marketplace_Price_Comparison

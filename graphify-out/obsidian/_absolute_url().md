@@ -12,7 +12,7 @@ tags:
 # _absolute_url()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[parse_search()]] - `calls` [EXTRACTED]
 - [[parse_zone_items()]] - `calls` [EXTRACTED]
 - [[ssr.py]] - `contains` [EXTRACTED]

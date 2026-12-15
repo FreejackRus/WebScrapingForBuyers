@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "json"
+community: "transport/__init__.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/json
+  - community/transport/__init__py
 ---
 
 # httpx
@@ -22,4 +22,4 @@ tags:
 - [[wb_connectorserver.py]] - `imports` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/json
+#graphify/concept #graphify/EXTRACTED #community/transport/__init__py

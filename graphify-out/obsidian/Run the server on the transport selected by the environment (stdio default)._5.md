@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/__main__.py"
 type: "rationale"
-community: "run_server"
+community: "detmir_connector/__main__.py"
 location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_server
+  - community/detmir_connector/__main__py
 ---
 
 # Run the server on the transport selected by the environment (stdio default).
 
 ## Connections
-- [[main()_12]] - `rationale_for` [EXTRACTED]
+- [[main()_25]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_server
+#graphify/rationale #graphify/EXTRACTED #community/detmir_connector/__main__py

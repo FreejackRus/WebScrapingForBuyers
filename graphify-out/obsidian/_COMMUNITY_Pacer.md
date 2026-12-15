@@ -29,7 +29,7 @@ members: 23
 - [[Pacer]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/pacing.py
 - [[Whether refusals have stopped looking like bad luck.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/pacing.py
 - [[max() with NaN is undefined-ish; just make sure it constructs.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
-- [[parametrize_37]] - code
+- [[parametrize_36]] - code
 - [[test_a_negative_gap_is_clamped_rather_than_inverting_time()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
 - [[test_a_nonsense_gap_does_not_crash_construction()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
 - [[test_an_error_delay_below_the_normal_gap_is_raised_to_it()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
@@ -43,9 +43,9 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_test_pacing.py]]
-- 2 edges to [[_COMMUNITY_compare_prices]]
+- 2 edges to [[_COMMUNITY_Fixed_1]]
 - 1 edge to [[_COMMUNITY_json]]
-- 1 edge to [[_COMMUNITY_TransportDownError]]
+- 1 edge to [[_COMMUNITY_coerce_price]]
 
 ## Top bridge nodes
 - [[Pacer]] - degree 18, connects to 4 communities

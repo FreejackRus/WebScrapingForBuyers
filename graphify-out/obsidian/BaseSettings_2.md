@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "functools"
+community: "detmir_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/detmir_connector/settingspy
 ---
 
 # BaseSettings
 
 ## Connections
-- [[CitilinkSettings]] - `inherits` [EXTRACTED]
+- [[DetmirSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/settingspy

@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "citilink_card"
+community: "domtest.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/domtestpy
 ---
 
 # RuntimeError
 
 ## Connections
-- [[NavBlocked]] - `inherits` [EXTRACTED]
-- [[NavigationPolicyError]] - `inherits` [EXTRACTED]
-- [[_CdpConnectTimeout]] - `inherits` [EXTRACTED]
+- [[JsdomUnavailable]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/domtestpy

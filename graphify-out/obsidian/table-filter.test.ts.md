@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[applyTableFilter()]] - `imports` [EXTRACTED]
-- [[offer()_11]] - `contains` [EXTRACTED]
+- [[offer()_10]] - `contains` [EXTRACTED]
 - [[offerlibindex.ts]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]

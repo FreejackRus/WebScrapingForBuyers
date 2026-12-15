@@ -1,25 +1,27 @@
-# Graph Report - WebScrapingForBuyers-deepseek  (2026-11-22)
+# Graph Report - WebScrapingForBuyers-deepseek  (2026-12-15)
 
 ## Corpus Check
-- cluster-only mode — file stats not available
+- 788 files · ~697,352 words
+- Verdict: corpus is large enough that graph structure adds value.
+- Unclassified: 37 file(s) not represented in the graph (top: (none) 15, .typed 15, .example 2)
 
 ## Summary
-- 8630 nodes · 16522 edges · 549 communities (384 shown, 165 thin omitted)
-- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 1688 edges (avg confidence: 0.91)
+- 8649 nodes · 16557 edges · 562 communities (410 shown, 152 thin omitted)
+- Extraction: 90% EXTRACTED · 10% INFERRED · 0% AMBIGUOUS · INFERRED: 1690 edges (avg confidence: 0.91)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d1694dd0`
+- Built from commit: `a054cf0a`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - workspace/ui/index.tsx
 - no_wait
-- yandex_card
+- Yandex Market Connector
 - merlion-client.ts
 - system-health/ui/index.tsx
-- megamarket_connector/server.py
+- log_event
 - mcp-core/tests/test_browser_handoff.py
 - useSearchStore
 - _clear_wb_cache
@@ -32,10 +34,10 @@
 - _patch_fetch
 - compare-connector/tests/test_server.py
 - test_http_tier.py
-- detmir_categories
+- detmir_connector/server.py
 - test_chrome_cdp_stealth.py
 - _patch_questions
-- compare_verify_offer
+- compare_prices
 - test_stdio_probe.py
 - marketplace-relevance.ts
 - netlab-price-feed.ts
@@ -48,20 +50,20 @@
 - StdioProbe
 - memory-auth-store.ts
 - card-verifiers.ts
-- ollama-analysis-narrator.ts
+- structured-narrator.ts
 - test_redact.py
-- SourceAdapter
+- Как получить доступ
 - functools
 - e2e_stdio_check.py
 - test_helpers.py
 - offers/ui/index.tsx
 - Animation Recipes
 - megamarket-connector/tests/test_server.py
-- watchlist-checker.ts
+- search/src/app.ts
 - aliexpress-connector/tests/test_server.py
 - test_output_schema.py
-- raw_browser
-- marketplace-connector/tests/test_server.py
+- aliexpress-connector/tests/test_parser_live.py
+- useUserStore
 - test_resilience_properties.py
 - basket/ui/index.tsx
 - test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach
@@ -91,65 +93,65 @@
 - search-service.ts
 - test_skills_parity.py
 - SearchHistory
-- validateGroundedNarration
+- types
 - Animation Audit Playbook
 - prices_from_tile
-- analysis/store/index.ts
+- Any
 - analyze.ts
 - BasketStore
 - analysis-narrator.ts
 - analysis/src/app.ts
 - Pacer
-- Any
+- shared/lib/index.ts
 - test_handoff_reporting.py
 - watchlist/ui/index.tsx
-- citilink_selfcheck
+- Citilink Connector
 - test_pagination_wrap.py
 - model_routing_eval.py
-- Any
+- cian_connector/server.py
 - test_pacing.py
 - stub_html
 - test_public_contract_snapshot.py
-- dns_selfcheck
+- json
 - lamoda-connector/tests/test_search_extractor_dom.py
 - yandex-connector/tests/test_server.py
 - service-kit/package.json
 - test_dependency_parity.py
 - test_search_parser_live.py
 - Wildberries Connector
-- packages_contracts_dist_index_product
+- offer-assessment.ts
 - ozon-connector/tests/test_server.py
 - coerce_price
 - taobao-connector/tests/test_server.py
 - citilink-connector/tests/test_server.py
 - dns-connector/tests/test_server.py
-- aliexpress_selfcheck
+- Anti-bot reality, source by source
 - resilience.py
 - _run
 - test_safe_get_text_does_not_retry_http_status_errors
-- analysis/package.json
+- deepseek-harness-narrator.ts
 - gateway/package.json
 - firewall_pow.py
 - mcp-core/tests/conftest.py
-- useUserStore
+- react
 - test_search_login_wall_live_dom.py
-- _skill_dir
+- evaluate-procurement.ts
 - aliexpress_connector/server.py
 - English version
 - _healthy_selfcheck_responder
 - marketplace-connector
 - test_card_verification_records.py
 - citilink-agent.mjs
-- cian_connector/server.py
+- wb_connector/models_output.py
 - test_model_routing_eval.py
 - error_payload
 - test_cdp_budget.py
 - Apple Design
-- taobao_card
+- watchlist-checker.ts
 - server.json
 - contracts/src/index.ts
 - search/package.json
-- backup-state.py
+- lamoda-connector/tests/test_shape_reference.py
 - MarketOffer
 - avito-connector/tests/test_server.py
 - capture
@@ -158,14 +160,14 @@
 - test_ssr.py
 - identity/package.json
 - mcp_wire.py
-- test_contract.py
+- _parse_search_items
 - Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка
 - storefront-distributor-adapter.ts
-- cmd_doctor
-- aliexpress-connector/tests/test_parser_live.py
+- _check_final_host
+- transport/__init__.py
 - _patch_graphql_response
 - b2b-distributor-adapter.ts
-- diagnose_drift.py
+- fake_selfcheck
 - product-from-query.ts
 - [2.2.0] — 2026-09-11
 - identity/src/http/routes.ts
@@ -175,19 +177,19 @@
 - What You Must Do When Invoked
 - compilerOptions
 - quality-eval.ts
-- LoginLimiter
+- identity/src/app.ts
 - basket-tools.ts
-- log_event
-- fake_selfcheck
+- test_handoff_liveness_consistency.py
+- Detsky Mir Connector
 - package.json
 - The Fixes
 - Cross-Marketplace Price Comparison
 - Практики (54)
-- run_server
+- v2.0.0 Security / privacy research
 - resilience.test.ts
 - domtest.py
 - _FakeWs
-- Contributor Covenant Code of Conduct
+- Security
 - compare/ui/index.tsx
 - error_payload
 - test_dsh_bundle.py
@@ -196,24 +198,24 @@
 - success
 - _FakeResponse
 - fake_fetch
-- dns-connector/tests/test_card_extractor_dom.py
+- zone_snippets
 - megamarket-connector/tests/test_parser_live.py
 - compare-models.ts
 - test_resilience.py
 - avito_connector/server.py
 - grounded-narration.ts
-- citilink_card
+- citilink_connector/server.py
 - contracts/package.json
 - Prototyping Variants
-- zone_snippets
+- v1.2.0 — шесть новых маркетплейсов и один общий сервер
 - ru-marketplace-mcp/package.json
 - settings.json
-- pathlib
+- test_check_provenance_gate.py
 - WatchlistStore
 - decision_inspect
-- cian_search
+- ozon_connector/models_output.py
 - check_no_print.py
-- dependencies
+- aliexpress_card
 - _run_js_expression
 - analysis/tsconfig.json
 - check_versions.py
@@ -223,17 +225,17 @@
 - Deep Research: ru-marketplace-mcp 2.0.0
 - Tracker
 - parametrize
-- taobao-connector/tests/test_shape_reference.py
+- test_card_extractor_live_dom.py
 - test_ozon_selfcheck_includes_runtime_identity
 - taobao-connector/tests/test_search_extractor_dom.py
-- v1.2.0 — шесть новых маркетплейсов и один общий сервер
+- Ozon Connector
 - Clock
 - Finding Animation Opportunities
-- test_main.py
+- Contributor Covenant Code of Conduct
 - compilerOptions
 - gateway/tsconfig.json
 - identity/tsconfig.json
-- Megamarket Connector
+- DNS-Shop Connector
 - search/tsconfig.json
 - test_all_requested_sources_missing_is_an_error
 - test_the_graphql_request_carries_a_referer_for_the_sku
@@ -247,18 +249,18 @@
 - contracts/tsconfig.json
 - 2. Выбранные приёмы (по убыванию пользы)
 - cdp-proxy.py
-- price-trend/ui/index.tsx
+- Configuration
 - wb-connector/tests/test_parser_live.py
 - Чек-лист выпуска релиза
 - v1.3.0 — MPStats и разбор аудита
 - test_cache_serves_a_repeated_successful_read
-- marketplace_connector/__init__.py
+- test_main.py
 - test_search_maps_non_json_to_parser_drift
 - test_a_graphql_error_block_is_reported_verbatim
 - test_a_non_200_carries_a_body_preview
-- compare_prices
+- marketplace_sources
 - ozon_connector/server.py
-- _fetch_search
+- wb_connector/settings.py
 - FakeClock
 - test_search_calls_url_parse_before_searching
 - test_cache_does_not_remember_a_rate_limit
@@ -270,17 +272,18 @@
 - clear_cache
 - test_anti_bot_challenge_dom.py
 - test_port_probe_targets_loopback_only
-- test_storefront_search.py
+- QualityEvaluator
 - _patch_tier1
 - _RecordingPacer
 - test_challenge_recovery_reads_browser_again_and_caches_only_success
 - Внешние подходы: native vision, challenge UX, browser-резильентность
+- ru-marketplace-mcp/README.md
 - _drifted_values_search_html
-- _avito_selfcheck_impl
-- dom.py
+- resolve_transport
+- citilink-connector/tests/test_card_extractor_dom.py
 - test_probe_session_never_raises
 - test_probe_session_reports_reachable_when_only_the_playwright_attach_fails
-- test_model_routing_eval_verdict.py
+- _win_job_runner.py
 - _RawCdpPage
 - test_fetch_composer_reports_cdp_navigation_block_as_blocked
 - test_fetch_composer_times_out_blocking_curl_and_falls_back_to_cdp
@@ -288,7 +291,7 @@
 - no_delay
 - capture
 - entrypoint.sh
-- dns_card
+- Slot
 - v2.0.0 operations and evaluation sources
 - taobao
 - NavigationBudget
@@ -298,7 +301,7 @@
 - test_port_probe_reports_true_and_closes_its_socket
 - test_a_dead_browser_does_not_break_the_search
 - test_login_wall_markers_body_text_branch
-- parametrize
+- test_source_warnings.py
 - find_chrome
 - Wildberries Connector
 - test_login_wall_markers_are_gated_on_anchor_count
@@ -306,13 +309,13 @@
 - Cian Connector
 - narration-stats.ts
 - test_parse_product_survives_a_non_dict_input
-- basket-routes.test.ts
+- lamoda-connector/tests/test_search_extractor_live_dom.py
 - load
 - Adding a marketplace
 - Megamarket Connector
 - test_root_check_is_true_for_uid_zero
-- _sync_curl_get
-- json
+- avito_connector/settings.py
+- pydantic
 - test_socket_module_is_the_real_one
 - test_cdp_url_uses_the_configured_host
 - Точность подбора — проверка реализации, 2026-10-08
@@ -322,9 +325,9 @@
 - test_distribution_contract.py
 - Fixed
 - Cian Connector
-- basket-store.ts
-- history-routes.test.ts
-- detmir-connector/tests/test_parser_live.py
+- detmir_connector/settings.py
+- basket-routes.test.ts
+- pathlib
 - _no_cache
 - test_login_wall_markers_title_branch
 - test_login_wall_markers_read_the_document_title_per_payload_kind
@@ -334,70 +337,70 @@
 - test_login_wall_markers_ignore_missing_and_garbage_fields
 - test_anti_bot_challenge_is_gated_on_zero_items
 - test_anti_bot_challenge_honors_the_legacy_marker_and_ignores_garbage
-- _cian_selfcheck_impl
+- ozon_connector/settings.py
 - The list
 - RELEASE NOTES — v1.5.0 (2026-08-16)
 - CacheStats
 - pytest
-- YandexProduct
+- price-trend/ui/index.tsx
 - Design Engineering
-- taobao_connector/models_output.py
+- Citilink Connector
 - yandex_connector/shape_reference.py
 - Component Building Principles
 - test_search_price_rub_ignores_intermediate_seller_prices
-- test_cdp_transport.py
+- test_search_offer_integrity.py
 - ru-marketplace-mcp
 - test_source_selection.py
 - office-agent/package.json
-- goto
+- dependencies
 - test_no_search_tool_is_exposed
-- Security
-- compare_connector/models_output.py
-- identity/src/app.ts
+- Fixed
+- [1.5.0] — 2026-08-16
+- packages_service_kit_dist_index
 - The Animation Decision Framework
-- offers/ui/index.test.tsx
-- _win_job_runner.py
+- run_server
+- Cross-Marketplace Price Comparison
 - clip-path for Animation
 - Performance Rules
 - .get
 - Gesture and Drag Interactions
-- offline_cdp_probe
+- marketplace-connector/tests/test_server.py
 - eval-search.mjs
-- raise_tool_error
+- HandoffBusyError
 - test_sources_run_concurrently
 - CSS Transform Mastery
 - The Sonner Principles (Building Loved Components)
-- browser
-- Участие в проекте
+- test_cdp_transport.py
+- AliExpress connector
 - v2.4.2 — 2026-09-19
 - chrome-vnc-tunnel.sh
-- Безопасность
+- AliExpress connector
 - Multi-model routing run — 2026-09-17
 - v1.2.1 — правки по итогам стороннего ревью
 - RELEASE NOTES — v1.4.1 (2026-08-08)
-- RELEASE NOTES — v1.4.0 (2026-08-08)
-- transport/__init__.py
+- scripts
+- test_review_regressions.py
 - Spring Animations
 - search
-- Ozon Connector
+- _posted_at
 - _no_cache
-- check_coverage_floor.py
+- compare_connector/models_output.py
 - AGENTS.md
 - v2.0 work packages
 - test_cache_can_be_disabled_by_ttl_zero
 - RELEASE NOTES — v1.5.1 (2026-08-16)
 - Q: Как не показывать менеджеру технические термины в ответах Qwen?
-- mcp_startup.py
+- detmir-connector/tests/test_parser_live.py
 - test_card_rejects_input_without_a_sku
 - graphify reference: query, path, explain
 - Переход Price Radar на vLLM
 - mcp_core
-- Stitch + бренд PEREMENA
-- First successful marketplace query
-- lamoda-connector/tests/test_shape_reference.py
+- lamoda_connector/settings.py
+- devDependencies
+- marketplace_connector/__init__.py
 - test_fetch_composer_does_not_cache_a_block
 - test_selfcheck_graphql_down_is_inconclusive
-- _relevance_warnings
+- test_storefront_search.py
 - v1.3.1 — надёжность экстракторов
 - ru-marketplace-mcp v2.3.0
 - Core Philosophy
@@ -405,14 +408,14 @@
 - mcp_core_transport
 - mcp_core_transport_cdp_budget
 - wb_connector
-- merge_card_collections
+- yandex_connector/settings.py
 - graphify reference: add a URL and watch a folder
 - graphify reference: commit hook and native CLAUDE.md integration
 - graphify reference: incremental update and cluster-only
-- AuthStore
+- Yandex Market Connector
 - check-env.sh
 - v1.6.1
-- DeepSeek Harness в копайлота Price Radar
+- backup-state.py
 - v2.4.0 — 2026-09-18
 - v2.4.1 — 2026-09-18
 - Lamoda Connector
@@ -426,8 +429,8 @@
 - PULL_REQUEST_TEMPLATE.md
 - AGENT_PREAMBLE.md
 - test_fetch_debug_never_leaks_tier1_exception_secrets
-- v1.8.0
-- cian_connector/settings.py
+- ru-marketplace-mcp for DeepSeek Harness
+- aliexpress_connector/models_output.py
 - test_search_collections_prefers_the_richest_bundle
 - v2.0.0 MCP protocol research
 - test_search_rejects_a_malformed_location_id
@@ -451,37 +454,38 @@
 - lamoda-connector/tests/conftest.py
 - test_zone_search_reads_the_first_screen_when_collections_are_absent
 - marketplace-connector/tests/conftest.py
-- test_snapshot_and_resume_cannot_overlap
+- DNS-Shop Connector
 - test_parse_search_still_falls_back_to_schema_org_when_zone_is_missing
-- taobao_connector/settings.py
+- Headed Chrome + VNC (прогрев антибота)
 - ПЕРЕМЕНА Price Radar — MVP
 - Мини-брендбук PEREMENA для Price Radar
 - megamarket-connector/tests/conftest.py
-- Headed Chrome + VNC (прогрев антибота)
+- README.md
 - IT_SCOPE.md
 - ozon-connector/tests/conftest.py
 - taobao-connector/tests/conftest.py
 - yandex-connector/tests/conftest.py
-- cian-connector/tests/test_shape_reference.py
+- Stitch + бренд PEREMENA
 - apps_web_src_features_analysis_index_applychatresult
 - Authenticated transport: driving your own Chrome
 - deploy.sh
-- Lamoda Connector
-- UpstreamTimeoutError
+- Contributing
+- Участие в проекте
 - Modular Sliced Design во фронте
 - test_ozon_search_reports_actionable_cdp_block
-- main
-- Contributing
+- RELEASE NOTES — v1.4.0 (2026-08-08)
+- handoff_diagnostics
 - Taobao Connector
 - aliexpress_connector
-- test_tier1_proxy_is_passed_as_an_argument_not_an_env_var
+- _resume_note
 - _patch_page
-- Taobao Connector
+- raw_browser
 - avito_connector
 - citilink_connector
-- test_wb_search_storefront_does_not_fall_back_to_search_goods
+- compare_connector/__main__.py
 - paramiko
-- Contributors / Участники
+- ImageDelivery
+- TransportConfig
 - ref_vllm_analysis_narrator_js
 - ozon_connector
 - 2026-10-09-conversation-controls-tdd.md
@@ -495,12 +499,12 @@
 - test_search_deduplicates_by_snippet
 - test_card_extracts_the_star_distribution
 - test_card_without_ratings_returns_none_not_zero
-- examples/README.md
+- merge_card_collections
 - test_shell_verdict_requires_the_product_page_id
 - test_wb_search_storefront_uses_captured_v18_products
-- Проверка DeepSeek Harness, 2026-11-22
-- MarketplaceSourcesResponse
-- test_windows_candidates_survive_missing_program_files_vars
+- validateGroundedNarration
+- AuthStore
+- citilink_connector/settings.py
 - apps_web_src_entities_user_index_useuserstore
 - apps_web_src_features_search_index_startsearch
 - test_renamed_field_families_are_a_parser_question_not_a_shell
@@ -521,17 +525,17 @@
 - test_port_probe_reports_false_when_nothing_listens
 - test_number_coercion
 - test_zone_undiscounted_row_treats_the_base_price_as_the_everyday_price
-- _price_unit
+- BearerAuthMiddleware
 - test_search_falls_back_to_ldjson_when_state_is_unreadable
-- test_jitter_leaves_the_normal_gap_alone
-- test_an_overridden_gap_cannot_undercut_the_penalty
+- megamarket_connector/settings.py
+- Taobao Connector
 - test_zone_search_takes_the_ids_from_the_offer_not_the_family
 - test_card_survives_an_unparseable_page
-- test_one_success_clears_the_count
+- avito_connector/__main__.py
 - test_merge_never_lets_an_empty_patch_clobber_real_data
-- test_concurrent_callers_do_not_both_skip_the_gap
-- test_a_zero_gap_disables_pacing
-- test_the_gap_can_be_overridden_per_call
+- cian_connector/__main__.py
+- citilink_connector/__main__.py
+- detmir_connector/__main__.py
 - install.sh
 - apps_web_src_entities_analysis_index_useanalysisstore
 - test_parse_search_prefers_zone_rows_over_the_plus_only_fallback
@@ -550,77 +554,90 @@
 - apps_web_src_features_search_index_useoffercolumns
 - apps_web_src_features_search_index_useoffertable
 - test_candidates_never_contain_empty_entries
-- test_card_with_a_login_worded_product_name_parses_and_is_not_a_wall
-- test_card_survives_a_drifted_description_images_with_a_warning
-- test_selfcheck_title_less_wall_is_inconclusive_never_drift
-- test_selfcheck_anti_bot_page_is_inconclusive
-- test_selfcheck_genuine_challenge_is_inconclusive_blocked
-- test_selfcheck_runs_the_shape_canary_past_hidden_challenge_text
-- test_selfcheck_cries_shape_drift_when_the_price_family_vanishes
+- dns_connector/__main__.py
+- lamoda_connector/__main__.py
+- offline_cdp_probe
+- megamarket_connector/__main__.py
+- ozon_connector/__main__.py
+- test_tier1_proxy_is_passed_as_an_argument_not_an_env_var
+- taobao_connector/__main__.py
 - test_zone_snippets_ignore_tiles_that_are_not_offers
+- wb_connector/__main__.py
+- test_wb_search_storefront_does_not_fall_back_to_search_goods
+- yandex_connector/__main__.py
+- test_degraded_yandex_rows_never_rank_with_a_subscription_price
+- test_wildberries_adapter_tolerates_a_no_results_response
+- test_wb_search_storefront_empty_products_is_no_results
+- test_windows_candidates_survive_missing_program_files_vars
 - test_search_rounds_float32_ratings
+- test_jitter_leaves_the_normal_gap_alone
+- test_an_overridden_gap_cannot_undercut_the_penalty
+- test_one_success_clears_the_count
+- test_concurrent_callers_do_not_both_skip_the_gap
+- test_a_zero_gap_disables_pacing
+- test_the_gap_can_be_overridden_per_call
 - test_search_reports_both_prices_separately
 
 ## God Nodes (most connected - your core abstractions)
-1. `Итерации` - 146 edges
+1. `Итерации` - 157 edges
 2. `compare_prices()` - 105 edges
 3. `TransportDownError` - 87 edges
 4. `raise_tool_error()` - 77 edges
 5. `log_event()` - 72 edges
 6. `marketplace_sources()` - 68 edges
-7. `SourceAdapter` - 51 edges
+7. `SourceAdapter` - 52 edges
 8. `ParserDriftError` - 49 edges
-9. `compare_sources()` - 45 edges
-10. `useSearchStore` - 45 edges
+9. `useSearchStore` - 45 edges
+10. `compare_sources()` - 45 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Архитектурные границы` --references--> `SourceAdapter`  [INFERRED]
-  AGENTS.md → apps/search/src/domain/source-adapter.ts
-- `Проектный поток` --references--> `SourceAdapter`  [INFERRED]
-  .codex/orchestration.md → apps/search/src/domain/source-adapter.ts
-- `Проектные инварианты` --references--> `SourceAdapter`  [INFERRED]
-  .codex/review.md → apps/search/src/domain/source-adapter.ts
-- `2026-09-24 — дистрибьюторы без API (повторная проверка)` --references--> `SourceAdapter`  [INFERRED]
-  docs/PROJECT_CONTEXT.md → apps/search/src/domain/source-adapter.ts
-- `2026-10-02 — единая политика AGENTS.md` --references--> `SourceAdapter`  [INFERRED]
-  docs/PROJECT_CONTEXT.md → apps/search/src/domain/source-adapter.ts
+- `2026-10-05 — разговор не стирает таблицу, наличие без пустой таблицы` --references--> `tableFacts()`  [INFERRED]
+  docs/PROJECT_CONTEXT.md → apps/analysis/src/application/analyze.ts
+- `2.1 Проверка фактов в тексте модели вместо сверки целых предложений — главный выигрыш` --references--> `validateGroundedNarration()`  [INFERRED]
+  docs/research/2026-10-28-agentic-search-architecture.md → apps/analysis/src/application/grounded-narration.ts
+- `2.3 detmir: «цена, которой нет на странице, и не находит h1» — **не воспроизводится**` --references--> `price()`  [INFERRED]
+  mcp-servers/ru-marketplace-mcp/docs/archive/AUDIT_REPORT_2026-08_v1.2.0-snapshot.md → apps/analysis/src/application/procurement-dialogue.ts
+- `RED → GREEN` --references--> `isHelpRequest()`  [INFERRED]
+  docs/deepseek-harness.tdd.md → apps/analysis/src/application/prompt-intent.ts
+- `2026-11-22 — локальный копайлот через DeepSeek Harness` --references--> `isHelpRequest()`  [INFERRED]
+  docs/PROJECT_CONTEXT.md → apps/analysis/src/application/prompt-intent.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (549 total, 165 thin omitted)
+## Communities (562 total, 152 thin omitted)
 
 ### Community 0 - "workspace/ui/index.tsx"
-Cohesion: 0.11
-Nodes (18): apps_web_src_features_export_index_exportapi, Monitor(), money, Metrics(), OfferCard(), prefersReducedMotion(), outcomeNote(), SourceGrid() (+10 more)
+Cohesion: 0.14
+Nodes (15): apps_web_src_features_export_index_exportapi, Monitor(), Metrics(), OfferCard(), outcomeNote(), SourceGrid(), sourceLabels, sources (+7 more)
 
 ### Community 1 - "no_wait"
 Cohesion: 0.03
 Nodes (47): v9 returns fully-populated products, so one request is enough. The old two-step…, A stale result beats no result — but the caller must be told., A page of delisted items is worse than an error if it looks like an answer., Unrecoverable ids used to be parser_drift; with v9 primary they mean 'nothing'.…, test_wb_card_string_zero_quantity_is_not_in_stock(), scenario(), test_wb_root_info_coerces_string_imt_id(), scenario() (+39 more)
 
-### Community 2 - "yandex_card"
-Cohesion: 0.06
-Nodes (43): Avito — hard IP firewall, workable API behind it, Detsky Mir — open JSON API, refused by address, Ozon — needs your browser, Shipped sources, Wildberries — no resistance, Yandex Market — captcha present but dormant, Gotchas, The price field that matters most (+35 more)
+### Community 2 - "Yandex Market Connector"
+Cohesion: 0.22
+Nodes (8): DSH activation, Gotchas, The price field that matters most, Tools, Trust boundary, When to use, Workflow patterns, Yandex Market Connector
 
 ### Community 3 - "merlion-client.ts"
 Cohesion: 0.17
 Nodes (25): arrayOfString(), candidateItemIds(), endpointOf(), escapeXml(), floatOf(), intOf(), matchKind(), MERLION_ENDPOINT_PROD (+17 more)
 
 ### Community 4 - "system-health/ui/index.tsx"
-Cohesion: 0.25
-Nodes (14): adminAlerts(), formatTime(), narrationSummary(), percent(), sourceTone, systemHealthApi, trendPoints(), AdminAlertBanner() (+6 more)
+Cohesion: 0.11
+Nodes (22): useLogin(), LoginPage(), Settings(), apiBase, logoUrl, adminAlerts(), formatTime(), narrationSummary() (+14 more)
 
-### Community 5 - "megamarket_connector/server.py"
-Cohesion: 0.07
-Nodes (53): Every CDP adapter must map its connector's typed model onto MarketOffer., test_cdp_source_adapters_map_their_fields(), megamarket_search(), MegamarketCardResponse, MegamarketSearchItemOut, MegamarketSearchResponse, MegamarketSelfcheckResponse, MetaOut (+45 more)
+### Community 5 - "log_event"
+Cohesion: 0.05
+Nodes (68): Logger, _available_sources(), Import each marketplace connector defensively. A missing optional dependency…, log_event(), make_stderr_logger(), Any, Log a loud warning when an HTTP server binds beyond loopback. ``run_server``…, _warn_if_exposed() (+60 more)
 
 ### Community 6 - "mcp-core/tests/test_browser_handoff.py"
-Cohesion: 0.12
-Nodes (15): gc, call(), Ownership, bounded recovery and cancellation checks without real browser data., The lifetime cap moved 300 s -> 900 s with R2 (2026-09-18). R2 aligns the…, test_challenge_worker_does_not_hold_caller_closure_or_payload(), test_duration_has_hard_fifteen_minute_cap(), test_expired_retry_cleanup_cannot_create_two_replacements(), test_extractor_failure_releases_retained_page() (+7 more)
+Cohesion: 0.06
+Nodes (43): gc, UpstreamTimeoutError, blocked(), browser(), call(), fixture, parametrize, Ownership, bounded recovery and cancellation checks without real browser data. (+35 more)
 
 ### Community 7 - "useSearchStore"
-Cohesion: 0.06
-Nodes (37): searchApi, api, api, entry(), readSelectedSources(), SearchState, api, useSearchStore (+29 more)
+Cohesion: 0.13
+Nodes (18): searchApi, api, api, readSelectedSources(), SearchState, api, useSearchStore, writeSelectedSources() (+10 more)
 
 ### Community 8 - "_clear_wb_cache"
 Cohesion: 0.05
@@ -628,27 +645,27 @@ Nodes (39): _clear_wb_cache(), parametrize, Caching a blip would turn one bad mo
 
 ### Community 9 - "ProductIdentity"
 Cohesion: 0.11
-Nodes (40): _field(), identity_from_mapping(), IdentityMatch, match_product_identity(), normalize_gtin(), normalize_identifier(), normalize_model(), normalize_mpn() (+32 more)
+Nodes (41): WP1 — Evidence model, _field(), identity_from_mapping(), IdentityMatch, match_product_identity(), normalize_gtin(), normalize_identifier(), normalize_model() (+33 more)
 
 ### Community 10 - "wb_connector/server.py"
 Cohesion: 0.03
-Nodes (158): [1.1.0] — 2026-07-26, Fixed, Добавлено, Изменено, Навыки, Не сделано намеренно, The Ozon seller-details refusal (v1.1.0), 8а. Навыки: по одному на коннектор (+150 more)
+Nodes (152): order(), [1.1.0] — 2026-07-26, Fixed, Добавлено, Изменено, Навыки, Не сделано намеренно, The Ozon seller-details refusal (v1.1.0) (+144 more)
 
 ### Community 11 - "browser_handoff.py"
-Cohesion: 0.10
-Nodes (37): Challenge, close_handoffs(), _duration_s(), _env_seconds(), _expired(), get_handoff_id(), handoff_diagnostics(), has_pending_handoff() (+29 more)
+Cohesion: 0.15
+Nodes (23): Challenge, close_handoffs(), _expired(), get_handoff_id(), has_pending_handoff(), _key(), _Lease, _max_leases() (+15 more)
 
 ### Community 12 - "cian-connector/tests/test_server.py"
 Cohesion: 0.06
 Nodes (49): Cian (cian.ru) MCP connector — Russian real-estate listings., _card_body(), _no_cache(), _ok(), _patch_card(), _patch_search(), fake(), fixture (+41 more)
 
 ### Community 13 - "get_text_budgeted"
-Cohesion: 0.09
-Nodes (27): get_text_budgeted(), _drain(), _once(), GET ``url`` under a hard wall-clock budget, returning ``(status, text, err)``.…, make_client(), AsyncClient, parametrize, Tests for ``get_text_budgeted`` — the wall-clock-bounded HTTP read. These… (+19 more)
+Cohesion: 0.07
+Nodes (29): get_text_budgeted(), _drain(), _once(), PoliteGate, Protocol, GET ``url`` under a hard wall-clock budget, returning ``(status, text, err)``.…, Anything that can space out requests. Structural, not nominal, so a connector…, make_client() (+21 more)
 
 ### Community 14 - "Changelog"
-Cohesion: 0.03
-Nodes (63): [1.1.0] — 2026-07-26 (English), [1.2.0] — 2026-07-28 (English), [1.2.1] — 2026-07-28, [1.2.1] — 2026-07-28 (English), [1.3.0] — 2026-07-30 (English), [1.3.1] — 2026-08-04, [1.5.0] — 2026-08-16, [1.5.1] — 2026-08-16 (+55 more)
+Cohesion: 0.04
+Nodes (55): [1.2.1] — 2026-07-28, [1.2.1] — 2026-07-28 (English), [1.3.0] — 2026-07-30, [1.3.0] — 2026-07-30 (English), [1.3.1] — 2026-08-04, [1.5.1] — 2026-08-16, [1.6.0] — 2026-08-20, [1.6.1] — 2026-09-09 (+47 more)
 
 ### Community 15 - "_patch_fetch"
 Cohesion: 0.24
@@ -659,12 +676,12 @@ Cohesion: 0.05
 Nodes (43): parametrize, Offline tests for cross-marketplace comparison. Each marketplace's search is…, Detsky Mir has no working text search, so it must not join a text comparison.…, Rejected either by the tool's own check or by pydantic's min_length. Both are…, Ozon reports prices as text; MarketOffer.price_rub is a float. Passing the raw…, A 0.0 would rank a dead listing as the cheapest option., A negative is not a price. Ranking one would crown it the cheapest offer, so it…, inf is not a price either: ``10**400`` blows up ``float()`` with OverflowError,… (+35 more)
 
 ### Community 17 - "test_http_tier.py"
-Cohesion: 0.07
-Nodes (37): _proxy(), get_text_with_retries(), proxy_from_env(), AsyncClient, RateLimiter, GET ``url`` and return ``(status_code, body_text)``. Retries genuine transport…, First non-empty proxy URL among ``env_names``, then the standard vars. Lets a…, Serialises requests so consecutive calls stay ``min_gap_s`` apart. (+29 more)
+Cohesion: 0.05
+Nodes (39): _proxy(), parametrize, Path, The case-run verdict must be machine-checkable (independent review,…, A partial route is not usable for assignment (protocol section 8)., main() returns 0 only for a clean run — that is the whole point of ok., test_a_partial_run_is_not_ok_and_missing_counts_as_failed(), test_the_report_exposes_the_new_fields() (+31 more)
 
-### Community 18 - "detmir_categories"
-Cohesion: 0.06
-Nodes (59): alias(), [1.0.0] — 2026-07-26, Added, Not included, and why, Removed, The Detsky Mir search trap, Detsky Mir Connector, Gotchas (+51 more)
+### Community 18 - "detmir_connector/server.py"
+Cohesion: 0.07
+Nodes (57): Added, The Detsky Mir search trap, The Wildberries search trap, Traps and refusals worth their own section, card(), DetmirCardResponse, DetmirCategoriesResponse, DetmirCategory (+49 more)
 
 ### Community 19 - "test_chrome_cdp_stealth.py"
 Cohesion: 0.06
@@ -674,77 +691,77 @@ Nodes (29): CompletedProcess, _completed(), _FakeBrowser, _FakeCdp, _FakeContext
 Cohesion: 0.04
 Nodes (63): _catalog_payload(), _patch_questions(), _question(), _questions_payload(), A product nobody has asked about returns questions: null, not []., take is capped at 30 upstream, so limit=45 must walk two pages., A page smaller than the cap means the pool is exhausted., Filtering after fetching must not silently shrink the caller's result. (+55 more)
 
-### Community 21 - "compare_verify_offer"
-Cohesion: 0.06
-Nodes (38): allow_inf_nan, [1.9.0] — 2026-09-09, [2.0.1] — 2026-09-09, Added, Fixed, Добавлено, Исправлено, 4. Ask for a comparison, then verify (+30 more)
+### Community 21 - "compare_prices"
+Cohesion: 0.05
+Nodes (59): allow_inf_nan, source(), [1.7.0] — 2026-09-09, [1.9.0] — 2026-09-09, [2.0.1] — 2026-09-09, [2.1.0] — 2026-09-09, Added, Added (+51 more)
 
 ### Community 22 - "test_stdio_probe.py"
 Cohesion: 0.16
 Nodes (23): Step 7d - MCP server (only if --mcp flag), main(), command(), fixture, MonkeyPatch, parametrize, Path, Popen (+15 more)
 
 ### Community 23 - "marketplace-relevance.ts"
-Cohesion: 0.13
-Nodes (37): assessMarketplaceOfferRelevance(), brandIdentityTokens(), capacitiesGb(), categorySelfTokens(), compactAlnum(), compactIdentity(), escapeRegExp(), FOREIGN_CATEGORY_MARKERS (+29 more)
+Cohesion: 0.08
+Nodes (53): assessMarketplaceOfferRelevance(), brandIdentityTokens(), capacitiesGb(), categorySelfTokens(), compactAlnum(), compactIdentity(), escapeRegExp(), FOREIGN_CATEGORY_MARKERS (+45 more)
 
 ### Community 24 - "netlab-price-feed.ts"
-Cohesion: 0.10
-Nodes (28): cleanNetlabArticle(), decodeXml(), detached(), downloadNetlabFeed(), ENTITIES, identityTokens(), inflateFirstZipEntry(), isNetlabCandidate() (+20 more)
+Cohesion: 0.09
+Nodes (29): cleanNetlabArticle(), decodeXml(), detached(), downloadNetlabFeed(), ENTITIES, identityTokens(), inflateFirstZipEntry(), isNetlabCandidate() (+21 more)
 
 ### Community 25 - "offer"
-Cohesion: 0.07
-Nodes (46): offer(), The warning is useless if it does not travel with the comparison., A Plus-only price must not be presented as the cheapest available. Yandex's…, Found but no price' is information; dropping it would hide stock reality., The core resilience promise: three sources answering still beats nothing., Replace the per-marketplace search implementations. ``SOURCES`` is patched…, Anti-bot blocks and ordinary bugs need different responses, so they differ., Not installed' needs a different fix than 'refused us', so they differ. (+38 more)
+Cohesion: 0.08
+Nodes (41): offer(), The warning is useless if it does not travel with the comparison., A Plus-only price must not be presented as the cheapest available. Yandex's…, Found but no price' is information; dropping it would hide stock reality., The core resilience promise: three sources answering still beats nothing., Replace the per-marketplace search implementations. ``SOURCES`` is patched…, Anti-bot blocks and ordinary bugs need different responses, so they differ., Not installed' needs a different fix than 'refused us', so they differ. (+33 more)
 
 ### Community 26 - "test_runtime.py"
 Cohesion: 0.06
 Nodes (36): _FakeMCP, parametrize, Tests for ``mcp_core.runtime`` — transport selection for the connectors. These…, A path without a leading slash is normalised rather than rejected., A typo'd transport must fail loudly, not silently fall back to stdio. Silent…, A blank port falls back to the default; a non-numeric one is an error., A stray MCP_HTTP_PORT must not fail a stdio launch that never uses it.…, The stdio path must pass transport='stdio' and no host/port kwargs. Passing… (+28 more)
 
 ### Community 27 - "test_live_payload_contract.py"
-Cohesion: 0.09
-Nodes (31): _parse_search_items(), _posted_at(), Publication time as an ISO-8601 string, or an honest None. The live payload…, Best-effort extraction of items + total from a js/items payload. The endpoint…, _items(), _payload(), Contract tests against a REAL ``js/items`` response.…, If upstream ever switches to seconds, do not land in 1970 or the year 57000. (+23 more)
+Cohesion: 0.15
+Nodes (20): _items(), _payload(), Contract tests against a REAL ``js/items`` response.…, These rows carry no seller object — only ``userLogo``. Reporting None is…, The original bug: one nested field took down the entire page of listings., ``location`` is an object upstream; the wire field is a string., ``str(dict)`` would pass validation and show the user Python syntax. Worse than…, Items 1 and 3 have ``location: null`` and ``addressDetailed.locationName: ""``.… (+12 more)
 
 ### Community 28 - "chrome_cdp.py"
 Cohesion: 0.05
-Nodes (53): binascii, Browser, BrowserContext, 2026-10-07 — Wildberries: живой XHR каталога через raw CDP, _browser_ws_url(), _cdp_port_open(), _CdpConnectTimeout, _chrome_candidates() (+45 more)
+Nodes (60): binascii, Browser, BrowserContext, math, _browser_ws_url(), _cdp_port_open(), cdp_setup_hint(), _chrome_candidates() (+52 more)
 
 ### Community 29 - "taobao_connector/server.py"
-Cohesion: 0.12
-Nodes (26): TaobaoSelfcheckResponse, _anti_bot_challenge(), _cdp_render(), _login_wall(), _login_wall_markers(), _page_challenge_kind(), _polite_wait(), Any (+18 more)
+Cohesion: 0.08
+Nodes (48): current_mcp_session_id(), Resolve direct and mounted tool calls; CLI probes have no MCP session., MetaOut, BaseModel, Pydantic output models for the Taobao MCP connector. Prices stay in yuan (CNY):…, Taobao carries the shared envelope unchanged., Taobao sub-check entry., TaobaoCardResponse (+40 more)
 
 ### Community 30 - "mcp-marketplace-adapter.ts"
 Cohesion: 0.05
-Nodes (75): OFFERS_PER_SOURCE, CitilinkAgentAdapter, CitilinkAgentItem, item, product, toCitilinkOffer(), browserHeaders, g102 (+67 more)
+Nodes (77): browserHeaders, g102, toWbOffer(), WB_HTTP_SEARCH_VERSIONS, wbCatalogPrice(), wbHttpSearchUrl(), WildberriesHttpAdapter, citilink() (+69 more)
 
 ### Community 31 - "StdioProbe"
-Cohesion: 0.12
-Nodes (10): BinaryIO, probe(), _probe(), ProbeError, RuntimeError, Return the next valid JSON object, or ``None`` on EOF/timeout., The child exited, timed out, or returned an invalid/error response., Drain both pipes concurrently; only the queue read waits for a deadline. Each… (+2 more)
+Cohesion: 0.10
+Nodes (15): argparse, BinaryIO, probe(), _probe(), main(), measure(), Path, Measure stdio startup: initialize + tools/list latency for MCP servers. This is… (+7 more)
 
 ### Community 32 - "memory-auth-store.ts"
 Cohesion: 0.17
 Nodes (13): PasswordChange, defaultUsers(), DUMMY_HASH, hashPassword(), hashPasswordAsync(), makeUser(), MemoryAuthStore, parseUserLines() (+5 more)
 
 ### Community 33 - "card-verifiers.ts"
-Cohesion: 0.09
-Nodes (21): applyCardFacts(), CardFacts, CardVerifier, money(), PRICE_TOLERANCE, availabilityOf(), createCardVerifiersFromEnv(), findLdProduct() (+13 more)
-
-### Community 34 - "ollama-analysis-narrator.ts"
 Cohesion: 0.12
-Nodes (29): recording(), RelevanceFilterInput, RelevanceFilterResult, FAILURE_MESSAGES, NarrationError, NarrationFailure, looksStronglyEnglish(), narrationNeedsRussianRetry() (+21 more)
+Nodes (17): applyCardFacts(), CardFacts, CardVerifier, money(), PRICE_TOLERANCE, availabilityOf(), findLdProduct(), flattenOzonCharacteristics() (+9 more)
+
+### Community 34 - "structured-narrator.ts"
+Cohesion: 0.12
+Nodes (28): CopilotChatAnswer, FAILURE_MESSAGES, NarrationError, NarrationFailure, looksStronglyEnglish(), narrationNeedsRussianRetry(), boundedString(), CHAT_INTENTS (+20 more)
 
 ### Community 35 - "test_redact.py"
 Cohesion: 0.09
 Nodes (37): redact_error_text(), redact_url(), _strip_userinfo(), parametrize, Tests for the secret-scrubbing helpers. Redaction is the last thing standing…, No ':' in the userinfo — a bare username is not a credential., The userinfo shape is user:pass — it contains ':'. A path-embedded '@' without…, No ':' means no credential; stripping it would mangle a valid URL. (+29 more)
 
-### Community 36 - "SourceAdapter"
-Cohesion: 0.04
-Nodes (58): allowDemoSources(), buildSearchApp(), envNumber(), registerReliability(), apps, RealTestSource, TestSource, CANARIES (+50 more)
+### Community 36 - "Как получить доступ"
+Cohesion: 0.11
+Nodes (15): DemoSourceAdapter, Compose, DNS / Ситилинк / остальные витрины, MERLION (готово к включению), NETLAB API (запасной вариант), NETLAB — прайс-лист по ссылке (live с 2026-10-07), OCS (ключ + path из OpenAPI), TREOLAN (SOAP есть, клиент не wired) (+7 more)
 
 ### Community 37 - "functools"
-Cohesion: 0.04
-Nodes (56): field_validator, functools, AvitoSettings, get_settings(), BaseSettings, Avito connector runtime settings (env-driven via AVITO_ prefix). Env vars (all…, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch() (+48 more)
+Cohesion: 0.12
+Nodes (18): functools, AliSettings, get_settings(), BaseSettings, AliExpress connector runtime settings (env-driven via ALI_ prefix)., CianSettings, get_settings(), BaseSettings (+10 more)
 
 ### Community 38 - "e2e_stdio_check.py"
 Cohesion: 0.13
-Nodes (14): mcp_client_stdio, stitch, main(), probe(), End-to-end stdio MCP check: spawn a server, speak the real protocol.…, Reject incomplete introspection even when tools/call itself succeeded., validate_sources(), parametrize (+6 more)
+Nodes (15): mcp_client_stdio, stitch, main(), probe(), End-to-end stdio MCP check: spawn a server, speak the real protocol.…, Reject incomplete introspection even when tools/call itself succeeded., validate_sources(), parametrize (+7 more)
 
 ### Community 39 - "test_helpers.py"
 Cohesion: 0.06
@@ -752,7 +769,7 @@ Nodes (17): WB answers some datacenter requests with a self-referential 307., A 
 
 ### Community 40 - "offers/ui/index.tsx"
 Cohesion: 0.06
-Nodes (61): analysisApi, applyTableFilter(), compareText(), conditionLabels, filterOffers(), groupSameOffers(), matchLabels, matchRank (+53 more)
+Nodes (58): applyTableFilter(), compareText(), conditionLabels, filterOffers(), groupSameOffers(), matchLabels, matchRank, ModelGroup (+50 more)
 
 ### Community 41 - "Animation Recipes"
 Cohesion: 0.06
@@ -762,9 +779,9 @@ Nodes (31): Accordion / collapse, Animation Recipes, Button press, Drag to dismi
 Cohesion: 0.09
 Nodes (25): _patch_post(), Offline tests for the Megamarket connector. CDP posting is monkeypatched out:…, total=10 with nothing parseable is a contradiction, not a soft warning. This…, Megamarket renaming the array must fail loudly, not return zero results., An empty array under a known key means the query matched nothing. That must…, Empty on a canary is a session problem, and must not read as drift. Reporting…, A renamed array is a real parser problem and must stay loud., The tolerant reader keeps working if the shape ever flattens. (+17 more)
 
-### Community 43 - "watchlist-checker.ts"
+### Community 43 - "search/src/app.ts"
 Cohesion: 0.07
-Nodes (29): DEFAULT_HISTORY_LIMIT, DEFAULT_SAVE_DEBOUNCE_MS, SearchRecord, dirs, compareWatch(), CHECK_PAUSE_MS, CHECK_TIMEOUT_MS, checkIntervalHours() (+21 more)
+Nodes (29): allowDemoSources(), buildSearchApp(), envNumber(), registerReliability(), CANARIES, canaryFor(), checkErrorOutcome(), DEFAULT_CANARY (+21 more)
 
 ### Community 44 - "aliexpress-connector/tests/test_server.py"
 Cohesion: 0.09
@@ -774,13 +791,17 @@ Nodes (28): _no_cache(), _patch_card(), fake_card(), _patch_search(), fixture, O
 Cohesion: 0.16
 Nodes (17): apply_compact_output_schemas(), compact_output_schema(), Any, FastMCP, Reduce a FastMCP-generated output schema to top-level field names. ``{}`` as a…, Re-write every registered tool's ``output_schema`` to the compact form. FastMCP…, _heavy_tool(), named() (+9 more)
 
-### Community 47 - "marketplace-connector/tests/test_server.py"
-Cohesion: 0.20
-Nodes (5): Offline tests for the unified marketplace server. The unified server is a mount…, A skipped source must be visible to the client, not just to stderr., Simulate the broken-install case the defensive import exists for., test_marketplace_sources_reports_what_mounted(), test_marketplace_sources_surfaces_a_skipped_source()
+### Community 46 - "aliexpress-connector/tests/test_parser_live.py"
+Cohesion: 0.12
+Nodes (17): cdp, AliExpress MCP connector., The REAL extractors run against the captured fixtures — not mocks. The offline…, Parser-to-wire: the DOM order (base, current) must yield current=min., The captured Realme tile shows an ae-pic CDN photo; it reaches the wire., The whole two-hop flow against the operator's Chrome. Excluded from CI (no…, _run(), test_card_extractor_reads_the_captured_modules() (+9 more)
+
+### Community 47 - "useUserStore"
+Cohesion: 0.05
+Nodes (44): { request }, analysisApi, { analyze, chat }, result, message(), AnalysisState, chatHistory(), ChatMessage (+36 more)
 
 ### Community 48 - "test_resilience_properties.py"
-Cohesion: 0.09
-Nodes (31): given, hypothesis, Property tests for the coercion helpers: contracts about EVERY input. Example…, One poisoned cell degrades a field, never aborts the tool., No digits anywhere means no value — and 'no value' is None, never 0., A letter means a unit/magnitude suffix ('1.2K', '15 тыс.') — digit…, 24 088', '1 057' — thousands separators are unambiguous and must parse to the…, The answer is always either one of the dict's own values or the default — a… (+23 more)
+Cohesion: 0.08
+Nodes (33): given, hypothesis, Property tests for the coercion helpers: contracts about EVERY input. Example…, One poisoned cell degrades a field, never aborts the tool., No digits anywhere means no value — and 'no value' is None, never 0., A letter means a unit/magnitude suffix ('1.2K', '15 тыс.') — digit…, 24 088', '1 057' — thousands separators are unambiguous and must parse to the…, The answer is always either one of the dict's own values or the default — a… (+25 more)
 
 ### Community 49 - "basket/ui/index.tsx"
 Cohesion: 0.19
@@ -799,8 +820,8 @@ Cohesion: 0.12
 Nodes (16): Bounded LRU cache whose entries expire after ``ttl_s`` seconds. ``ttl_s <= 0``…, TTLCache, Tests for the in-process TTL cache. Time is driven through a fake ``monotonic``…, Concurrent misses on one key must produce a single upstream call. This is what…, ttl_s=0 must make the cache inert, not merely fast-expiring., test_entry_expires_after_ttl(), test_get_or_fetch_bypasses_a_disabled_cache(), test_get_or_fetch_calls_factory_once_per_key() (+8 more)
 
 ### Community 53 - "dns-connector/tests/test_search_extractor_dom.py"
-Cohesion: 0.09
-Nodes (23): _extract(), Regression tests for the DNS search/card extractors, on a real captured DOM.…, Guard the exact mechanism of the original bug. ``closest()`` tests the element…, Real display strings from the live tiles, including the ones that broke., `.product-buy__prev` renders "54 999" with no ₽ — the old filter missed it., If the strikethrough ever glues onto the price, fail loud rather than invent.…, An "old" price under the current one is a drifted read, not a discount., A cache entry written by the previous build must not start answering nulls. (+15 more)
+Cohesion: 0.07
+Nodes (31): DNS-Shop MCP connector., _extract(), Regression tests for the DNS card extractor on a captured card page. Captured…, «от 5 751 ₽/ мес.» is the smallest number on the card — a body-scan minimum…, test_availability_is_read_from_the_avail_wrap(), test_card_extractor_reads_the_product_card(), test_card_mapping_produces_the_wire_shape(), test_the_instalment_line_is_never_the_card_price() (+23 more)
 
 ### Community 54 - "Worst-Case Catalog"
 Cohesion: 0.06
@@ -815,8 +836,8 @@ Cohesion: 0.07
 Nodes (16): parametrize, Offline tests for the operator CLI. Selfchecks are monkeypatched out — doctor's…, A typo must not silently print a Claude block for Cursor., Installed as a wheel there is no checkout, so uv run --directory is wrong., "inconclusive" alone cannot be acted on. Rate-limited, IP-banned and no-CDP all…, Connectors return sub-checks as models in some packages, dicts in others., dsh does not read claude_desktop_config.json; print its patch format., test_config_block_falls_back_to_console_scripts_outside_a_checkout() (+8 more)
 
 ### Community 57 - "shape_signature"
-Cohesion: 0.08
-Nodes (35): Reference shape signature of the REAL Avito ``js/items`` payload.…, The fields the parser actually binds to must stay in the reference. A fixture…, A rename WITHIN an alias family is tolerated; the loss of a whole family is…, Avito moved listings into catalog.items[], but the parser binds both shapes and…, test_live_payload_shape_matches_the_capture(), test_missing_required_families_reports_only_absent_families(), test_the_parser_bindings_survive_in_the_reference_shape(), test_the_pre_2026_08_top_level_envelope_still_passes_the_families() (+27 more)
+Cohesion: 0.06
+Nodes (46): Reference shape signature of the REAL Avito ``js/items`` payload.…, The fields the parser actually binds to must stay in the reference. A fixture…, A rename WITHIN an alias family is tolerated; the loss of a whole family is…, Avito moved listings into catalog.items[], but the parser binds both shapes and…, test_live_payload_shape_matches_the_capture(), test_missing_required_families_reports_only_absent_families(), test_the_parser_bindings_survive_in_the_reference_shape(), test_the_pre_2026_08_top_level_envelope_still_passes_the_families() (+38 more)
 
 ### Community 58 - "_patch_routes"
 Cohesion: 0.07
@@ -839,12 +860,12 @@ Cohesion: 0.08
 Nodes (19): _FakeProc, Tests for ``mcp_core.process`` — worker isolation and process-tree teardown.…, On Windows: kill the whole tree via an absolute, un-hijackable taskkill. Runs…, On POSIX: SIGKILL the child's process group, never a bare kill()., A failed killpg must degrade to proc.kill(), never propagate., The POSIX path signals the whole group, not just the child pid., On Windows os.killpg simply does not exist, so this must raise cleanly.…, The child env allowlist must not leak proxy configuration. (+11 more)
 
 ### Community 63 - "web/package.json"
-Cohesion: 0.07
-Nodes (27): dependencies, @peremena/contracts, react, react-dom, vite, @vitejs/plugin-react, zustand, devDependencies (+19 more)
+Cohesion: 0.17
+Nodes (11): @peremena/contracts, typescript, name, private, type, version, ref_node_url, @types/react (+3 more)
 
 ### Community 64 - "process.py"
-Cohesion: 0.12
-Nodes (23): Fixed, `process` — cross-platform worker handling, current_platform(), is_windows(), kill_process_group(), Any, Popen, Cross-platform helpers for spawning and reaping short-lived worker processes.… (+15 more)
+Cohesion: 0.06
+Nodes (43): [1.0.0] — 2026-07-26, Fixed, Not included, and why, Removed, `process` — cross-platform worker handling, current_platform(), is_windows(), kill_process_group() (+35 more)
 
 ### Community 65 - "test_storefront_live_xhr_capture_via_get_context"
 Cohesion: 0.13
@@ -856,7 +877,7 @@ Nodes (8): startSearch(), EXAMPLE_QUERIES, productFromTypedQuery(), SearchComman
 
 ### Community 67 - "Итерации"
 Cohesion: 0.02
-Nodes (115): 2026-09-23 — API Merlion / OCS / NetLab (исследование + клиенты), 2026-09-23 — Chrome 154 биндит CDP только на 127.0.0.1, 2026-09-23 — headed Chrome вместо Alpine Headless, 2026-09-23 — K380: WB «28 отсеяны» и Avito 2 строки, 2026-09-23 — MCP search kwargs, 2026-09-23 — MSD и микросервисы, 2026-09-23 — MSD по статье СберТеха, 2026-09-23 — puppeteer-real-browser и CDP (+107 more)
+Nodes (124): 2026-09-23 — API Merlion / OCS / NetLab (исследование + клиенты), 2026-09-23 — Chrome 154 биндит CDP только на 127.0.0.1, 2026-09-23 — headed Chrome вместо Alpine Headless, 2026-09-23 — K380: WB «28 отсеяны» и Avito 2 строки, 2026-09-23 — MCP search kwargs, 2026-09-23 — MSD и микросервисы, 2026-09-23 — MSD по статье СберТеха, 2026-09-23 — puppeteer-real-browser и CDP (+116 more)
 
 ### Community 68 - "test_chrome_cdp.py"
 Cohesion: 0.07
@@ -867,36 +888,36 @@ Cohesion: 0.13
 Nodes (21): capture(), jpeg(), metrics(), fixture, parametrize, Viewport capture validation and bounded CDP lifetime, without a browser., test_actual_pixels_remaining_oversize_are_rejected_after_one_retry(), test_bad_image_payload_is_rejected() (+13 more)
 
 ### Community 70 - "gateway/src/app.ts"
-Cohesion: 0.12
-Nodes (24): apps, stub(), buildGatewayApp(), chatHistory(), cookieHeader(), fastify, FastifyRequest, gatewayStatus() (+16 more)
+Cohesion: 0.10
+Nodes (28): apps, stub(), buildGatewayApp(), chatHistory(), cookieHeader(), fastify, FastifyRequest, gatewayStatus() (+20 more)
 
 ### Community 71 - "service-kit/src/index.ts"
-Cohesion: 0.20
-Nodes (4): 2026-09-30 — устойчивость сервисов, CI и вынос релевантности, fetchWithTimeout(), ref_fastify_cookie, @fastify/cors
+Cohesion: 0.22
+Nodes (3): ref_fastify, ref_fastify_cookie, @fastify/cors
 
 ### Community 72 - "citilink-connector/tests/test_search_extractor_dom.py"
 Cohesion: 0.09
 Nodes (26): _extract(), _items(), Regression tests for the Citilink extractors on captured tile markup. Citilink…, "- 10%", "+ 1 655 бонусов", "в 1356 пунктов", "(от 8 дней)" are not prices., The first product anchor per tile is an empty overlay link., The captured tiles carry real cdn.citilink.ru product photos., Mirrors Citilink's shape: bare old price, glyph-attached current price., Fail honest: a bare number alone is not evidence of a price. Promoting it would… (+18 more)
 
 ### Community 73 - "resolve_image_delivery"
-Cohesion: 0.08
-Nodes (27): client_vision_hint(), ImageDelivery, normalize_policy(), Any, The decision, and why — so the caller can be told instead of guessing., Accept an operator's policy text, falling back to the default. A typo must not…, An *explicit* vision hint from the client, or ``None`` when it says nothing.…, Decide whether the JPEG goes on the wire, and name the reason when it does not.… (+19 more)
+Cohesion: 0.12
+Nodes (22): client_vision_hint(), normalize_policy(), Accept an operator's policy text, falling back to the default. A typo must not…, An *explicit* vision hint from the client, or ``None`` when it says nothing.…, Decide whether the JPEG goes on the wire, and name the reason when it does not.…, resolve_image_delivery(), Offline tests for the snapshot delivery policy (R4). The JPEG is the largest…, A typo must not quietly switch image delivery off (or on). (+14 more)
 
 ### Community 74 - "search-service.ts"
-Cohesion: 0.06
-Nodes (42): apps, finish(), product, setup(), DEFAULT_RETENTION, DEFAULT_SOURCE_TIMEOUT_MS, lastGoodKey(), Listener (+34 more)
+Cohesion: 0.04
+Nodes (53): CHANGE_THRESHOLD, compareWatch(), isGoodRow(), watchedPrice(), finish(), setup(), DEFAULT_RETENTION, DEFAULT_SOURCE_TIMEOUT_MS (+45 more)
 
 ### Community 75 - "test_skills_parity.py"
-Cohesion: 0.09
-Nodes (22): _connector_packages(), _mcp_registered_tools(), _names_offered_by_tool_sections(), Every connector ships its own skill, and that skill describes the real tools. A…, Every package is either a server with a skill, or a listed runtime. This is…, Only ``@mcp.tool`` registrations — no selfcheck fallback., Bullet-list names that sit under a heading titled "Tools…"., A gate that cannot fail is worse than no gate at all. (+14 more)
+Cohesion: 0.07
+Nodes (41): _connector_packages(), _frontmatter(), _has_nullable_price_field(), _mcp_registered_tools(), _names_offered_by_tool_sections(), parametrize, Path, Every connector ships its own skill, and that skill describes the real tools. A… (+33 more)
 
 ### Community 76 - "SearchHistory"
-Cohesion: 0.24
-Nodes (3): isHistoryEntry(), normalizeQuery(), SearchHistory
+Cohesion: 0.18
+Nodes (6): DEFAULT_HISTORY_LIMIT, DEFAULT_SAVE_DEBOUNCE_MS, isHistoryEntry(), normalizeQuery(), SearchHistory, SearchRecord
 
-### Community 77 - "validateGroundedNarration"
-Cohesion: 0.40
-Nodes (5): validateGroundedNarration(), searchCacheMs(), 2026-10-28 — внедрены приёмы из обзора (одобрено владельцем), 2026-10-28 — источники после запуска; «—» в запросах к площадкам, 1. Что уже совпадает с лучшими практиками
+### Community 77 - "types"
+Cohesion: 0.12
+Nodes (14): Cross-marketplace price comparison MCP connector., Contract tests for the middle DSH profile., test_decision_inspect_accepts_canonical_detmir_url(), card(), test_decision_inspect_rejects_stray_digits_in_wildberries_input(), test_decision_inspect_rejects_unknown_source(), test_decision_profile_mounts_comparison_and_inspector(), parametrize (+6 more)
 
 ### Community 78 - "Animation Audit Playbook"
 Cohesion: 0.08
@@ -904,31 +925,31 @@ Nodes (22): 1. Purpose & frequency, 2. Easing & duration, 3. Physicality & origi
 
 ### Community 79 - "prices_from_tile"
 Cohesion: 0.05
-Nodes (50): prices_from_tile(), Any, Return ``(price, old_price)`` for one extracted tile. Reads the shapes the…, Title of an extracted tile, or an honest None., title_from_tile(), Tests for the shared DOM-extraction layer. ``mcp_core.dom`` carries four…, The same split-glyph shape as Citilink: digits and ¥ rendered apart., Citilink's strikethrough and DNS's `.product-buy__prev` are both bare.… (+42 more)
+Nodes (51): prices_from_tile(), _parsed(), Any, Return ``(price, old_price)`` for one extracted tile. Reads the shapes the…, Title of an extracted tile, or an honest None., title_from_tile(), Tests for the shared DOM-extraction layer. ``mcp_core.dom`` carries four…, The same split-glyph shape as Citilink: digits and ¥ rendered apart. (+43 more)
 
-### Community 80 - "analysis/store/index.ts"
-Cohesion: 0.09
-Nodes (21): { request }, { analyze, chat }, result, AnalysisState, chatHistory(), ChatMessage, emptyMessages, nextId() (+13 more)
+### Community 80 - "Any"
+Cohesion: 0.19
+Nodes (21): _absolute_url(), _additional_price(), _amount_int(), _as_list(), _cart_price(), ldjson_item_list(), parse_search(), parse_zone_items() (+13 more)
 
 ### Community 81 - "analyze.ts"
 Cohesion: 0.09
-Nodes (49): AnalyzeOptions, analyzeSnapshotRaw(), answerCopilotRaw(), applyLlmRelevanceFilter(), asMetaIntent(), citationOf(), dropWeakMatchesWhenStrongerExist(), historyOf() (+41 more)
+Nodes (51): AnalyzeOptions, analyzeSnapshotRaw(), answerCopilotRaw(), applyLlmRelevanceFilter(), asMetaIntent(), citationOf(), dropWeakMatchesWhenStrongerExist(), historyOf() (+43 more)
 
 ### Community 83 - "analysis-narrator.ts"
 Cohesion: 0.09
-Nodes (21): citilinkReal, demoCheap, product, wbReal, item(), resetSafetyCounters(), check(), groundedNarrator() (+13 more)
+Nodes (22): citilinkReal, demoCheap, product, wbReal, item(), resetSafetyCounters(), check(), groundedNarrator() (+14 more)
 
 ### Community 84 - "analysis/src/app.ts"
 Cohesion: 0.11
-Nodes (28): BASKET_BODY_SCHEMA, buildAnalysisApp(), CONTEXT_SCHEMA, HISTORY_SCHEMA, narratorFromEnv(), alternativesFor(), clip(), CONDITIONS (+20 more)
+Nodes (29): BASKET_BODY_SCHEMA, buildAnalysisApp(), CONTEXT_SCHEMA, HISTORY_SCHEMA, narratorFromEnv(), alternativesFor(), clip(), CONDITIONS (+21 more)
 
 ### Community 85 - "Pacer"
 Cohesion: 0.09
 Nodes (15): Pacer, A request came back with data. Forget the refusals before it., A request was refused — a 401, 403, 429, or an anti-bot wall. Only count what…, Whether refusals have stopped looking like bad luck., A sentence for the operator, empty until rotation is warranted. Connectors…, Forget everything. For tests and for a deliberate session change., Keeps one source's requests spaced out, and backs off when refused. One…, Configure the pace for one source. ``error_delay`` defaults to twice… (+7 more)
 
-### Community 86 - "Any"
-Cohesion: 0.19
-Nodes (21): _absolute_url(), _additional_price(), _amount_int(), _as_list(), _cart_price(), ldjson_item_list(), parse_search(), parse_zone_items() (+13 more)
+### Community 86 - "shared/lib/index.ts"
+Cohesion: 0.24
+Nodes (10): logout(), initials(), money, applyTheme(), nextTheme(), readTheme(), THEME_LABELS, ThemeMode (+2 more)
 
 ### Community 87 - "test_handoff_reporting.py"
 Cohesion: 0.13
@@ -938,9 +959,9 @@ Nodes (20): blocked(), blocked_stable(), blocked_then_clear(), browser(), call()
 Cohesion: 0.21
 Nodes (14): NewWatchPayload, watchlistApi, changeLabel(), findWatch(), goodNewsCount(), message(), useWatchlistStore, WatchlistState (+6 more)
 
-### Community 89 - "citilink_selfcheck"
-Cohesion: 0.11
-Nodes (18): Вердикт: conditional go, Локальная проверка, точная последовательность, Citilink Connector, Gotchas, Numbers in a tile that are not the price, Read the data-meta attributes, not the class names, Tools available, When to use (+10 more)
+### Community 89 - "Citilink Connector"
+Cohesion: 0.22
+Nodes (8): Citilink Connector, DSH activation, Gotchas, Numbers in a tile that are not the price, Read the data-meta attributes, not the class names, Tools available, When to use, Why the price used to come back null
 
 ### Community 90 - "test_pagination_wrap.py"
 Cohesion: 0.13
@@ -950,9 +971,9 @@ Nodes (20): _clear_fingerprints(), _products(), fixture, Past the end of a resul
 Cohesion: 0.17
 Nodes (22): evaluate(), evaluate_answers(), _load_answers(), load_bundle(), main(), _norm(), Any, Path (+14 more)
 
-### Community 92 - "Any"
-Cohesion: 0.21
-Nodes (23): _address(), _agent(), _as_float(), _b(), _clean_url(), _compose_title(), _d(), _metro_rows() (+15 more)
+### Community 92 - "cian_connector/server.py"
+Cohesion: 0.06
+Nodes (77): DealType, CianAgentOut, CianCardResponse, CianMetroOut, CianPriceChangeOut, CianSearchItemOut, CianSearchResponse, CianSelfcheckCheckOut (+69 more)
 
 ### Community 93 - "test_pacing.py"
 Cohesion: 0.16
@@ -966,9 +987,9 @@ Nodes (20): load(), Real and common — the warning explains it rather than impl
 Cohesion: 0.19
 Nodes (19): copy, _contract_diff(), _live_contract(), _project(), Any, Pin the public contract of every mounted tool against a committed snapshot. The…, Rewording a field must not read as drift — only structure is pinned., Regression: a response field called ``title`` or ``description`` is a domain… (+11 more)
 
-### Community 96 - "dns_selfcheck"
-Cohesion: 0.10
-Nodes (19): Citilink — Qrator plus gRPC-web, DNS — proof-of-work challenge, Lamoda — prices without discovery, Megamarket — clean API, hard block, Sources that needed the CDP tier, A green selfcheck does NOT mean the data is right, DNS-Shop Connector, Gotchas (+11 more)
+### Community 96 - "json"
+Cohesion: 0.03
+Nodes (100): asyncio, base64, collections, collections_abc, dataclasses, fastmcp, fastmcp_exceptions, fastmcp_server_dependencies (+92 more)
 
 ### Community 97 - "lamoda-connector/tests/test_search_extractor_dom.py"
 Cohesion: 0.15
@@ -987,28 +1008,28 @@ Cohesion: 0.19
 Nodes (16): _declared_dependencies(), _mounted_distributions(), _pyproject(), Every source _mount_all mounts must be a dependency this package declares. The…, Guard the guard: a broken extraction would make every check below vacuous. If…, The bug this file exists for: registered in _mount_all, forgotten in pyproject.…, Declaring the dependency is half the row; [tool.uv.sources] is the other.…, The reverse drift: a connector dependency that nothing mounts. Not the disaster… (+8 more)
 
 ### Community 101 - "test_search_parser_live.py"
-Cohesion: 0.15
-Nodes (13): _items(), The Ozon search parse path against a LIVE captured composer payload.…, tileImage.items[0].image.link is the photo Ozon shows on the tile., The display strings the live tiles carry must coerce to the numbers the page…, The tile carries the raw label («N шт осталось» or nothing); mapping it to…, compare/ozon_card chain depends on card_input surviving the parse., test_live_composer_payload_parses_to_the_three_tiles(), test_live_price_strings_parse_to_the_displayed_numbers() (+5 more)
+Cohesion: 0.22
+Nodes (11): _items(), The Ozon search parse path against a LIVE captured composer payload.…, tileImage.items[0].image.link is the photo Ozon shows on the tile., The display strings the live tiles carry must coerce to the numbers the page…, The tile carries the raw label («N шт осталось» or nothing); mapping it to…, compare/ozon_card chain depends on card_input surviving the parse., test_live_composer_payload_parses_to_the_three_tiles(), test_live_price_strings_parse_to_the_displayed_numbers() (+3 more)
 
 ### Community 102 - "Wildberries Connector"
-Cohesion: 0.29
-Nodes (6): Sources of truth, ToS note, Trust boundary, When to use, Wildberries Connector, Workflow patterns
+Cohesion: 0.25
+Nodes (7): DSH activation, Sources of truth, ToS note, Trust boundary, When to use, Wildberries Connector, Workflow patterns
 
-### Community 103 - "packages_contracts_dist_index_product"
+### Community 103 - "offer-assessment.ts"
 Cohesion: 0.09
-Nodes (43): articles(), assessConditions(), Assessment, assessOffer(), brandOnlyAsTarget(), capacities(), compact(), identityIn() (+35 more)
+Nodes (33): isUnrequestedConsumablePart(), leadingTitle(), PART_WORDS, articles(), assessConditions(), Assessment, AssessmentRejection, assessOffer() (+25 more)
 
 ### Community 104 - "ozon-connector/tests/test_server.py"
 Cohesion: 0.08
 Nodes (5): clear_cache(), fixture, Composer reads are cached, so scenarios must not inherit each other's bodies., test_run_sync_bounded_rejects_local_callables(), scenario()
 
 ### Community 105 - "coerce_price"
-Cohesion: 0.09
-Nodes (32): Context, [1.3.0] — 2026-07-30, [1.4.1] — 2026-08-08, Added, Added, Fixed, Добавлено, Добавлено (+24 more)
+Cohesion: 0.10
+Nodes (31): Context, [1.4.1] — 2026-08-08, Added, Added, Fixed, Добавлено, Добавлено, Исправлено (+23 more)
 
 ### Community 106 - "taobao-connector/tests/test_server.py"
-Cohesion: 0.17
-Nodes (15): _patch_render(), Offline tests for the Taobao connector. CDP rendering is monkeypatched out: the…, test_card_accepts_a_full_url(), test_card_flags_drift_when_neither_title_nor_price(), test_card_maps_a_gone_item_to_not_found(), test_card_parses_the_item(), test_product_card_mentioning_captcha_remains_product_data(), test_search_a_hidden_price_is_none_never_zero() (+7 more)
+Cohesion: 0.09
+Nodes (29): _patch_render(), Offline tests for the Taobao connector. CDP rendering is monkeypatched out: the…, The live-reproduced false positive (review 2026-09-10): a fully rendered card…, A decorative count drifting to a non-number must not kill an otherwise readable…, The 2026-09-10 regression: the EMPTY-title wall used to fall through to the…, The legacy payload shape: an older build's extractor JS baked '__BLOCKED__'…, The current payload shape: a genuine challenge — zero items, the catalog…, The consequence half of the 2026-09-10 probe: while the ungated JS verdict… (+21 more)
 
 ### Community 107 - "citilink-connector/tests/test_server.py"
 Cohesion: 0.08
@@ -1018,13 +1039,13 @@ Nodes (32): _no_cache(), _patch_render(), fixture, parametrize, Offline tests fo
 Cohesion: 0.08
 Nodes (28): _no_cache(), _patch_render(), fixture, parametrize, Offline tests for the DNS-Shop connector. CDP rendering is monkeypatched out:…, Tiles extracting is not enough: the shape must still match the captured…, A page that still yields tiles but lost a parser-critical field is structural…, Even for a legitimate URL, we navigate our own construction, not theirs. (+20 more)
 
-### Community 109 - "aliexpress_selfcheck"
-Cohesion: 0.06
-Nodes (32): result(), 2026-09-23 — WB Готово без строк в таблице, AliExpress (added 2026-08-20), Anti-bot reality, source by source, Cian (added 2026-09-09), Practical guidance, Summary, The Wildberries search trap (+24 more)
+### Community 109 - "Anti-bot reality, source by source"
+Cohesion: 0.12
+Nodes (16): AliExpress (added 2026-08-20), Anti-bot reality, source by source, Avito — hard IP firewall, workable API behind it, Cian (added 2026-09-09), Citilink — Qrator plus gRPC-web, Detsky Mir — open JSON API, refused by address, DNS — proof-of-work challenge, Lamoda — prices without discovery (+8 more)
 
 ### Community 110 - "resilience.py"
-Cohesion: 0.08
-Nodes (27): Golden shape checks for normalized Detsky Mir fixture payloads., test_card_normalization_matches_shape_golden(), attach_meta(), coerce_rating(), deep_first(), _parse_money_string(), Any, Tolerant-reader resilience helpers shared across marketplace connectors.… (+19 more)
+Cohesion: 0.09
+Nodes (28): attach_meta(), coerce_rating(), deep_first(), first_present(), _parse_money_string(), Any, Tolerant-reader resilience helpers shared across marketplace connectors.…, Parse ONE money number from a display string, or None if absent/ambiguous.… (+20 more)
 
 ### Community 111 - "_run"
 Cohesion: 0.12
@@ -1034,37 +1055,37 @@ Nodes (17): A pooled review must be attributable to the SKU it is actually about
 Cohesion: 0.13
 Nodes (10): test_safe_get_text_does_not_retry_http_status_errors(), scenario(), test_safe_get_text_global_deadline_bounds_transport_retries(), fake_sleep(), scenario(), test_safe_get_text_polite_retry_respects_global_deadline(), scenario(), test_safe_get_text_retry_passes_through_polite_gate() (+2 more)
 
-### Community 113 - "analysis/package.json"
-Cohesion: 0.06
-Nodes (38): devDependencies, tsx, @types/node, typescript, vitest, fastify, @peremena/contracts, @peremena/service-kit (+30 more)
+### Community 113 - "deepseek-harness-narrator.ts"
+Cohesion: 0.04
+Nodes (50): dependencies, @deepseek-ai/cordis, @deepseek-ai/dsh-agent, @deepseek-ai/dsh-agent-loop, @deepseek-ai/dsh-llm, @deepseek-ai/dsh-session, @deepseek-ai/dsh-session-projection, @deepseek-ai/dsh-system-prompt (+42 more)
 
 ### Community 114 - "gateway/package.json"
 Cohesion: 0.07
 Nodes (26): dependencies, fastify, @peremena/contracts, @peremena/service-kit, devDependencies, tsx, @types/node, typescript (+18 more)
 
 ### Community 115 - "firewall_pow.py"
-Cohesion: 0.14
-Nodes (22): base64, build_get_payload(), build_verify_payload(), challenge_jwt_from_get_body(), decode_pow_params(), find_pow_nonce(), pow_challenge_from_body(), Any (+14 more)
+Cohesion: 0.15
+Nodes (21): build_get_payload(), build_verify_payload(), challenge_jwt_from_get_body(), decode_pow_params(), find_pow_nonce(), pow_challenge_from_body(), Any, Local Avito firewallPow for JSON HTTP 439. Avito's items XHR can return… (+13 more)
 
-### Community 117 - "useUserStore"
-Cohesion: 0.07
-Nodes (41): App(), useBootSession(), useSearchHotkey(), useSharedSearchLink(), AppShell(), LoginShell(), isAppView(), items (+33 more)
+### Community 117 - "react"
+Cohesion: 0.17
+Nodes (15): App(), useBootSession(), useSearchHotkey(), useSharedSearchLink(), AppShell(), LoginShell(), isAppView(), items (+7 more)
 
 ### Community 118 - "test_search_login_wall_live_dom.py"
 Cohesion: 0.14
 Nodes (18): _no_cache(), _patch_render(), fixture, The real extractor against the LIVE login wall captured 2026-09-10. Taobao…, Tri-state doctrine: a session wall is inconclusive(login_wall) — the canary…, The capture came from a logged-out profile, trimmed of every script/style block…, The real extractor's payload over the captured wall., raise_tool_error serializes a ConnectorError as JSON inside ToolError. (+10 more)
 
-### Community 119 - "_skill_dir"
-Cohesion: 0.14
-Nodes (19): _frontmatter(), _has_nullable_price_field(), parametrize, Path, Conformance to the Agent Skills frontmatter contract, not to a house rule., True when the package's output models carry a float|None price field — i.e. the…, Prices come back as float|None everywhere in this repo. A skill silent about…, A tool the skill never mentions is a tool the agent will not reach for. (+11 more)
+### Community 119 - "evaluate-procurement.ts"
+Cohesion: 0.15
+Nodes (9): dialogue, harness, narrator, rawModelAnswers, real, results, shops, snapshot (+1 more)
 
 ### Community 120 - "aliexpress_connector/server.py"
-Cohesion: 0.08
-Nodes (48): Добавлено, AliCardResponse, AliSearchItemOut, AliSearchResponse, AliSelfcheckResponse, MetaOut, BaseModel, Pydantic output models for the AliExpress MCP connector. (+40 more)
+Cohesion: 0.13
+Nodes (28): AliSelfcheckResponse, aliexpress_selfcheck(), _aliexpress_selfcheck_impl(), _card_prices(), _cdp_card(), _cdp_render_search(), _challenge_error(), _extract_item_id() (+20 more)
 
 ### Community 121 - "English version"
 Cohesion: 0.11
-Nodes (18): Agent skills, Avito — `avito_*`, Cian — `cian_*`, Cross-marketplace — `compare_*`, Detsky Mir — `detmir_*`, Development, English version, How this was built (+10 more)
+Nodes (19): Agent skills, AliExpress — `aliexpress_*`, Avito — `avito_*`, Cian — `cian_*`, Cross-marketplace — `compare_*`, Detsky Mir — `detmir_*`, Development, English version (+11 more)
 
 ### Community 122 - "_healthy_selfcheck_responder"
 Cohesion: 0.29
@@ -1075,16 +1096,16 @@ Cohesion: 0.38
 Nodes (16): aliexpress-connector, avito-connector, cian-connector, citilink-connector, compare-connector, detmir-connector, dns-connector, lamoda-connector (+8 more)
 
 ### Community 124 - "test_card_verification_records.py"
-Cohesion: 0.04
-Nodes (57): html, Cross-marketplace price comparison MCP connector., parametrize, Verification reads the actual native card shape, rather than synthetic flat…, The 2026-09-13 hollow frame, end to end through the real yandex server.…, test_ambiguous_or_wrong_record_never_verifies_price(), test_dedupe_keeps_distinct_known_variants_of_same_product(), test_detmir_canonical_url_dispatches_requested_id() (+49 more)
+Cohesion: 0.11
+Nodes (23): parametrize, Verification reads the actual native card shape, rather than synthetic flat…, The 2026-09-13 hollow frame, end to end through the real yandex server.…, test_ambiguous_or_wrong_record_never_verifies_price(), test_dedupe_keeps_distinct_known_variants_of_same_product(), test_detmir_canonical_url_dispatches_requested_id(), test_detmir_fixture_product_is_unwrapped_for_price_and_identity(), test_invalid_observed_price_stays_unknown() (+15 more)
 
 ### Community 125 - "citilink-agent.mjs"
-Cohesion: 0.25
-Nodes (10): ref_node_http, browser(), cache, PACE_MS, PORT, queue, run(), saveCache() (+2 more)
+Cohesion: 0.10
+Nodes (19): dirs, MAX_POINTS, MAX_PRODUCTS, entry(), packages_contracts_dist_index_pricehistory, ref_node_fs, ref_node_os, ref_node_path (+11 more)
 
-### Community 126 - "cian_connector/server.py"
-Cohesion: 0.20
-Nodes (16): CianAgentOut, CianCardResponse, CianMetroOut, CianPriceChangeOut, CianSearchItemOut, CianSearchResponse, CianSelfcheckCheckOut, CianSelfcheckResponse (+8 more)
+### Community 126 - "wb_connector/models_output.py"
+Cohesion: 0.15
+Nodes (18): BaseModel, Pydantic output models for the WB connector (Stage 2). Every tool returns a…, A page of products from one catalog category. ``items`` uses the same shape as…, WB sub-check entry: adds the baseline-comparison fields WB reports., Legal identity behind a WB supplier id. WB publishes the registered entity for…, One node of the WB catalog tree. ``shard`` and ``query`` together form the…, A slice of the WB catalog tree. The full menu is ~800 KB, which is far too…, One buyer question, with the seller's answer when there is one. (+10 more)
 
 ### Community 127 - "test_model_routing_eval.py"
 Cohesion: 0.10
@@ -1096,15 +1117,15 @@ Nodes (14): error_payload(), parametrize, ToolError, The signature Detsky Mir qu
 
 ### Community 129 - "test_cdp_budget.py"
 Cohesion: 0.09
-Nodes (22): HostRefusingError, RuntimeError, A host answered 4xx often enough that the breaker is open. Carries the host and…, Offline tests for the CDP navigation budget. The live failure this guards…, An open breaker must not make the rest of the fan-out wait on it., Bad luck must not accumulate into a wall across a healthy minute., A settled slot cannot be re-labelled by later code paths., Read-only view: R2 asks for lease diagnostics without opening tabs. (+14 more)
+Nodes (21): HostRefusingError, RuntimeError, A host answered 4xx often enough that the breaker is open. Carries the host and…, Offline tests for the CDP navigation budget. The live failure this guards…, An open breaker must not make the rest of the fan-out wait on it., Bad luck must not accumulate into a wall across a healthy minute., A settled slot cannot be re-labelled by later code paths., Read-only view: R2 asks for lease diagnostics without opening tabs. (+13 more)
 
 ### Community 130 - "Apple Design"
 Cohesion: 0.09
 Nodes (21): 10. Gesture design details (the "feel" checklist), 11. Frame-level smoothness, 12. Materials & depth — translucency conveys hierarchy, 13. Multimodal feedback — motion + sound + haptics, 14. Reduced motion & accessibility, 15. Typography — optical sizing, tracking, leading, 16. Design foundations — the eight principles, 17. Process (+13 more)
 
-### Community 131 - "taobao_card"
-Cohesion: 0.16
-Nodes (17): current_mcp_session_id(), Resolve direct and mounted tool calls; CLI probes have no MCP session., MetaOut, Taobao carries the shared envelope unchanged., _extract_item_id(), description, Field, ge (+9 more)
+### Community 131 - "watchlist-checker.ts"
+Cohesion: 0.18
+Nodes (14): CHECK_PAUSE_MS, CHECK_TIMEOUT_MS, checkIntervalHours(), checkWatchItem(), FIRST_RUN_DELAY_MS, runWatchSearch(), searchProduct(), sleep() (+6 more)
 
 ### Community 132 - "server.json"
 Cohesion: 0.12
@@ -1112,19 +1133,19 @@ Nodes (15): description, install, note, servers, _meta, io.modelcontextprotocol.
 
 ### Community 133 - "contracts/src/index.ts"
 Cohesion: 0.04
-Nodes (50): 2026-09-23 — live autocomplete из поисковиков, 2026-10-04 — история поиска пользователя, AnalysisContext, AnalysisResult, AnalyzeRequest, BasketItem, BasketOffer, BasketResponse (+42 more)
+Nodes (51): 2026-09-23 — live autocomplete из поисковиков, 2026-10-04 — история поиска пользователя, AnalysisContext, AnalysisResult, AnalyzeRequest, BasketItem, BasketOffer, BasketResponse (+43 more)
 
 ### Community 134 - "search/package.json"
 Cohesion: 0.07
 Nodes (29): dependencies, exceljs, fastify, @modelcontextprotocol/sdk, @peremena/contracts, @peremena/service-kit, devDependencies, tsx (+21 more)
 
-### Community 135 - "backup-state.py"
-Cohesion: 0.42
-Nodes (8): capture(), checksum(), main(), Capture Price Radar JSON state or restore it into an empty staging directory., restore(), verified(), tempfile, zipfile
+### Community 135 - "lamoda-connector/tests/test_shape_reference.py"
+Cohesion: 0.18
+Nodes (13): _family_present(), missing_required_families(), Reference shape signature for the Lamoda search extractor. Generated from the…, A family is present when some signature entry extends one of its paths. Entries…, The required families that have no member present in the signature., _extract(), Path, Reference shape signature for the Lamoda search extractor, pinned to the… (+5 more)
 
 ### Community 136 - "MarketOffer"
-Cohesion: 0.07
-Nodes (34): MarketOffer, One offer, normalised across marketplaces so prices are comparable., For rouble sources the native price is the rouble price. Filling this here…, OfferBatch, Offers with native diagnostics; no shared state across concurrent sources., Adapt ``yandex_search`` results. ``price_rub`` is the everyday price and the…, Adapt ``avito_search`` results. Avito is classifieds: no brand, no star rating…, Adapt ``taobao_search`` results, keeping the price in yuan. price_rub stays… (+26 more)
+Cohesion: 0.06
+Nodes (37): MarketOffer, One offer, normalised across marketplaces so prices are comparable., For rouble sources the native price is the rouble price. Filling this here…, OfferBatch, Offers with native diagnostics; no shared state across concurrent sources., Adapt ``wb_search`` results. Fields are read as typed attributes on…, Adapt ``yandex_search`` results. ``price_rub`` is the everyday price and the…, Adapt ``avito_search`` results. Avito is classifieds: no brand, no star rating… (+29 more)
 
 ### Community 137 - "avito-connector/tests/test_server.py"
 Cohesion: 0.14
@@ -1154,49 +1175,49 @@ Nodes (28): dependencies, fastify, @fastify/cookie, @peremena/contracts, @pereme
 Cohesion: 0.19
 Nodes (18): _check_gate(), estimate_tokens(), fetch_tools(), _load_baseline(), main(), Path, Measure the real MCP wire cost of the hosted servers. Talks MCP over stdio…, Conservative token estimate matching the dsh budget checker. (+10 more)
 
-### Community 144 - "test_contract.py"
-Cohesion: 0.14
-Nodes (12): Cross-connector contract tests: the invariants every parser must hold. These…, The coercion contract: a range, an empty string, an absent value, a zero and a…, Multi-alias binding must survive a renamed field without inventing one., A missing container and an empty one mean different things. Empty under a known…, The firewall JSON must not silently yield a plausible empty result., test_avito_firewall_body_is_not_parsed_as_items(), test_avito_pricelss_item_is_none_not_zero(), test_coerce_price_refuses_to_guess_on_ambiguous_input() (+4 more)
+### Community 144 - "_parse_search_items"
+Cohesion: 0.18
+Nodes (15): _first_image_url(), _open_curl_session(), _parse_search_items(), Any, Read a curl_cffi response with the same body cap as the old one-shot GET., Document GET so the jar gets Avito cookies before the items XHR., Tier-1: warmed session + X-Source XHR; one JSON-439 firewallPow retry., Best-effort extraction of items + total from a js/items payload. The endpoint… (+7 more)
 
 ### Community 145 - "Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка"
-Cohesion: 0.07
-Nodes (29): [1.2.0] — 2026-07-28, Добавлено, Документация, Изменено, Исправлено, Что нашла независимая перепроверка перед выпуском, 10. Обратная совместимость, 1. Гейт воспроизведён с нуля (+21 more)
+Cohesion: 0.09
+Nodes (23): 10. Обратная совместимость, 1. Гейт воспроизведён с нуля, 2.2 dns: 24 ссылки, `title=None`, `price=None` — **подтверждён, исправлен, и он был хуже, чем в отчёте**, 2.3 detmir: «цена, которой нет на странице, и не находит h1» — **не воспроизводится**, 2. Три заявленных бага, 3. ozon / citilink: цена на SPA, 4. Почему баги дожили до релиза, 5. Матрица источников (+15 more)
 
 ### Community 146 - "storefront-distributor-adapter.ts"
-Cohesion: 0.15
-Nodes (21): absoluteUrl(), browserHeaders, decodeEntities(), ENTITIES, firstMatch(), htmlText(), httpsImage(), parseRubPrice() (+13 more)
+Cohesion: 0.08
+Nodes (39): DemoSourceOptions, asArray(), baseOf(), buildSearchUrl(), deepFindArray(), matchKind(), nested(), num() (+31 more)
 
-### Community 147 - "cmd_doctor"
-Cohesion: 0.18
-Nodes (12): _attr(), _check_detail(), cmd_doctor(), main(), Render one sub-check as state plus the reason it reached that state.…, Sub-checks arrive as dicts from some connectors and models from others., Run one connector's selfcheck, returning (name, status, detail)., Run every selfcheck and print a per-source health table. ``--status-file PATH``… (+4 more)
+### Community 147 - "_check_final_host"
+Cohesion: 0.13
+Nodes (13): 2026-10-07 — Wildberries: живой XHR каталога через raw CDP, Added, Changed, v2.1.0, Verification, _CdpConnectTimeout, _check_final_host(), NavigationPolicyError (+5 more)
 
-### Community 148 - "aliexpress-connector/tests/test_parser_live.py"
-Cohesion: 0.12
-Nodes (17): cdp, AliExpress MCP connector., The REAL extractors run against the captured fixtures — not mocks. The offline…, Parser-to-wire: the DOM order (base, current) must yield current=min., The captured Realme tile shows an ae-pic CDN photo; it reaches the wire., The whole two-hop flow against the operator's Chrome. Excluded from CI (no…, _run(), test_card_extractor_reads_the_captured_modules() (+9 more)
+### Community 148 - "transport/__init__.py"
+Cohesion: 0.07
+Nodes (33): contextlib, httpx, io, budget_snapshot(), _env_float(), _env_int(), navigation_budget(), CDP navigation budget: bounded concurrency, per-host serialization, refusals.… (+25 more)
 
 ### Community 149 - "_patch_graphql_response"
 Cohesion: 0.15
 Nodes (9): _patch_graphql_response(), `result: null` is how an unknown SKU comes back., Their failure shape is one `error` string plus a code, not an errors array., Fallback if Lamoda ever moves to data.products., test_a_null_result_is_not_found_not_drift(), test_the_card_maps_the_real_envelope_end_to_end(), test_the_real_found_envelope_parses(), test_the_single_error_string_is_reported() (+1 more)
 
 ### Community 150 - "b2b-distributor-adapter.ts"
-Cohesion: 0.07
-Nodes (46): ALIASES, B2bDistributorStubAdapter, createDistributorSourcesFromEnv(), DistributorKind, DISTRIBUTORS, DistributorSpec, envFilled(), listDistributorSpecs() (+38 more)
+Cohesion: 0.09
+Nodes (33): ALIASES, B2bDistributorStubAdapter, createDistributorSourcesFromEnv(), DistributorKind, DISTRIBUTORS, DistributorSpec, envFilled(), listDistributorSpecs() (+25 more)
 
-### Community 151 - "diagnose_drift.py"
-Cohesion: 0.36
-Nodes (7): diagnose(), diagnose_megamarket(), main(), Diagnose why a CDP source's search extractor found nothing. ``drift_detected``…, Turn the raw structure into the one sentence the operator needs., Megamarket answers JSON, not HTML, so the DOM probe cannot see it. Its drift…, _verdict()
+### Community 151 - "fake_selfcheck"
+Cohesion: 0.13
+Nodes (9): Drift is the alarm; a blocked source must not mask it., test_doctor_accepts_install_source_names_and_includes_aliexpress(), test_doctor_exit_code_prefers_drift_over_inconclusive(), test_doctor_exits_nonzero_on_drift(), test_doctor_reports_per_source_status(), fake_selfcheck(), test_doctor_returns_zero_only_when_everything_is_healthy(), test_doctor_survives_a_selfcheck_that_raises() (+1 more)
 
 ### Community 152 - "product-from-query.ts"
 Cohesion: 0.05
-Nodes (74): exportSearch(), findProduct(), normalize(), products, suggestProducts(), classifyQuery(), filterItSuggestions(), hasProductIdentity() (+66 more)
+Nodes (76): exportSearch(), findProduct(), normalize(), products, suggestProducts(), classifyQuery(), filterItSuggestions(), hasProductIdentity() (+68 more)
 
 ### Community 153 - "[2.2.0] — 2026-09-11"
-Cohesion: 0.08
-Nodes (27): [2.2.0] — 2026-09-11, Changed, Changed, Changed, Fixed, Fixed, Fixed, Fixed (+19 more)
+Cohesion: 0.07
+Nodes (28): [2.2.0] — 2026-09-11, Changed, Changed, Changed, Fixed, Fixed, Fixed, Fixed (+20 more)
 
 ### Community 154 - "identity/src/http/routes.ts"
-Cohesion: 0.29
-Nodes (12): identityRoutes(), requireUser(), clearSession(), readSessionUser(), sign(), signSession(), verifySession(), writeSession() (+4 more)
+Cohesion: 0.31
+Nodes (11): identityRoutes(), requireUser(), clearSession(), readSessionUser(), sign(), signSession(), verifySession(), writeSession() (+3 more)
 
 ### Community 155 - "test_the_category_url_is_what_yields_a_collection"
 Cohesion: 0.15
@@ -1219,24 +1240,24 @@ Cohesion: 0.10
 Nodes (20): compilerOptions, allowImportingTsExtensions, baseUrl, jsx, lib, module, moduleResolution, noEmit (+12 more)
 
 ### Community 160 - "quality-eval.ts"
-Cohesion: 0.11
-Nodes (19): CaseScore, DISTRIBUTORS, inStock(), isDistributor(), loadQualityCases(), nextRunDelay(), QUALITY_HISTORY, qualityAlerts() (+11 more)
+Cohesion: 0.16
+Nodes (15): CaseScore, DISTRIBUTORS, inStock(), isDistributor(), loadQualityCases(), QUALITY_HISTORY, qualityAlerts(), QualityCase (+7 more)
 
-### Community 161 - "LoginLimiter"
-Cohesion: 0.25
-Nodes (4): apps, Attempts, LoginLimiter, normalize()
+### Community 161 - "identity/src/app.ts"
+Cohesion: 0.21
+Nodes (6): buildIdentityApp(), apps, Attempts, LoginLimiter, normalize(), packages_service_kit_dist_index_createservice
 
 ### Community 162 - "basket-tools.ts"
 Cohesion: 0.30
 Nodes (13): basketFacts(), basketTemplate(), basketTotal(), isObject(), justifyBasket(), lineTotal(), money(), positionIsGrounded() (+5 more)
 
-### Community 163 - "log_event"
-Cohesion: 0.14
-Nodes (20): 2026-10-12 — Проверка верхних карточек, Logger, [1.6.1] — 2026-09-09, Added, Fixed, Добавлено, Исправлено, log_event() (+12 more)
+### Community 163 - "test_handoff_liveness_consistency.py"
+Cohesion: 0.16
+Nodes (12): parametrize, Exercise every Compose service's merged HTTP settings against the runtime. YAML…, test_compose_service_passes_http_startup_auth_gate(), blocked(), browser(), _call(), fixture, The handle issuer and the handle consumer must agree on what 'live' means.… (+4 more)
 
-### Community 164 - "fake_selfcheck"
-Cohesion: 0.13
-Nodes (9): Drift is the alarm; a blocked source must not mask it., test_doctor_accepts_install_source_names_and_includes_aliexpress(), test_doctor_exit_code_prefers_drift_over_inconclusive(), test_doctor_exits_nonzero_on_drift(), test_doctor_reports_per_source_status(), fake_selfcheck(), test_doctor_returns_zero_only_when_everything_is_healthy(), test_doctor_survives_a_selfcheck_that_raises() (+1 more)
+### Community 164 - "Detsky Mir Connector"
+Cohesion: 0.10
+Nodes (19): alias(), Detsky Mir Connector, DSH activation, Gotchas, There is no text search — this is important, Tools, Trust boundary, When NOT to use (+11 more)
 
 ### Community 165 - "package.json"
 Cohesion: 0.10
@@ -1247,36 +1268,36 @@ Cohesion: 0.09
 Nodes (21): 10. Status bar color doesn't match, 11. Right in Chrome, wrong on phone, 1. Hover state stuck after tap, 2. Gray/blue flash on tap, 3. Layout has the wrong height, 4. Page zooms into the input, 5. Tap feels laggy, 6. Pull-to-refresh hijacks scroll (+13 more)
 
 ### Community 167 - "Cross-Marketplace Price Comparison"
-Cohesion: 0.09
-Nodes (20): [2.3.0] - 2026-09-13, Browser recovery, Fixed, Идентификация / Identity, Исправлено, `errors` — one taxonomy, nine codes, Cross-Marketplace Price Comparison, Gotchas (+12 more)
+Cohesion: 0.29
+Nodes (6): Cross-Marketplace Price Comparison, Gotchas, Reading the result correctly, Trust boundary, When NOT to use, When to use
 
 ### Community 168 - "Практики (54)"
 Cohesion: 0.14
 Nodes (13): Выбор модели и инференс, Диалог и память, Источники (дополнительно к ссылкам выше), Итог, Кандидаты под 48 GB, Локальная LLM для копайлота Price Radar: модель и практики, Маршрутизация намерений, Ответы по данным (grounding) (+5 more)
 
-### Community 169 - "run_server"
-Cohesion: 0.02
-Nodes (65): main(), Entry point for the AliExpress MCP server. Exposed as the ``aliexpress-mcp``…, Run the server on the transport selected by the environment (stdio default)., main(), Entry point for the Avito MCP server. Exposed as the ``avito-mcp`` console…, Run the server on the transport selected by the environment (stdio default)., main(), Entry point for the Cian MCP server. Exposed as the ``cian-mcp`` console… (+57 more)
+### Community 169 - "v2.0.0 Security / privacy research"
+Cohesion: 0.18
+Nodes (10): Executive findings, Implementation status addendum — 2026-09-12, Official sources consulted, Prompt injection and external content, S1 — MPStats error redaction bypass (confirmed), S3 — final-host redirect / browser SSRF boundary, S4 — Megamarket private profile data is outside the documented model, S5 — raw CDP websocket unbounded frame size (+2 more)
 
 ### Community 170 - "resilience.test.ts"
-Cohesion: 0.15
-Nodes (9): resolveUser(), apps, cookie, gateway(), listen(), servers, user, Entry (+1 more)
+Cohesion: 0.14
+Nodes (10): resolveUser(), apps, cookie, gateway(), listen(), servers, user, Entry (+2 more)
 
 ### Community 171 - "domtest.py"
-Cohesion: 0.08
-Nodes (33): 8б. Ревизия собственной работы, Что это меняет для одиннадцатого источника, _extract(), Path, Reference shape signatures for the Citilink extractors, pinned to the capture.…, test_card_payload_shape_matches_the_capture(), test_search_payload_shape_matches_the_capture(), _extract() (+25 more)
+Cohesion: 0.10
+Nodes (28): 8б. Ревизия собственной работы, Что это меняет для одиннадцатого источника, _extract(), Path, Reference shape signatures for the Citilink extractors, pinned to the capture.…, test_card_payload_shape_matches_the_capture(), test_search_payload_shape_matches_the_capture(), _extract() (+20 more)
 
 ### Community 172 - "_FakeWs"
 Cohesion: 0.15
 Nodes (10): _FakeWs, Replays canned CDP messages; records everything sent., An advertising iframe must not replace the marketplace's final URL/status., A 403 main document is a verdict open_page turns into NavBlocked., test_goto_and_status_ignores_document_responses_from_child_frames(), test_goto_and_status_reports_a_block_page(), test_goto_and_status_returns_the_last_document_status_and_stops_on_load(), test_raw_page_evaluate_raises_on_exception_details() (+2 more)
 
-### Community 173 - "Contributor Covenant Code of Conduct"
-Cohesion: 0.17
-Nodes (12): 1. Correction, 2. Warning, 3. Temporary Ban, 4. Permanent Ban, Attribution, Contributor Covenant Code of Conduct, Enforcement, Enforcement Guidelines (+4 more)
+### Community 173 - "Security"
+Cohesion: 0.11
+Nodes (16): Legal note, Other hardening in place, Prompt injection: the boundary users must respect, Reporting a vulnerability, Security, Supported versions, The one part that carries real risk: the CDP tier, What this project does and does not touch (+8 more)
 
 ### Community 174 - "compare/ui/index.tsx"
-Cohesion: 0.28
-Nodes (11): CompareState, EMPTY, MAX_COMPARE, toggleCompare(), useCompareIds(), useCompareStore, CompareBar(), CompareCheckbox() (+3 more)
+Cohesion: 0.27
+Nodes (12): CompareState, EMPTY, MAX_COMPARE, toggleCompare(), useCompareIds(), useCompareStore, CompareBar(), CompareCheckbox() (+4 more)
 
 ### Community 175 - "error_payload"
 Cohesion: 0.18
@@ -1295,44 +1316,44 @@ Cohesion: 0.20
 Nodes (3): _FakeResponse, _FakeSession, test_sync_curl_get_retries_after_json_439_pow()
 
 ### Community 179 - "success"
-Cohesion: 0.12
-Nodes (17): English summary, Wildberries, Детский мир, Дополнение: второй замер, вечер 21.09.2026, Живая проверка источников, Итог, Ограничения, Штатные live-тесты (+9 more)
+Cohesion: 0.07
+Nodes (29): English summary, Wildberries, Детский мир, Дополнение: второй замер, вечер 21.09.2026, Живая проверка источников, Итог, Ограничения, Штатные live-тесты (+21 more)
 
 ### Community 180 - "_FakeResponse"
-Cohesion: 0.22
-Nodes (8): _FakeOzonItem, _FakeResponse, Mirrors OzonSearchItemOut: every value arrives as display text., The old adapter guessed keys OzonSearchItemOut does not declare. It read…, test_ozon_adapter_reads_the_real_model_fields(), ozon_search(), test_ozon_adapter_survives_a_priceless_row(), ozon_search()
+Cohesion: 0.11
+Nodes (17): _FakeOzonItem, _FakeResponse, Mirrors OzonSearchItemOut: every value arrives as display text., The old adapter guessed keys OzonSearchItemOut does not declare. It read…, Every CDP adapter must map its connector's typed model onto MarketOffer., test_avito_adapter_maps_classified_fields(), avito_search(), test_cdp_source_adapters_map_their_fields() (+9 more)
 
 ### Community 181 - "fake_fetch"
 Cohesion: 0.20
 Nodes (11): fake_fetch(), The real captured js/items payload must read as healthy through the whole…, id' renamed past every alias while the titles survive: the parse smoke would…, test_selfcheck_accepts_the_captured_live_payload(), fake_fetch(), test_selfcheck_flags_drift_when_a_key_family_vanishes(), fake_fetch(), test_selfcheck_reports_healthy_when_probes_parse() (+3 more)
 
-### Community 182 - "dns-connector/tests/test_card_extractor_dom.py"
-Cohesion: 0.25
-Nodes (8): DNS-Shop MCP connector., _extract(), Regression tests for the DNS card extractor on a captured card page. Captured…, «от 5 751 ₽/ мес.» is the smallest number on the card — a body-scan minimum…, test_availability_is_read_from_the_avail_wrap(), test_card_extractor_reads_the_product_card(), test_card_mapping_produces_the_wire_shape(), test_the_instalment_line_is_never_the_card_price()
+### Community 182 - "zone_snippets"
+Cohesion: 0.22
+Nodes (14): _iter_tags(), Raw ``data-zone-data`` payloads of the SERP's productSnippet zones. Document…, Yield each start tag, honouring quoted attribute values. A regex like…, zone_snippets(), A zone snippet whose attribute holds a raw '>' must still be parsed (review…, The regression: an earlier attribute containing '>' used to swallow the tag., Guards the tag scanner itself: quotes must be tracked, not just '>'., _tag() (+6 more)
 
 ### Community 183 - "megamarket-connector/tests/test_parser_live.py"
 Cohesion: 0.27
 Nodes (8): Megamarket MCP connector., _payload(), The Megamarket search parser against a LIVE captured payload.…, The parser's third return value separates "matched nothing" from "the shape…, The doctrine pinned by the audit waves, checked against live bytes., test_live_items_parse_to_the_displayed_values(), test_live_payload_keeps_its_container_and_total(), test_live_prices_are_finite_positive_rubles()
 
 ### Community 184 - "compare-models.ts"
-Cohesion: 0.08
-Nodes (33): Call, CHAT_PROMPTS, CONVERSATION, cyrillicShare(), evaluate(), main(), narratorFor(), percentile() (+25 more)
+Cohesion: 0.14
+Nodes (23): Call, CHAT_PROMPTS, CONVERSATION, cyrillicShare(), evaluate(), main(), narratorFor(), percentile() (+15 more)
 
 ### Community 185 - "test_resilience.py"
-Cohesion: 0.08
-Nodes (39): first_present(), flatten_text(), price_from_texts(), Return the first alias key whose value is present (not None/missing). Multi-…, Build one normalized selfcheck sub-check entry. state must be 'healthy' |…, Aggregate per-check tri-state entries into the unified top-level verdict.…, Reduce a value upstream ships as EITHER a string OR an object to text. Audit…, First candidate that parses to a real positive price, else None. DOM extractors… (+31 more)
+Cohesion: 0.10
+Nodes (30): flatten_text(), price_from_texts(), Build one normalized selfcheck sub-check entry. state must be 'healthy' |…, Aggregate per-check tri-state entries into the unified top-level verdict.…, Reduce a value upstream ships as EITHER a string OR an object to text. Audit…, First candidate that parses to a real positive price, else None. DOM extractors…, selfcheck_entry(), selfcheck_result() (+22 more)
 
 ### Community 186 - "avito_connector/server.py"
-Cohesion: 0.12
-Nodes (22): curl_cffi, AvitoCardResponse, AvitoSearchItemOut, AvitoSearchResponse, AvitoSelfcheckCheckOut, AvitoSellerOut, AvitoSellerResponse, MetaOut (+14 more)
+Cohesion: 0.07
+Nodes (52): 2.1 avito: `location` объектом — **подтверждён, исправлен, проверен на живом ответе**, What a search row does and does not carry, main(), Search Avito classifieds and show one seller's reputation. uv run python…, AvitoCardResponse, AvitoSearchItemOut, AvitoSearchResponse, AvitoSelfcheckCheckOut (+44 more)
 
 ### Community 187 - "grounded-narration.ts"
 Cohesion: 0.28
 Nodes (14): digits(), distinctiveWords(), escape(), groundedNarrationProblem(), groundedOfferFacts(), isExtractive(), lower(), NEUTRAL_SENTENCES (+6 more)
 
-### Community 188 - "citilink_card"
-Cohesion: 0.05
-Nodes (46): 2026-09-23 — Citilink Готово без строки и WB «Сомнительное», 2026-09-23 — Citilink: отсев чужого SKU, 2026-09-23 — WB rate-limited: MCP + HTTP double-hit, Added, Changed, v2.1.0, Verification, _cdp_fetch() (+38 more)
+### Community 188 - "citilink_connector/server.py"
+Cohesion: 0.09
+Nodes (37): 2026-09-23 — Citilink Готово без строки и WB «Сомнительное», 2026-09-23 — Citilink: отсев чужого SKU, 2026-09-23 — WB rate-limited: MCP + HTTP double-hit, CitilinkCardResponse, CitilinkSearchItemOut, CitilinkSearchResponse, CitilinkSelfcheckResponse, MetaOut (+29 more)
 
 ### Community 189 - "contracts/package.json"
 Cohesion: 0.20
@@ -1342,9 +1363,9 @@ Nodes (9): main, name, private, scripts, build, typecheck, type, types (+1 more)
 Cohesion: 0.10
 Nodes (19): Behavior contract, Markup, Reference wiring, Rules, Styles, The Picker, Hard Rules, Initial Response (+11 more)
 
-### Community 191 - "zone_snippets"
-Cohesion: 0.22
-Nodes (14): _iter_tags(), Raw ``data-zone-data`` payloads of the SERP's productSnippet zones. Document…, Yield each start tag, honouring quoted attribute values. A regex like…, zone_snippets(), A zone snippet whose attribute holds a raw '>' must still be parsed (review…, The regression: an earlier attribute containing '>' used to swallow the tag., Guards the tag scanner itself: quotes must be tracked, not just '>'., _tag() (+6 more)
+### Community 191 - "v1.2.0 — шесть новых маркетплейсов и один общий сервер"
+Cohesion: 0.14
+Nodes (12): Before you rely on it, Compatibility, New, Notable fixes, v1.2.0 — six new marketplaces and one unified server (English), v1.2.0 — шесть новых маркетплейсов и один общий сервер, Заметные исправления, Насколько это проверено (+4 more)
 
 ### Community 192 - "ru-marketplace-mcp/package.json"
 Cohesion: 0.22
@@ -1354,25 +1375,29 @@ Nodes (8): dependencies, jsdom, description, license, name, private, version, js
 Cohesion: 0.40
 Nodes (4): enabledMcpjsonServers, hooks, PreToolUse, $schema
 
-### Community 194 - "pathlib"
-Cohesion: 0.10
-Nodes (21): hashlib, The provenance gate must catch a pin that no longer describes its file., A mismatched pin must fail, and name both hashes., The allowlist must not outlive the problem it tolerates., test_a_quarantined_pin_that_starts_matching_is_reported(), test_a_stale_pin_is_reported(), check(), main() (+13 more)
+### Community 194 - "test_check_provenance_gate.py"
+Cohesion: 0.16
+Nodes (12): hashlib, The provenance gate must catch a pin that no longer describes its file., A mismatched pin must fail, and name both hashes., The allowlist must not outlive the problem it tolerates., test_a_quarantined_pin_that_starts_matching_is_reported(), test_a_stale_pin_is_reported(), check(), main() (+4 more)
+
+### Community 195 - "WatchlistStore"
+Cohesion: 0.19
+Nodes (4): isWatchItem(), NewWatch, WATCHLIST_LIMIT, WatchlistStore
 
 ### Community 196 - "decision_inspect"
-Cohesion: 0.22
-Nodes (9): decision_inspect(), Any, default, description, Field, max_length, min_length, tool (+1 more)
+Cohesion: 0.13
+Nodes (15): 1. Install the server, 2. Choose one server for your task, 3. Check two sources before adding a browser, 5. Add browser-backed sources when needed, First successful marketplace query, If the client cannot connect, decision_inspect(), Any (+7 more)
 
-### Community 197 - "cian_search"
-Cohesion: 0.15
-Nodes (13): DealType, cian_search(), _search_smoke(), _parse_offers(), description, Field, ge, gt (+5 more)
+### Community 197 - "ozon_connector/models_output.py"
+Cohesion: 0.16
+Nodes (16): Fixed, Исправлено, test_ozon_verifies_regular_price_not_card_discount(), card(), MetaOut, OzonCardResponse, OzonReviewItemOut, OzonReviewsResponse (+8 more)
 
 ### Community 198 - "check_no_print.py"
 Cohesion: 0.23
 Nodes (12): expr, check_file(), collect_default_paths(), _is_sys(), _is_sys_stderr(), _is_sys_stdout(), main(), Path (+4 more)
 
-### Community 199 - "dependencies"
-Cohesion: 0.15
-Nodes (13): dependencies, @deepseek-ai/cordis, @deepseek-ai/dsh-agent, @deepseek-ai/dsh-agent-loop, @deepseek-ai/dsh-llm, @deepseek-ai/dsh-session, @deepseek-ai/dsh-session-projection, @deepseek-ai/dsh-system-prompt (+5 more)
+### Community 199 - "aliexpress_card"
+Cohesion: 0.26
+Nodes (12): Добавлено, MetaOut, AliExpress carries the shared envelope unchanged., aliexpress_card(), aliexpress_search(), description, Field, max_length (+4 more)
 
 ### Community 200 - "_run_js_expression"
 Cohesion: 0.22
@@ -1399,8 +1424,8 @@ Cohesion: 0.11
 Nodes (18): Animation Vocabulary, Easing — how speed changes over an animation, Entrances & Exits — how elements appear and disappear, Examples, Feedback & Interaction — responding to the user's actions, Glossary, Initial Response, Instructions (+10 more)
 
 ### Community 206 - "Deep Research: ru-marketplace-mcp 2.0.0"
-Cohesion: 0.14
-Nodes (13): Bibliography, Decision summary, Deep Research: ru-marketplace-mcp 2.0.0, Finding 1 — Comparability is the product boundary [High], Finding 2 — Availability and price conditions must be first-class [High], Finding 3 — DSH needs progressive disclosure [High], Finding 4 — Source readiness needs preflight and provenance [High], Finding 5 — Drift and operations need binary gates [High] (+5 more)
+Cohesion: 0.15
+Nodes (12): Bibliography, Deep Research: ru-marketplace-mcp 2.0.0, Finding 1 — Comparability is the product boundary [High], Finding 2 — Availability and price conditions must be first-class [High], Finding 3 — DSH needs progressive disclosure [High], Finding 4 — Source readiness needs preflight and provenance [High], Finding 5 — Drift and operations need binary gates [High], Finding 6 — Security boundaries are real [High] (+4 more)
 
 ### Community 207 - "Tracker"
 Cohesion: 0.15
@@ -1410,7 +1435,7 @@ Nodes (8): Counts overlapping holders and remembers the peak., Six sources at on
 Cohesion: 0.25
 Nodes (8): parametrize, A typo'd port must not become a connection attempt to port 0 or 99999., A host with a scheme, port, credentials or path must never reach the dialer., test_a_malformed_host_falls_back_to_loopback(), test_a_nonsense_port_falls_back_to_the_default(), test_loopback_hosts_are_recognised(), test_setup_hint_names_the_shell_script_elsewhere(), test_the_valid_port_range_is_inclusive()
 
-### Community 209 - "taobao-connector/tests/test_shape_reference.py"
+### Community 209 - "test_card_extractor_live_dom.py"
 Cohesion: 0.14
 Nodes (17): Taobao MCP connector., _extract(), The Taobao card extractor against a LIVE captured item page.…, The modern page has no h1; before the fix the generic title fallback read the…, ￥83.6 is what the buyer pays (店铺优惠后); ￥95 is the before-discount figure (优惠前)…, The rendered body text carries no newlines; an uncapped line scan glued the…, test_live_description_images_are_counted(), test_live_price_is_assembled_from_the_split_spans() (+9 more)
 
@@ -1422,9 +1447,9 @@ Nodes (9): _reviews_body(), test_card_and_reviews_accept_search_slug_product_url
 Cohesion: 0.21
 Nodes (12): _extract(), Regression tests for the Taobao search extractor on a modeled fixture. Taobao's…, Both cards are found, deduplicated by item id, with their data intact., 999¥ is glyph-attached, so priceTextsIn keeps it as the price candidate., «面议» carries no digits and must not read as a price or as 0., Extractor JS -> Python mapping -> TaobaoSearchItemOut wire shape., Guard against a regression back to closest()/innerText/parseFloat/Math.min., test_a_hidden_price_is_none_never_zero() (+4 more)
 
-### Community 212 - "v1.2.0 — шесть новых маркетплейсов и один общий сервер"
-Cohesion: 0.14
-Nodes (12): Before you rely on it, Compatibility, New, Notable fixes, v1.2.0 — six new marketplaces and one unified server (English), v1.2.0 — шесть новых маркетплейсов и один общий сервер, Заметные исправления, Насколько это проверено (+4 more)
+### Community 212 - "Ozon Connector"
+Cohesion: 0.25
+Nodes (7): Gotchas, Ozon Connector, Prerequisite, Source-of-truth caveat, Sources of truth, When to use, Workflow
 
 ### Community 213 - "Clock"
 Cohesion: 0.18
@@ -1434,9 +1459,9 @@ Nodes (6): clock(), fixture, Controllable monotonic clock for the cache module.,
 Cohesion: 0.12
 Nodes (16): 1. Frequency — how often will a user see this?, 2. Purpose — why does this animate?, 3. Speed — can it stay inside budget?, 4. Function — does motion help or hinder here?, Finding Animation Opportunities, Hard Rules, Initial Response, Operating Posture (+8 more)
 
-### Community 215 - "test_main.py"
-Cohesion: 0.20
-Nodes (8): no_server_start(), fixture, parametrize, Console entrypoint dispatch must never turn a typo into a waiting MCP server., test_help_does_not_start_the_server(), test_no_arguments_starts_the_default_server(), test_operator_subcommands_forward_their_arguments(), test_unknown_argument_exits_with_error()
+### Community 215 - "Contributor Covenant Code of Conduct"
+Cohesion: 0.17
+Nodes (12): 1. Correction, 2. Warning, 3. Temporary Ban, 4. Permanent Ban, Attribution, Contributor Covenant Code of Conduct, Enforcement, Enforcement Guidelines (+4 more)
 
 ### Community 216 - "compilerOptions"
 Cohesion: 0.22
@@ -1450,9 +1475,9 @@ Nodes (7): compilerOptions, outDir, rootDir, types, extends, include, ../../tsco
 Cohesion: 0.25
 Nodes (7): compilerOptions, outDir, rootDir, types, extends, include, ../../tsconfig.base.json
 
-### Community 219 - "Megamarket Connector"
-Cohesion: 0.33
-Nodes (5): Gotchas, Megamarket Connector, Privacy: the profile address is opt-in, Tools available, When to use
+### Community 219 - "DNS-Shop Connector"
+Cohesion: 0.12
+Nodes (13): A green selfcheck does NOT mean the data is right, DNS-Shop Connector, DSH activation, Gotchas, The price on a DNS tile is not the smallest number on it, Tools available, When to use, DSH activation (+5 more)
 
 ### Community 220 - "search/tsconfig.json"
 Cohesion: 0.25
@@ -1483,8 +1508,8 @@ Cohesion: 0.25
 Nodes (8): _error_payload(), raise_tool_error serializes a ConnectorError as JSON inside ToolError., The 2026-09-10 regression: the empty-title wall payload must answer…, Item pages redirect to the same wall; the card path must classify it…, Both wall variants — the classic titled one and the 2026-09-10 empty-title one…, test_card_maps_the_title_less_wall_to_transport_down(), test_search_maps_the_title_less_wall_to_transport_down(), test_titled_and_title_less_walls_classify_identically()
 
 ### Community 228 - "Deep Research: Product and DSH Evolution of ru-marketplace-mcp"
-Cohesion: 0.13
-Nodes (14): [1] Model Context Protocol Tools, 1. Status Quo [Confidence: High], 2. Emerging Product Direction [Confidence: Medium], [2] Repository release and runtime surface, [3] Architecture and tests, 3. Critical Assessment [Confidence: Medium], [4] DSH wire measurements, 4. Implemented Action Plan (+6 more)
+Cohesion: 0.12
+Nodes (15): [1] Model Context Protocol Tools, 1. Status Quo [Confidence: High], 2. Emerging Product Direction [Confidence: Medium], [2] Repository release and runtime surface, [3] Architecture and tests, 3. Critical Assessment [Confidence: Medium], [4] DSH wire measurements, 4. Implemented Action Plan (+7 more)
 
 ### Community 229 - "test_storefront_falls_back_to_raw_cdp_when_playwright_attach_times_out"
 Cohesion: 0.19
@@ -1502,13 +1527,13 @@ Nodes (11): 2.1 Проверка фактов в тексте модели вм�
 Cohesion: 0.38
 Nodes (9): handle_client(), main(), pipe(), Expose Chrome DevTools on 0.0.0.0 and rewrite advertised websocket hosts., read_headers(), rewrite_payload(), split_http(), socket (+1 more)
 
-### Community 233 - "price-trend/ui/index.tsx"
-Cohesion: 0.30
-Nodes (7): priceTrend(), PriceTrendView, sparklinePath(), TrendPoint, day, PriceTrend(), packages_contracts_dist_index_pricehistorypoint
+### Community 233 - "Configuration"
+Cohesion: 0.12
+Nodes (16): Any Russian marketplace needs a Russian-friendly IP, Build, Compose, Deployment, Docker, Honest limitations, HTTP (opt-in), Run one server (+8 more)
 
 ### Community 234 - "wb-connector/tests/test_parser_live.py"
-Cohesion: 0.20
-Nodes (13): math, _load(), parametrize, The WB card-item parser against LIVE captured API bodies.…, The same dict flows into WbCardItem in wb_search/wb_card — build it., nm 1280469586 priced differently on the two endpoints the same minute. If a…, The doctrine pinned by the audit waves, checked against live bytes: a WB price…, test_ambiguous_or_malformed_colors_do_not_select_a_variant() (+5 more)
+Cohesion: 0.22
+Nodes (12): _load(), parametrize, The WB card-item parser against LIVE captured API bodies.…, The same dict flows into WbCardItem in wb_search/wb_card — build it., nm 1280469586 priced differently on the two endpoints the same minute. If a…, The doctrine pinned by the audit waves, checked against live bytes: a WB price…, test_ambiguous_or_malformed_colors_do_not_select_a_variant(), test_live_card_flattens_to_the_displayed_values() (+4 more)
 
 ### Community 235 - "Чек-лист выпуска релиза"
 Cohesion: 0.15
@@ -1522,21 +1547,21 @@ Nodes (12): Fixed, New: MPStats analytics, So it stops happening, Unchanged, v1.
 Cohesion: 0.25
 Nodes (3): An agent walks the same SKU repeatedly; the second look must not re-hit WB., test_cache_serves_a_repeated_successful_read(), scenario()
 
-### Community 238 - "marketplace_connector/__init__.py"
-Cohesion: 0.22
-Nodes (3): Unified marketplace MCP connector., Every mounted tool must document its return shape and its error contract. The…, The mounted MCP surface stays cheap by construction. Two measured levers are…
+### Community 238 - "test_main.py"
+Cohesion: 0.20
+Nodes (8): no_server_start(), fixture, parametrize, Console entrypoint dispatch must never turn a typo into a waiting MCP server., test_help_does_not_start_the_server(), test_no_arguments_starts_the_default_server(), test_operator_subcommands_forward_their_arguments(), test_unknown_argument_exits_with_error()
 
-### Community 242 - "compare_prices"
-Cohesion: 0.06
-Nodes (67): ali(), [1.7.0] — 2026-09-09, Added, Added, Fixed, Добавлено, Добавлено, Исправлено (+59 more)
+### Community 242 - "marketplace_sources"
+Cohesion: 0.05
+Nodes (49): ali(), Added, Добавлено, English, v1.7.0, Русский, Avito Connector, DSH activation (+41 more)
 
 ### Community 243 - "ozon_connector/server.py"
-Cohesion: 0.04
-Nodes (86): Fixed, Исправлено, Gotchas, Ozon Connector, Prerequisite, Source-of-truth caveat, Sources of truth, Tools available (+78 more)
+Cohesion: 0.05
+Nodes (58): curl_cffi, datetime, 2026-10-12 — Проверка верхних карточек, fastmcp_server_middleware_error_handling, [1.1.0] — 2026-07-26 (English), Added, Changed, Deliberately not shipped (+50 more)
 
-### Community 244 - "_fetch_search"
-Cohesion: 0.18
-Nodes (12): _cdp_page_config(), _attempt(), _cdp_post_json(), _fetch_card(), _fetch_search(), _looks_like_json(), _polite_wait(), Space this source's requests out, and back off if it refused us. (+4 more)
+### Community 244 - "wb_connector/settings.py"
+Cohesion: 0.24
+Nodes (8): field_validator, get_settings(), BaseSettings, WB connector settings (pydantic-settings BaseSettings, env_prefix='WB_'). All…, WBSettings, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
 
 ### Community 246 - "test_search_calls_url_parse_before_searching"
 Cohesion: 0.33
@@ -1551,8 +1576,8 @@ Cohesion: 0.40
 Nodes (5): parametrize, The id goes into a URL path, so it is validated as digits, never escaped., test_card_rejects_non_numeric_ids(), test_search_rejects_too_short_queries(), fail_fetch()
 
 ### Community 251 - "Контекст проекта ПЕРЕМЕНА Price Radar"
-Cohesion: 0.12
-Nodes (13): Дизайн, Контекст проекта ПЕРЕМЕНА Price Radar, Продукт, Сервер, Стек, Архитектура, Аудит Price Radar на 19 ноября 2026 года, Воспроизводимость и ограничения (+5 more)
+Cohesion: 0.11
+Nodes (15): RED → GREEN, Проверка DeepSeek Harness, 2026-11-22, Дизайн, Контекст проекта ПЕРЕМЕНА Price Radar, Продукт, Сервер, Стек, Архитектура (+7 more)
 
 ### Community 253 - "clear_cache"
 Cohesion: 0.40
@@ -1562,9 +1587,9 @@ Nodes (5): clear_cache(), no_delay(), fixture, Remove the politeness gap so test
 Cohesion: 0.24
 Nodes (11): _extract(), _grid_with_hidden_widget(), Path, The real search extractor against challenge-widget pages — DOM level. The live…, The verdict reads the visibility-filtered snippet: a page whose only challenge…, The committed modeled grid with a hidden baxia widget injected., The 2026-09-10 regression: the grid renders its two items AND the hidden…, The other half: a real challenge — zero items, the catalog replaced by the… (+3 more)
 
-### Community 256 - "test_storefront_search.py"
-Cohesion: 0.20
-Nodes (8): fixture, Unit tests for WB storefront (CDP) search transport — no live network., storefront_transport(), test_products_from_search_payload_reads_v18_fixture(), test_wb_search_storefront_empty_products_is_no_results(), empty_storefront(), scenario(), _v18_payload()
+### Community 256 - "QualityEvaluator"
+Cohesion: 0.22
+Nodes (4): nextRunDelay(), QualityEvaluator, qualityQuietHour(), regex()
 
 ### Community 257 - "_patch_tier1"
 Cohesion: 0.18
@@ -1579,24 +1604,28 @@ Cohesion: 0.40
 Nodes (4): parametrize, test_card_rejects_input_without_an_item_id(), test_challenge_recovery_reads_browser_again_and_caches_only_success(), test_extract_item_id_refuses_off_host_input()
 
 ### Community 260 - "Внешние подходы: native vision, challenge UX, browser-резильентность"
-Cohesion: 0.15
-Nodes (11): HandoffBusyError, An owned tab is already being read, or the bounded registry is full. R3: the…, 0. Что проект уже делает (baseline, не изобретаем заново), 1. Native-vision чтение маркетплейсов (скриншот вместо парсинга), 2.1 User-mediated handoff (прямые аналоги нашего f67e743+809b0fd), 2.2 Session persistence, 2.3 Stealth / антидетект (класс: НЕ берём, но фиксируем состояние), 2. Captcha/challenge UX в агентских инструментах (+3 more)
+Cohesion: 0.22
+Nodes (8): 1. Native-vision чтение маркетплейсов (скриншот вместо парсинга), 2.1 User-mediated handoff (прямые аналоги нашего f67e743+809b0fd), 2.2 Session persistence, 2.3 Stealth / антидетект (класс: НЕ берём, но фиксируем состояние), 2. Captcha/challenge UX в агентских инструментах, 4. GitHub-необычности 2025–2026 («кто-то что-то сделал необычно»), Внешние подходы: native vision, challenge UX, browser-резильентность, Покрытие и метод
+
+### Community 261 - "ru-marketplace-mcp/README.md"
+Cohesion: 0.19
+Nodes (5): Automation / Автоматизация, Contributors / Участники, People / Люди, Examples, Примеры
 
 ### Community 262 - "_drifted_values_search_html"
 Cohesion: 0.40
 Nodes (5): _drifted_values_search_html(), The washer capture with its title/price nodes renamed in the SSR state. This is…, Items with ids but no title/price anywhere is a moved SSR state, not a result…, test_search_flags_drift_when_items_lose_their_values(), test_selfcheck_reports_value_drift()
 
-### Community 263 - "_avito_selfcheck_impl"
+### Community 263 - "resolve_transport"
 Cohesion: 0.20
-Nodes (8): AvitoSelfcheckResponse, _avito_selfcheck_impl(), _check(), _search_smoke(), _build_search_url(), missing_required_families(), Reference shape signature for the Avito js/items search payload. Measured on…, The required families that have no member present in the signature.
+Nodes (10): _parse_host(), _parse_path(), _parse_port(), _parse_transport(), Map the ``MCP_TRANSPORT`` value to a supported transport. Empty or unset means…, Parse ``MCP_HTTP_PORT`` into a valid TCP port. A non-numeric or out-of-range…, Normalise ``MCP_HTTP_PATH`` to a leading-slash endpoint path., Resolve the transport selection from the environment. Pure and side-effect-free… (+2 more)
 
-### Community 264 - "dom.py"
-Cohesion: 0.09
-Nodes (25): Citilink-Shop MCP connector., _extract(), Regression tests for the Citilink card extractor on a captured card page.…, The crossed-out price must be the product's own 105 990, not the 97 990…, «от 3 531 ₽ в месяц» and «1800 бонусов» must not be candidates., The day data-meta-price disappears, the glyph-attached display string inside…, test_card_extractor_reads_the_product_card(), test_card_prices_are_the_products_own() (+17 more)
+### Community 264 - "citilink-connector/tests/test_card_extractor_dom.py"
+Cohesion: 0.13
+Nodes (18): Citilink-Shop MCP connector., _extract(), Regression tests for the Citilink card extractor on a captured card page.…, The crossed-out price must be the product's own 105 990, not the 97 990…, «от 3 531 ₽ в месяц» and «1800 бонусов» must not be candidates., The day data-meta-price disappears, the glyph-attached display string inside…, test_card_extractor_reads_the_product_card(), test_card_prices_are_the_products_own() (+10 more)
 
-### Community 267 - "test_model_routing_eval_verdict.py"
-Cohesion: 0.18
-Nodes (8): parametrize, Path, The case-run verdict must be machine-checkable (independent review,…, A partial route is not usable for assignment (protocol section 8)., main() returns 0 only for a clean run — that is the whole point of ok., test_a_partial_run_is_not_ok_and_missing_counts_as_failed(), test_the_report_exposes_the_new_fields(), test_the_runner_exit_code_follows_the_verdict()
+### Community 267 - "_win_job_runner.py"
+Cohesion: 0.33
+Nodes (6): ctypes, _BasicLimits, _ExtendedLimits, _IoCounters, main(), Run one command in a Windows job whose lifetime is this supervisor. The job is…
 
 ### Community 268 - "_RawCdpPage"
 Cohesion: 0.19
@@ -1618,45 +1647,45 @@ Nodes (4): clear_cache(), no_delay(), fixture, Remove the politeness gap so test
 Cohesion: 0.50
 Nodes (4): test_search_builds_a_page_parameter_only_beyond_page_one(), capture(), test_search_percent_encodes_cyrillic_queries(), capture()
 
-### Community 275 - "dns_card"
-Cohesion: 0.15
-Nodes (17): 2026-09-24 — MCP Session not found после restart marketplace-mcp, _cdp_render(), dns_card(), dns_search(), _dns_selfcheck_impl(), _extract_product_id(), _polite_wait(), description (+9 more)
+### Community 275 - "Slot"
+Cohesion: 0.20
+Nodes (6): The navigation produced a usable page: forget this host's refusals., The navigation was refused (4xx/5xx/block/auth) as reported by the caller. A…, The navigation ended for a reason that is neither success nor refusal. Our own…, Give the slot back. Idempotent, and separate from the outcome. The permit…, One navigation permit. Report the outcome so the breaker can learn., Slot
 
 ### Community 276 - "v2.0.0 operations and evaluation sources"
 Cohesion: 0.18
 Nodes (10): 1. Playwright auto-waiting and actionability, 2. Playwright Trace Viewer, 3. Chrome DevTools Protocol Network domain, 4. WebDriver BiDi network events, 5. OpenTelemetry observability primer, 6. OpenTelemetry traces, 7. Google SRE: Service Level Objectives, 8. SoMaJo: State-of-the-art tokenization for German web and social media texts (+2 more)
 
 ### Community 277 - "taobao"
-Cohesion: 0.22
-Nodes (5): 2026-09-24 — Taobao снят на проде; регрессии first-party, 2026-09-24 — локальная копия догнана до GitHub; Taobao снят, browser(), fixture, taobao()
+Cohesion: 0.18
+Nodes (7): 2026-09-24 — Taobao снят на проде; регрессии first-party, 2026-09-24 — локальная копия догнана до GitHub; Taobao снят, browser(), fixture, test_challenge_keeps_partial_results_and_recovers_only_failed_source(), taobao(), wb()
 
 ### Community 278 - "NavigationBudget"
-Cohesion: 0.09
-Nodes (15): _HostState, NavigationBudget, Semaphore, The navigation produced a usable page: forget this host's refusals., The navigation was refused (4xx/5xx/block/auth) as reported by the caller. A…, The navigation ended for a reason that is neither success nor refusal. Our own…, Give the slot back. Idempotent, and separate from the outcome. The permit…, Global + per-host bounds for CDP navigations, with a refusal breaker. One… (+7 more)
+Cohesion: 0.14
+Nodes (9): _HostState, NavigationBudget, Semaphore, Global + per-host bounds for CDP navigations, with a refusal breaker. One…, Raise when this host's breaker is open and still cooling down., Take one navigation permit for ``host``. Order matters: the breaker is checked…, Permit held for the whole ``async with`` block. Convenience for callers whose…, Read-only view of the budget — no tab is opened to answer this. (+1 more)
 
 ### Community 279 - "test_a_418_is_reported_as_an_edge_block"
 Cohesion: 0.67
 Nodes (3): HTTP 418 comes from DDoS-Guard, so the message must name the edge. Verified…, test_a_418_is_reported_as_an_edge_block(), edge_418()
 
-### Community 285 - "parametrize"
-Cohesion: 0.19
-Nodes (11): parametrize, snapshot_id(), test_disabled_or_invalid_duration_preserves_short_lifecycle(), test_other_endpoint_or_profile_never_adopts_retained_page(), test_other_session_operation_or_query_never_adopts_retained_page(), capture(), test_snapshot_cancellation_or_deadline_cleans_exact_page(), record() (+3 more)
+### Community 285 - "test_source_warnings.py"
+Cohesion: 0.24
+Nodes (8): parametrize, test_every_native_adapter_preserves_warnings(), search(), test_no_results_without_meta_is_not_invented_degradation(), search(), test_warning_does_not_drop_valid_offer_and_is_isolated_per_request(), search(), WbSearchResponse
 
 ### Community 287 - "Wildberries Connector"
-Cohesion: 0.29
-Nodes (6): Sources of truth, ToS note, Trust boundary, When to use, Wildberries Connector, Workflow patterns
+Cohesion: 0.25
+Nodes (7): DSH activation, Sources of truth, ToS note, Trust boundary, When to use, Wildberries Connector, Workflow patterns
 
 ### Community 290 - "Cian Connector"
-Cohesion: 0.22
-Nodes (8): Cian Connector, Filters: what the search does and does not do, Gotchas, Long-term and daily are two markets, never one page, Region is an id, not a name, What a row carries and how to read it, What the source cannot do (and the connector does not pretend), When to use
+Cohesion: 0.18
+Nodes (10): Cian Connector, DSH activation, Filters: what the search does and does not do, Gotchas, Long-term and daily are two markets, never one page, Region is an id, not a name, Tools available, What a row carries and how to read it (+2 more)
 
 ### Community 291 - "narration-stats.ts"
 Cohesion: 0.22
 Nodes (3): narrationStats, NarrationStatsRecorder, packages_contracts_dist_index_narrationstats
 
-### Community 293 - "basket-routes.test.ts"
-Cohesion: 0.28
-Nodes (8): apps, as(), asJson(), listen(), offer, servers, start(), users
+### Community 293 - "lamoda-connector/tests/test_search_extractor_live_dom.py"
+Cohesion: 0.24
+Nodes (9): Lamoda MCP connector., _items(), The Lamoda search extractor against a LIVE captured grid. Companion to…, The badge lives inside the image anchor; the title must not., Sizes, rating and the promo timer all live inside the tile. The old price must…, Extractor JS -> Python mapping -> LamodaSearchItemOut over the live DOM., test_live_items_carry_the_wire_shape(), test_live_prices_survive_the_tile_noise() (+1 more)
 
 ### Community 294 - "load"
 Cohesion: 0.25
@@ -1667,60 +1696,60 @@ Cohesion: 0.18
 Nodes (11): 1. Probe before you build, 2. Decide the transport tier, 3. Scaffold the package, 4. Write the tools, 5. Add a tri-state selfcheck, 5a. If you read a rendered page, reuse the shared extractor, 6. Test offline, 7. Wire it up (+3 more)
 
 ### Community 296 - "Megamarket Connector"
-Cohesion: 0.33
-Nodes (5): Gotchas, Megamarket Connector, Privacy: the profile address is opt-in, Tools available, When to use
+Cohesion: 0.29
+Nodes (6): DSH activation, Gotchas, Megamarket Connector, Privacy: the profile address is opt-in, Tools available, When to use
 
-### Community 298 - "_sync_curl_get"
-Cohesion: 0.25
-Nodes (11): _first_image_url(), _open_curl_session(), Any, Read a curl_cffi response with the same body cap as the old one-shot GET., Document GET so the jar gets Avito cookies before the items XHR., Tier-1: warmed session + X-Source XHR; one JSON-439 firewallPow retry., First listing photo. Avito ships each image as a size map ``{"208x156": url,…, _read_capped_response() (+3 more)
+### Community 298 - "avito_connector/settings.py"
+Cohesion: 0.31
+Nodes (7): AvitoSettings, get_settings(), BaseSettings, Avito connector runtime settings (env-driven via AVITO_ prefix). Env vars (all…, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
 
-### Community 299 - "json"
-Cohesion: 0.03
-Nodes (113): asyncio, collections, collections_abc, dataclasses, datetime, fastmcp, fastmcp_server_dependencies, fastmcp_server_middleware (+105 more)
+### Community 299 - "pydantic"
+Cohesion: 0.06
+Nodes (54): main(), Show what a Yandex Market star rating is actually made of. uv run python…, AliSelfcheckCheckOut, CitilinkSelfcheckCheckOut, test_yandex_live_fixture_variant_survives_comparison(), search(), LamodaSelfcheckCheckOut, MetaOutBase (+46 more)
 
 ### Community 302 - "Точность подбора — проверка реализации, 2026-10-08"
 Cohesion: 0.50
 Nodes (3): RED / GREEN, Границы, Точность подбора — проверка реализации, 2026-10-08
 
 ### Community 304 - "Model routing protocol (v1, 2026-09-13)"
-Cohesion: 0.20
-Nodes (9): 1. Что оценивается, 2026-09-17 — сокращённый мульти-прогон (`runs/eval-2026-09-17.md`), 2. Изоляция (одинаковый контекст для всех моделей), 3. Повторности, 4. Формат обмена с оркестратором, 5. Метрики — не схлопывать в одну оценку, 7. Ограничения раннера, 8. Датированные прогоны (+1 more)
+Cohesion: 0.18
+Nodes (10): 1. Что оценивается, 2026-09-17 — сокращённый мульти-прогон (`runs/eval-2026-09-17.md`), 2. Изоляция (одинаковый контекст для всех моделей), 3. Повторности, 4. Формат обмена с оркестратором, 5. Метрики — не схлопывать в одну оценку, 6. Как интерпретировать расхождения, 7. Ограничения раннера (+2 more)
 
 ### Community 305 - "packages_contracts_dist_index"
-Cohesion: 0.05
-Nodes (43): offer, context, offer, CHANGE_THRESHOLD, isGoodRow(), watchedPrice(), isUnrequestedConsumablePart(), leadingTitle() (+35 more)
+Cohesion: 0.04
+Nodes (58): offer, context, offer, apps, RealTestSource, TestSource, apps, product (+50 more)
 
 ### Community 306 - "test_distribution_contract.py"
-Cohesion: 0.20
-Nodes (5): ast, Keep standalone-install documentation aligned with package metadata., packaging_requirements, shlex, tomllib
+Cohesion: 0.22
+Nodes (4): ast, Keep standalone-install documentation aligned with package metadata., packaging_requirements, shlex
 
 ### Community 307 - "Fixed"
 Cohesion: 0.11
 Nodes (23): [1.4.0] — 2026-08-08, Added, Fixed, Other, Добавлено, Исправлено, Прочее, Ключевые изменения выпуска (+15 more)
 
 ### Community 308 - "Cian Connector"
-Cohesion: 0.22
-Nodes (8): Cian Connector, Filters: what the search does and does not do, Gotchas, Long-term and daily are two markets, never one page, Region is an id, not a name, What a row carries and how to read it, What the source cannot do (and the connector does not pretend), When to use
+Cohesion: 0.18
+Nodes (10): Cian Connector, DSH activation, Filters: what the search does and does not do, Gotchas, Long-term and daily are two markets, never one page, Region is an id, not a name, Tools available, What a row carries and how to read it (+2 more)
 
-### Community 309 - "basket-store.ts"
-Cohesion: 0.24
-Nodes (8): AddResult, CONDITIONS, isBasketItem(), MAX_BASKET_ITEMS, MAX_QUANTITY, parseBasketOffer(), parseQuantity(), packages_contracts_dist_index_basketoffer
-
-### Community 310 - "history-routes.test.ts"
-Cohesion: 0.24
-Nodes (9): apps, as(), asJson(), listen(), product, servers, start(), users (+1 more)
-
-### Community 311 - "detmir-connector/tests/test_parser_live.py"
+### Community 309 - "detmir_connector/settings.py"
 Cohesion: 0.31
-Nodes (7): Detsky Mir MCP connector., _load(), The Detsky Mir parser against LIVE captured API bodies.…, The doctrine pinned by the audit waves, checked against live bytes: a Detsky…, test_live_card_parses_to_the_displayed_values(), test_live_category_parses_its_products_and_meta(), test_live_prices_are_finite_positive_rubles()
+Nodes (7): DetmirSettings, get_settings(), BaseSettings, Detsky Mir connector settings (env prefix ``DETMIR_``). The Detsky Mir public…, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
+
+### Community 310 - "basket-routes.test.ts"
+Cohesion: 0.13
+Nodes (18): apps, as(), asJson(), listen(), offer, servers, start(), users (+10 more)
+
+### Community 311 - "pathlib"
+Cohesion: 0.07
+Nodes (28): Variant-aware shape goldens for Cian sale, rent and daily offers., _signature(), test_daily_golden_keeps_explicit_day_unit(), test_rent_golden_keeps_period_and_deposit_variants(), test_sale_rent_daily_fixtures_preserve_common_offer_shape(), Golden shape checks for normalized Detsky Mir fixture payloads., test_card_normalization_matches_shape_golden(), Golden shape for the captured Megamarket search normalization. (+20 more)
 
 ### Community 316 - "Architecture"
-Cohesion: 0.14
-Nodes (14): Adding a marketplace, Architecture, `cache` — in-process TTL, Connector anatomy, Cross-cutting rules, Input validation over escaping, Layout, `resilience` — tolerant readers (+6 more)
+Cohesion: 0.13
+Nodes (15): Adding a marketplace, Architecture, `cache` — in-process TTL, Connector anatomy, Cross-cutting rules, `errors` — one taxonomy, nine codes, Input validation over escaping, Layout (+7 more)
 
-### Community 321 - "_cian_selfcheck_impl"
-Cohesion: 0.20
-Nodes (8): Tools available, _build_json_query(), cian_selfcheck(), _cian_selfcheck_impl(), _card_smoke(), _range(), Structural drift canary for Cian (tri-state: success / drift_detected /…, Tools available
+### Community 321 - "ozon_connector/settings.py"
+Cohesion: 0.31
+Nodes (7): get_settings(), OzonSettings, BaseSettings, Ozon connector runtime settings (env-driven via OZON_ prefix). Env vars (all…, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
 
 ### Community 322 - "The list"
 Cohesion: 0.18
@@ -1734,29 +1763,29 @@ Nodes (7): RELEASE NOTES — v1.5.0 (2026-08-16), Гейт выпуска, До�
 Cohesion: 0.09
 Nodes (18): Live smoke tests for the Detsky Mir connector. Excluded from CI; see wb-…, test_detmir_selfcheck_reaches_a_verdict(), _extract(), Guard the UTF-8 decoding between Python and Node in the DOM harness. On a…, The regression: cp1251 decoding used to kill jsdom tests on Windows., A throwing extractor must surface its Cyrillic message, not a decode error., Non-JSON stdout must raise, never pass a silently-decoded blob., test_broken_json_is_refused_loudly() (+10 more)
 
-### Community 326 - "YandexProduct"
-Cohesion: 0.29
-Nodes (10): test_yandex_live_fixture_variant_survives_comparison(), search(), test_yandex_adapter_keeps_the_subscriber_price_out_of_ranking(), yandex_search(), BaseModel, Full detail for one product, including its rating breakdown and reviews., One Yandex Market product as it appears in search results. A row describes the…, YandexCardResponse (+2 more)
+### Community 326 - "price-trend/ui/index.tsx"
+Cohesion: 0.16
+Nodes (14): decodeSearchLink(), encodeSearchLink(), fromBase64Url(), SharedSearch, product, toBase64Url(), priceTrend(), PriceTrendView (+6 more)
 
 ### Community 327 - "Design Engineering"
 Cohesion: 0.22
 Nodes (8): Accessibility, Design Engineering, Initial Response, prefers-reduced-motion, Review Checklist, Review Format (Required), Stagger Animations, Touch device hover states
 
-### Community 328 - "taobao_connector/models_output.py"
-Cohesion: 0.27
-Nodes (9): test_taobao_adapter_never_ranks_yuan_as_rubles(), taobao_search(), BaseModel, Pydantic output models for the Taobao MCP connector. Prices stay in yuan (CNY):…, Taobao sub-check entry., TaobaoCardResponse, TaobaoSearchItemOut, TaobaoSearchResponse (+1 more)
+### Community 328 - "Citilink Connector"
+Cohesion: 0.22
+Nodes (8): Citilink Connector, DSH activation, Gotchas, Numbers in a tile that are not the price, Read the data-meta attributes, not the class names, Tools available, When to use, Why the price used to come back null
 
 ### Community 330 - "Component Building Principles"
 Cohesion: 0.25
 Nodes (8): Animate enter states with @starting-style, Buttons must feel responsive, Component Building Principles, Make popovers origin-aware, Never animate from scale(0), Tooltips: skip delay on subsequent hovers, Use blur to mask imperfect transitions, Use CSS transitions over keyframes for interruptible UI
 
-### Community 332 - "test_cdp_transport.py"
-Cohesion: 0.27
-Nodes (7): cdp_mode(), fake_handoff(), fixture, CDP transport for yandex_search: render in the operator's Chrome, hand off…, test_a_challenge_page_is_never_cached(), test_a_rendered_results_page_goes_through_the_same_ssr_parser(), test_visible_smartcaptcha_becomes_challenge_required_with_the_lease()
+### Community 332 - "test_search_offer_integrity.py"
+Cohesion: 0.12
+Nodes (12): html, parametrize, Native parser/model regressions for stock filtering and variant ranking., test_native_ozon_explicit_absence_survives_both_label_channels(), test_native_ozon_stock_labels_cannot_fabricate_available_winner(), test_native_wb_unknown_quantity_stays_unknown_in_comparison(), search(), test_native_yandex_distinct_sku_reaches_cheapest_comparable() (+4 more)
 
 ### Community 333 - "ru-marketplace-mcp"
-Cohesion: 0.07
-Nodes (29): citilink(), Any Russian marketplace needs a Russian-friendly IP, Build, Compose, Deployment, Docker, Honest limitations, HTTP (opt-in) (+21 more)
+Cohesion: 0.11
+Nodes (19): AliExpress — `aliexpress_*`, Ozon — `ozon_*`, ru-marketplace-mcp, Авито — `avito_*`, Быстрый старт, Границы доверия, Детский мир — `detmir_*`, Инструменты (+11 more)
 
 ### Community 334 - "test_source_selection.py"
 Cohesion: 0.11
@@ -1766,33 +1795,29 @@ Nodes (26): importlib, fixture, MARKETPLACE_SOURCES mounts the operator's subset
 Cohesion: 0.20
 Nodes (9): playwright-core, dependencies, playwright-core, description, name, private, scripts, start (+1 more)
 
-### Community 336 - "goto"
-Cohesion: 0.33
-Nodes (6): How it behaves at runtime, goto(), Browser recovery direction (2026-09-12), Evidence contract, Implementation constraints from the lifecycle audit, Optional native-vision evidence
+### Community 336 - "dependencies"
+Cohesion: 0.29
+Nodes (7): dependencies, @peremena/contracts, react, react-dom, vite, @vitejs/plugin-react, zustand
 
-### Community 338 - "Security"
-Cohesion: 0.25
-Nodes (8): Legal note, Other hardening in place, Prompt injection: the boundary users must respect, Reporting a vulnerability, Security, Supported versions, The one part that carries real risk: the CDP tier, What this project does and does not touch
+### Community 338 - "Fixed"
+Cohesion: 0.20
+Nodes (10): result(), 2026-09-23 — WB Готово без строк в таблице, [1.2.0] — 2026-07-28, [1.2.0] — 2026-07-28 (English), Changed, Fixed, Found by the pre-release audit, Изменено (+2 more)
 
-### Community 339 - "compare_connector/models_output.py"
-Cohesion: 0.25
-Nodes (8): CompareResponse, BaseModel, Typed responses for cross-marketplace comparison. The schema is built around…, A ranked cross-marketplace price comparison with per-source provenance., What happened when one marketplace was queried. Reported for every source,…, SourceOutcome, Query one marketplace, converting any failure into a reported outcome. Never…, _run_source()
-
-### Community 340 - "identity/src/app.ts"
-Cohesion: 0.43
-Nodes (3): buildIdentityApp(), packages_service_kit_dist_index, packages_service_kit_dist_index_listenservice
+### Community 339 - "[1.5.0] — 2026-08-16"
+Cohesion: 0.29
+Nodes (7): [1.5.0] — 2026-08-16, Added, Changed, Fixed, Добавлено, Изменено, Исправлено
 
 ### Community 341 - "The Animation Decision Framework"
 Cohesion: 0.33
 Nodes (6): 1. Should this animate at all?, 2. What is the purpose?, 3. What easing should it use?, 4. How fast should it be?, Perceived performance, The Animation Decision Framework
 
-### Community 342 - "offers/ui/index.test.tsx"
-Cohesion: 0.25
-Nodes (7): offer, openOffer, reviewOffer, rows, setChannel, snapshot, tablePage
+### Community 342 - "run_server"
+Cohesion: 0.20
+Nodes (9): main(), Entry point for the AliExpress MCP server. Exposed as the ``aliexpress-mcp``…, Run the server on the transport selected by the environment (stdio default)., browser_handoff_lifespan(), FastMCP, Run ``mcp`` on the transport selected by the environment. Returns a process…, Release loaded CDP leases without requiring the optional browser extra., run_server() (+1 more)
 
-### Community 343 - "_win_job_runner.py"
-Cohesion: 0.33
-Nodes (6): ctypes, _BasicLimits, _ExtendedLimits, _IoCounters, main(), Run one command in a Windows job whose lifetime is this supervisor. The job is…
+### Community 343 - "Cross-Marketplace Price Comparison"
+Cohesion: 0.29
+Nodes (6): Cross-Marketplace Price Comparison, Gotchas, Reading the result correctly, Trust boundary, When NOT to use, When to use
 
 ### Community 344 - "clip-path for Animation"
 Cohesion: 0.33
@@ -1810,17 +1835,17 @@ Nodes (4): Hashable, Return the cached value or await ``factory`` to produce it.
 Cohesion: 0.33
 Nodes (6): Damping at boundaries, Friction instead of hard stops, Gesture and Drag Interactions, Momentum-based dismissal, Multi-touch protection, Pointer capture for drag
 
-### Community 348 - "offline_cdp_probe"
-Cohesion: 0.50
-Nodes (3): offline_cdp_probe(), fixture, Even successful doctor runs must not depend on a local Chrome session.
+### Community 348 - "marketplace-connector/tests/test_server.py"
+Cohesion: 0.20
+Nodes (5): Offline tests for the unified marketplace server. The unified server is a mount…, A skipped source must be visible to the client, not just to stderr., Simulate the broken-install case the defensive import exists for., test_marketplace_sources_reports_what_mounted(), test_marketplace_sources_surfaces_a_skipped_source()
 
 ### Community 349 - "eval-search.mjs"
 Cohesion: 0.21
 Nodes (10): cases, DISTRIBUTORS, inStock(), isDistributor(), ok, results, run(), sleep() (+2 more)
 
-### Community 350 - "raise_tool_error"
-Cohesion: 0.06
-Nodes (56): Added, Добавлено, 2.1 avito: `location` объектом — **подтверждён, исправлен, проверен на живом ответе**, Avito Connector, Gotchas, Tools available, What a search row does and does not carry, When to use (+48 more)
+### Community 350 - "HandoffBusyError"
+Cohesion: 0.22
+Nodes (8): HandoffBusyError, An owned tab is already being read, or the bounded registry is full. R3: the…, goto(), Browser recovery direction (2026-09-12), Evidence contract, Implementation constraints from the lifecycle audit, Optional native-vision evidence, 0. Что проект уже делает (baseline, не изобретаем заново)
 
 ### Community 351 - "test_sources_run_concurrently"
 Cohesion: 0.40
@@ -1834,17 +1859,21 @@ Nodes (5): 3D transforms for depth, CSS Transform Mastery, scale() scales childr
 Cohesion: 0.40
 Nodes (5): Asymmetric enter/exit timing, Cohesion matters, Review your work the next day, The opacity + height combination, The Sonner Principles (Building Loved Components)
 
-### Community 355 - "Участие в проекте"
+### Community 354 - "test_cdp_transport.py"
+Cohesion: 0.27
+Nodes (7): cdp_mode(), fake_handoff(), fixture, CDP transport for yandex_search: render in the operator's Chrome, hand off…, test_a_challenge_page_is_never_cached(), test_a_rendered_results_page_goes_through_the_same_ssr_parser(), test_visible_smartcaptcha_becomes_challenge_required_with_the_lease()
+
+### Community 355 - "AliExpress connector"
 Cohesion: 0.29
-Nodes (7): Добавление маркетплейса, Перед открытием pull request, Подготовка, Сообщения о сломанном эндпоинте, Тесты, Участие в проекте, Что в область проекта входит, а что нет
+Nodes (6): AliExpress connector, DSH activation, Gotchas, How failures come back, Tools available, Workflow patterns
 
 ### Community 356 - "v2.4.2 — 2026-09-19"
 Cohesion: 0.29
 Nodes (6): English, Release-candidate evidence, v2.4.2 — 2026-09-19, Изменения, Проверка поставки, Статус живой проверки
 
-### Community 359 - "Безопасность"
-Cohesion: 0.20
-Nodes (8): Безопасность, Внедрение инструкций: граница, которую нужно соблюдать, Единственная часть с реальным риском: уровень CDP, Как сообщить об уязвимости, Поддерживаемые версии, Прочие меры, Чего проект касается, а чего нет, Юридическая заметка
+### Community 359 - "AliExpress connector"
+Cohesion: 0.29
+Nodes (6): AliExpress connector, DSH activation, Gotchas, How failures come back, Tools available, Workflow patterns
 
 ### Community 360 - "Multi-model routing run — 2026-09-17"
 Cohesion: 0.22
@@ -1858,13 +1887,13 @@ Nodes (7): v1.2.1 — fixes from an outside review (English), v1.2.1 — пра�
 Cohesion: 0.22
 Nodes (8): RELEASE NOTES — v1.4.1 (2026-08-08), Гейт выпуска, Добавлено, Известные ограничения выпуска, Исправлено, Не проверено живо (честно), Проверено живо (унаследовано от v1.4.0), Что вошло в патч
 
-### Community 363 - "RELEASE NOTES — v1.4.0 (2026-08-08)"
-Cohesion: 0.29
-Nodes (6): RELEASE NOTES — v1.4.0 (2026-08-08), Бюджет живых запросов, Гейт выпуска, Известные ограничения выпуска, Не проверено живо (честно), Проверено живо (doctor + снятия 2026-08-06…08)
+### Community 363 - "scripts"
+Cohesion: 0.40
+Nodes (5): scripts, build, dev, test, typecheck
 
-### Community 364 - "transport/__init__.py"
-Cohesion: 0.03
-Nodes (60): contextlib, fastmcp_exceptions, io, parametrize, A real MCP client can recover a source on the same owned browser page., test_snapshot_mcp_transmits_image_without_ending_or_extending_handoff(), capture(), test_snapshot_rejects_other_session_and_unknown_handle_without_capture() (+52 more)
+### Community 364 - "test_review_regressions.py"
+Cohesion: 0.21
+Nodes (10): browser(), call(), fixture, Regressions for defects an independent multi-model review found in R3/R4…, stable_blocked(), test_a_client_refusal_still_outranks_the_deployment(), test_always_outranks_a_metadata_only_request(), test_data_changed_stays_false_when_the_caller_mutates_the_payload() (+2 more)
 
 ### Community 365 - "Spring Animations"
 Cohesion: 0.40
@@ -1874,21 +1903,21 @@ Nodes (5): Interruptibility advantage, Spring Animations, Spring-based mouse int
 Cohesion: 0.50
 Nodes (4): test_default_comparison_omits_deselected_sources_but_explicit_request_is_rejected(), search(), test_selected_missing_connector_still_makes_default_comparison_partial(), search()
 
-### Community 367 - "Ozon Connector"
+### Community 367 - "_posted_at"
 Cohesion: 0.22
-Nodes (8): Gotchas, Ozon Connector, Prerequisite, Source-of-truth caveat, Sources of truth, Tools available, When to use, Workflow
+Nodes (9): _posted_at(), Publication time as an ISO-8601 string, or an honest None. The live payload…, If upstream ever switches to seconds, do not land in 1970 or the year 57000., A real date string, when Avito sends one, wins over the epoch field., json.loads admits Infinity/NaN and arbitrary-precision ints, so a poisoned…, test_posted_at_handles_a_seconds_based_drift(), test_posted_at_never_raises_on_non_finite_or_huge_stamps(), test_posted_at_prefers_an_explicit_string() (+1 more)
 
-### Community 369 - "check_coverage_floor.py"
-Cohesion: 0.38
-Nodes (6): _documented_floor(), main(), _measured_coverage(), Fail if measured offline coverage drops below the documented floor. The offline…, Read the floor out of the CI workflow so this check enforces the same number CI…, Run the offline suite with coverage and read the TOTAL percentage.
+### Community 369 - "compare_connector/models_output.py"
+Cohesion: 0.25
+Nodes (8): CompareResponse, BaseModel, Typed responses for cross-marketplace comparison. The schema is built around…, A ranked cross-marketplace price comparison with per-source provenance., What happened when one marketplace was queried. Reported for every source,…, SourceOutcome, Query one marketplace, converting any failure into a reported outcome. Never…, _run_source()
 
 ### Community 370 - "AGENTS.md"
 Cohesion: 0.06
 Nodes (29): Архитектурные границы, Завершение, Перед работой, Правила работы с WebScrapingForBuyers, Роли, LLM, сервер и секреты, Диагностика, Источники и Chrome (+21 more)
 
 ### Community 371 - "v2.0 work packages"
-Cohesion: 0.29
-Nodes (7): v2.0 work packages, WP1 — Evidence model, WP2 — Identity and decision engine, WP3 — Profiled DSH surface, WP4 — Runtime reliability, WP5 — Security hardening, WP6 — Delivery and migration
+Cohesion: 0.33
+Nodes (6): v2.0 work packages, WP2 — Identity and decision engine, WP3 — Profiled DSH surface, WP4 — Runtime reliability, WP5 — Security hardening, WP6 — Delivery and migration
 
 ### Community 372 - "test_cache_can_be_disabled_by_ttl_zero"
 Cohesion: 0.25
@@ -1902,9 +1931,9 @@ Nodes (6): RELEASE NOTES — v1.5.1 (2026-08-16), Гейт выпуска, До�
 Cohesion: 0.40
 Nodes (4): Answer, Outcome, Q: Как не показывать менеджеру технические термины в ответах Qwen?, Source Nodes
 
-### Community 375 - "mcp_startup.py"
-Cohesion: 0.40
-Nodes (5): argparse, main(), measure(), Path, Measure stdio startup: initialize + tools/list latency for MCP servers. This is…
+### Community 375 - "detmir-connector/tests/test_parser_live.py"
+Cohesion: 0.31
+Nodes (7): Detsky Mir MCP connector., _load(), The Detsky Mir parser against LIVE captured API bodies.…, The doctrine pinned by the audit waves, checked against live bytes: a Detsky…, test_live_card_parses_to_the_displayed_values(), test_live_category_parses_its_products_and_meta(), test_live_prices_are_finite_positive_rubles()
 
 ### Community 377 - "graphify reference: query, path, explain"
 Cohesion: 0.33
@@ -1912,19 +1941,19 @@ Nodes (5): For /graphify explain, For /graphify path, graphify reference: query,
 
 ### Community 378 - "Переход Price Radar на vLLM"
 Cohesion: 0.40
-Nodes (5): Контур, Переход Price Radar на vLLM, Порядок выпуска, Проверки, Фактический выпуск 2026-10-12
+Nodes (4): Контур, Переход Price Radar на vLLM, Проверки, Фактический выпуск 2026-10-12
 
-### Community 380 - "Stitch + бренд PEREMENA"
-Cohesion: 0.29
-Nodes (7): MCP (Cursor), Stitch + бренд PEREMENA, Актуальные экраны, Гибрид с корпоративной палитрой ГК «Перемена» (2026-10-04), Мобильный UI в приложении — 2026-09-24, Принцип, Токены из DS
+### Community 380 - "lamoda_connector/settings.py"
+Cohesion: 0.31
+Nodes (7): get_settings(), LamodaSettings, BaseSettings, Lamoda connector runtime settings (env-driven via LAMODA_ prefix)., Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
 
-### Community 381 - "First successful marketplace query"
-Cohesion: 0.33
-Nodes (6): 1. Install the server, 2. Choose one server for your task, 3. Check two sources before adding a browser, 5. Add browser-backed sources when needed, First successful marketplace query, If the client cannot connect
+### Community 381 - "devDependencies"
+Cohesion: 0.50
+Nodes (4): devDependencies, @types/react, @types/react-dom, typescript
 
-### Community 382 - "lamoda-connector/tests/test_shape_reference.py"
-Cohesion: 0.13
-Nodes (17): Lamoda MCP connector., _items(), The Lamoda search extractor against a LIVE captured grid. Companion to…, The badge lives inside the image anchor; the title must not., Sizes, rating and the promo timer all live inside the tile. The old price must…, Extractor JS -> Python mapping -> LamodaSearchItemOut over the live DOM., test_live_items_carry_the_wire_shape(), test_live_prices_survive_the_tile_noise() (+9 more)
+### Community 382 - "marketplace_connector/__init__.py"
+Cohesion: 0.22
+Nodes (3): Unified marketplace MCP connector., Every mounted tool must document its return shape and its error contract. The…, The mounted MCP surface stays cheap by construction. Two measured levers are…
 
 ### Community 383 - "test_fetch_composer_does_not_cache_a_block"
 Cohesion: 0.60
@@ -1934,9 +1963,9 @@ Nodes (5): A cached 403 would keep reporting a block after the challenge cleared
 Cohesion: 0.40
 Nodes (3): fake_graphql(), test_card_maps_an_empty_product_list_to_not_found(), test_selfcheck_graphql_down_is_inconclusive()
 
-### Community 385 - "_relevance_warnings"
-Cohesion: 0.33
-Nodes (6): _looks_like_an_accessory(), _looks_like_another_condition(), Whether a title advertises a used, refurbished or display unit. A query that…, Whether a title reads as an accessory the query did not ask for. Asking for a…, Flag a cheapest offer that probably answers a different question. Deliberately…, _relevance_warnings()
+### Community 385 - "test_storefront_search.py"
+Cohesion: 0.25
+Nodes (5): fixture, Unit tests for WB storefront (CDP) search transport — no live network., storefront_transport(), test_products_from_search_payload_reads_v18_fixture(), _v18_payload()
 
 ### Community 386 - "v1.3.1 — надёжность экстракторов"
 Cohesion: 0.40
@@ -1954,9 +1983,9 @@ Nodes (4): Beauty is leverage, Core Philosophy, Taste is trained, not innate, Un
 Cohesion: 0.50
 Nodes (4): Debugging Animations, Frame-by-frame inspection, Slow motion testing, Test on real devices
 
-### Community 393 - "merge_card_collections"
-Cohesion: 0.33
-Nodes (6): find_search_collections(), _is_empty(), _iter_patches(), merge_card_collections(), Locate the collection bundle on a search page. Found by scoring candidates on…, Merge every top-level collection patch on a product page. A populated entry is…
+### Community 393 - "yandex_connector/settings.py"
+Cohesion: 0.31
+Nodes (7): get_settings(), BaseSettings, Yandex Market connector settings (env prefix ``YANDEX_``). No credentials:…, YandexSettings, Secret hygiene for the proxy setting. The proxy URL may carry user:pass…, test_the_proxy_secret_is_still_available_to_the_fetch(), test_the_proxy_secret_never_appears_in_settings_dumps()
 
 ### Community 394 - "graphify reference: add a URL and watch a folder"
 Cohesion: 0.50
@@ -1970,6 +1999,10 @@ Nodes (3): For git commit hook, For native CLAUDE.md integration, graphify refer
 Cohesion: 0.50
 Nodes (3): For --cluster-only, For --update (incremental re-extraction), graphify reference: incremental update and cluster-only
 
+### Community 397 - "Yandex Market Connector"
+Cohesion: 0.22
+Nodes (8): DSH activation, Gotchas, The price field that matters most, Tools, Trust boundary, When to use, Workflow patterns, Yandex Market Connector
+
 ### Community 398 - "check-env.sh"
 Cohesion: 0.83
 Nodes (3): bad(), ok(), check-env.sh script
@@ -1978,9 +2011,9 @@ Nodes (3): bad(), ok(), check-env.sh script
 Cohesion: 0.50
 Nodes (3): English, v1.6.1, Русский
 
-### Community 400 - "DeepSeek Harness в копайлота Price Radar"
-Cohesion: 0.40
-Nodes (4): DeepSeek Harness в копайлота Price Radar, Включение и откат, Контур, Проверка
+### Community 400 - "backup-state.py"
+Cohesion: 0.42
+Nodes (8): capture(), checksum(), main(), Capture Price Radar JSON state or restore it into an empty staging directory., restore(), verified(), tempfile, zipfile
 
 ### Community 401 - "v2.4.0 — 2026-09-18"
 Cohesion: 0.50
@@ -1991,24 +2024,24 @@ Cohesion: 0.50
 Nodes (3): v2.4.1 — 2026-09-18, Verification status — read this before trusting the numbers, What changed since 2.4.0
 
 ### Community 403 - "Lamoda Connector"
-Cohesion: 0.40
-Nodes (4): Gotchas, Lamoda Connector, Tools available, When to use
+Cohesion: 0.33
+Nodes (5): DSH activation, Gotchas, Lamoda Connector, Tools available, When to use
 
 ### Community 404 - "Сервер локальной LLM"
-Cohesion: 0.22
-Nodes (9): Запуск, Историческая рекомендация для MVP (2026-09; параметры ниже не текущий прод), Исходные установленные модели (2026-09-23), Место на диске, Ограничения и проверка качества, Прежняя модель (2026-10-06 — 2026-10-12), Сервер локальной LLM, Текущий inference в проде (с 2026-10-12) (+1 more)
+Cohesion: 0.18
+Nodes (11): Архив проверок 2026 года, Запуск, Историческая рекомендация для MVP (2026-09; параметры ниже не текущий прод), Исходные установленные модели (2026-09-23), Конфигурация Price Radar, Конфигурация от 2026-10-12, Место на диске, Ограничения и проверка качества (+3 more)
 
 ### Community 405 - "v2.0.0 evaluation matrix"
 Cohesion: 0.50
 Nodes (3): Binary gates, Threshold gates, v2.0.0 evaluation matrix
 
 ### Community 406 - "procurement-dialogue.ts"
-Cohesion: 0.09
-Nodes (33): filter, route(), snapshot, base(), clarification(), collectionWarnings(), commandText(), CONDITION_LABEL (+25 more)
+Cohesion: 0.10
+Nodes (31): filter, route(), snapshot, base(), clarification(), collectionWarnings(), commandText(), CONDITION_LABEL (+23 more)
 
 ### Community 408 - "TransportDownError"
 Cohesion: 0.05
-Nodes (61): email_utils, enum, Исправлено, _blocked_error(), cian_card(), max_length, min_length, _raise_for_fetch_failure() (+53 more)
+Nodes (61): email_utils, enum, _blocked_error(), _raise_for_fetch_failure(), Map a failed fetch to the shared error taxonomy., _validate_region(), _call_card_tool(), _numeric_card_id() (+53 more)
 
 ### Community 410 - "fake_browser"
 Cohesion: 0.40
@@ -2018,25 +2051,25 @@ Nodes (4): fake_browser(), factory(), fixture, A page object just real enough fo
 Cohesion: 0.40
 Nodes (4): Checks, If this reads a new field or endpoint, Project gates, What and why
 
-### Community 414 - "v1.8.0"
-Cohesion: 0.50
-Nodes (3): English, v1.8.0, Русский
+### Community 414 - "ru-marketplace-mcp for DeepSeek Harness"
+Cohesion: 0.25
+Nodes (8): Docker alternative (published and CI-verified), Enabling the full server, Middle profile and native vision, Requirements, ru-marketplace-mcp for DeepSeek Harness, Source, Uninstall, Why off by default
 
-### Community 415 - "cian_connector/settings.py"
-Cohesion: 0.50
-Nodes (4): CianSettings, get_settings(), BaseSettings, Cian connector runtime settings (env-driven via CIAN_ prefix). Env vars (all…
+### Community 415 - "aliexpress_connector/models_output.py"
+Cohesion: 0.36
+Nodes (6): AliCardResponse, AliSearchItemOut, AliSearchResponse, BaseModel, Pydantic output models for the AliExpress MCP connector., test_coupon_warning_keeps_regular_price_and_does_not_claim_failure()
 
 ### Community 418 - "test_search_rejects_a_malformed_location_id"
 Cohesion: 0.50
 Nodes (4): parametrize, Отказ должен быть по разбору аргумента, а не по неудачному запросу. Пустая…, test_card_rejects_input_without_an_item_id(), test_search_rejects_a_malformed_location_id()
 
-### Community 439 - "test_snapshot_and_resume_cannot_overlap"
+### Community 439 - "DNS-Shop Connector"
 Cohesion: 0.25
-Nodes (7): blocked(), test_busy_initial_and_resume_never_open_duplicate(), pending(), test_caller_cancellation_cleans_worker_and_owned_page(), test_prestart_cancellation_releases_registry_and_pending_caller(), test_snapshot_and_resume_cannot_overlap(), read()
+Nodes (7): A green selfcheck does NOT mean the data is right, DNS-Shop Connector, DSH activation, Gotchas, The price on a DNS tile is not the smallest number on it, Tools available, When to use
 
-### Community 441 - "taobao_connector/settings.py"
-Cohesion: 0.50
-Nodes (4): get_settings(), BaseSettings, Taobao connector runtime settings (env-driven via TAOBAO_ prefix). Env vars…, TaobaoSettings
+### Community 441 - "Headed Chrome + VNC (прогрев антибота)"
+Cohesion: 0.29
+Nodes (6): Headed Chrome + VNC (прогрев антибота), На самом сервере (Ubuntu 24.04), Порты, С рабочего компьютера, Что не поможет, Яндекс Маркет: SmartCaptcha через handoff
 
 ### Community 442 - "ПЕРЕМЕНА Price Radar — MVP"
 Cohesion: 0.33
@@ -2046,25 +2079,25 @@ Nodes (6): API MVP, Архитектура, Вход, Запуск, ПЕРЕМЕ
 Cohesion: 0.25
 Nodes (6): Мини-брендбук PEREMENA для Price Radar, Официальный знак, Правила, Применение в интерфейсе, Цвета, Шрифты
 
-### Community 445 - "Headed Chrome + VNC (прогрев антибота)"
+### Community 445 - "README.md"
 Cohesion: 0.33
-Nodes (6): Headed Chrome + VNC (прогрев антибота), На самом сервере (Ubuntu 24.04), Порты, С рабочего компьютера, Что не поможет, Яндекс Маркет: SmartCaptcha через handoff
+Nodes (4): DeepSeek Harness в копайлоте Price Radar, Включение и откат, Контур, Проверка
 
-### Community 450 - "cian-connector/tests/test_shape_reference.py"
-Cohesion: 0.53
-Nodes (5): Variant-aware shape goldens for Cian sale, rent and daily offers., _signature(), test_daily_golden_keeps_explicit_day_unit(), test_rent_golden_keeps_period_and_deposit_variants(), test_sale_rent_daily_fixtures_preserve_common_offer_shape()
+### Community 450 - "Stitch + бренд PEREMENA"
+Cohesion: 0.29
+Nodes (7): MCP (Cursor), Stitch + бренд PEREMENA, Актуальные экраны, Гибрид с корпоративной палитрой ГК «Перемена» (2026-10-04), Мобильный UI в приложении — 2026-09-24, Принцип, Токены из DS
 
 ### Community 452 - "Authenticated transport: driving your own Chrome"
-Cohesion: 0.18
-Nodes (11): 1. Start Chrome with remote debugging, 2. Log into the marketplaces you need — and nothing else, 3. Verify, 4. Confirm the connector sees it, Authenticated transport: driving your own Chrome, Configuration, Optional challenge handoff, Read this before you enable it (+3 more)
+Cohesion: 0.17
+Nodes (12): 1. Start Chrome with remote debugging, 2. Log into the marketplaces you need — and nothing else, 3. Verify, 4. Confirm the connector sees it, Authenticated transport: driving your own Chrome, Configuration, How it behaves at runtime, Optional challenge handoff (+4 more)
 
-### Community 454 - "Lamoda Connector"
-Cohesion: 0.40
-Nodes (4): Gotchas, Lamoda Connector, Tools available, When to use
+### Community 454 - "Contributing"
+Cohesion: 0.29
+Nodes (7): Adding a marketplace, Before you open a PR, Contributing, Reporting a broken endpoint, Scope, Setup, Tests
 
-### Community 455 - "UpstreamTimeoutError"
-Cohesion: 0.25
-Nodes (5): UpstreamTimeoutError, test_deadline_cancels_extractor_and_closes(), test_idle_expiry_settles_retry_queued_before_getter_resumes(), put_at_deadline(), test_termination_settles_queued_snapshot_before_getter_resumes()
+### Community 455 - "Участие в проекте"
+Cohesion: 0.29
+Nodes (7): Добавление маркетплейса, Перед открытием pull request, Подготовка, Сообщения о сломанном эндпоинте, Тесты, Участие в проекте, Что в область проекта входит, а что нет
 
 ### Community 456 - "Modular Sliced Design во фронте"
 Cohesion: 0.40
@@ -2074,41 +2107,41 @@ Nodes (4): Modular Sliced Design во фронте, Связь с бэкендо
 Cohesion: 1.00
 Nodes (3): test_ozon_search_reports_actionable_cdp_block(), blocked_fetch(), scenario()
 
-### Community 458 - "main"
-Cohesion: 0.67
-Nodes (3): main(), Run every connector's selfcheck and summarise what works from here. uv run…, run_one()
-
-### Community 459 - "Contributing"
+### Community 458 - "RELEASE NOTES — v1.4.0 (2026-08-08)"
 Cohesion: 0.29
-Nodes (7): Adding a marketplace, Before you open a PR, Contributing, Reporting a broken endpoint, Scope, Setup, Tests
+Nodes (6): RELEASE NOTES — v1.4.0 (2026-08-08), Бюджет живых запросов, Гейт выпуска, Известные ограничения выпуска, Не проверено живо (честно), Проверено живо (doctor + снятия 2026-08-06…08)
+
+### Community 459 - "handoff_diagnostics"
+Cohesion: 0.33
+Nodes (7): _duration_s(), _env_seconds(), handoff_diagnostics(), _idle_s(), Read-only view of the lease registry — never opens, resumes or closes a tab.…, Lifetime of a retained page, in seconds (0 = retention off)., Drop a retained page that nobody touched for this long. Clamped to the…
 
 ### Community 460 - "Taobao Connector"
 Cohesion: 0.40
 Nodes (4): Gotchas, Taobao Connector, Tools available, When to use
 
-### Community 462 - "test_tier1_proxy_is_passed_as_an_argument_not_an_env_var"
-Cohesion: 0.67
-Nodes (4): safe_child_env strips proxy vars, so the value must travel as an argument., test_tier1_proxy_is_passed_as_an_argument_not_an_env_var(), capturing_get(), scenario()
+### Community 462 - "_resume_note"
+Cohesion: 0.33
+Nodes (7): _payload_digest(), Any, A stable fingerprint of one read, so nothing has to be retained to compare.…, Say what changed on this call — the question a resumed read should answer.…, _resume_note(), _resume_summary(), Result
 
 ### Community 463 - "_patch_page"
 Cohesion: 0.29
 Nodes (5): _patch_page(), Fake the CDP probe: open_page lands on final_url., test_about_blank_is_not_mistaken_for_a_destination(), test_no_redirect_keeps_the_original_url(), test_the_redirect_is_followed()
 
-### Community 464 - "Taobao Connector"
-Cohesion: 0.40
-Nodes (4): Gotchas, Taobao Connector, Tools available, When to use
+### Community 467 - "compare_connector/__main__.py"
+Cohesion: 0.33
+Nodes (5): decision_main(), main(), Entry point for the cross-marketplace comparison MCP server. Exposed as the…, Run the server on the transport selected by the environment (stdio default)., Run the middle comparison-plus-card DSH profile.
 
-### Community 467 - "test_wb_search_storefront_does_not_fall_back_to_search_goods"
-Cohesion: 0.83
-Nodes (4): test_wb_search_storefront_does_not_fall_back_to_search_goods(), failing_storefront(), legacy(), scenario()
+### Community 469 - "ImageDelivery"
+Cohesion: 0.33
+Nodes (3): ImageDelivery, Any, The decision, and why — so the caller can be told instead of guessing.
 
-### Community 470 - "Contributors / Участники"
-Cohesion: 0.50
-Nodes (3): Automation / Автоматизация, Contributors / Участники, People / Люди
+### Community 470 - "TransportConfig"
+Cohesion: 0.33
+Nodes (4): True when this selection runs over the network rather than stdio., True when the HTTP bind host is reachable only from this machine., Resolved transport selection for one server launch. ``host``/``port``/``path``…, TransportConfig
 
 ### Community 476 - "lamoda_connector/server.py"
 Cohesion: 0.10
-Nodes (33): LamodaCardResponse, LamodaSearchItemOut, LamodaSearchResponse, LamodaSelfcheckResponse, LamodaSizeOut, MetaOut, BaseModel, Pydantic output models for the Lamoda MCP connector. (+25 more)
+Nodes (41): Added, Добавлено, avito_selfcheck(), Structural drift canary for Avito (tri-state: success / drift_detected /…, LamodaCardResponse, LamodaSearchItemOut, LamodaSearchResponse, LamodaSelfcheckResponse (+33 more)
 
 ### Community 477 - "_no_cache"
 Cohesion: 0.67
@@ -2118,33 +2151,121 @@ Nodes (3): _no_cache(), fixture, Every test starts with an empty cache: a cached
 Cohesion: 0.50
 Nodes (3): Офисный агент Price Radar (Ситилинк), Проверка, Установка (один раз)
 
+### Community 484 - "merge_card_collections"
+Cohesion: 0.33
+Nodes (6): find_search_collections(), _is_empty(), _iter_patches(), merge_card_collections(), Locate the collection bundle on a search page. Found by scoring candidates on…, Merge every top-level collection patch on a product page. A populated entry is…
+
 ### Community 486 - "test_wb_search_storefront_uses_captured_v18_products"
 Cohesion: 0.83
 Nodes (4): test_wb_search_storefront_uses_captured_v18_products(), fake_storefront(), no_wait(), scenario()
 
-### Community 488 - "MarketplaceSourcesResponse"
+### Community 487 - "validateGroundedNarration"
+Cohesion: 0.40
+Nodes (5): validateGroundedNarration(), searchCacheMs(), 2026-10-28 — внедрены приёмы из обзора (одобрено владельцем), 2026-10-28 — источники после запуска; «—» в запросах к площадкам, 1. Что уже совпадает с лучшими практиками
+
+### Community 489 - "citilink_connector/settings.py"
+Cohesion: 0.50
+Nodes (4): CitilinkSettings, get_settings(), BaseSettings, Citilink connector runtime settings (env-driven via CITILINK_ prefix).
+
+### Community 510 - "BearerAuthMiddleware"
+Cohesion: 0.40
+Nodes (3): BearerAuthMiddleware, Require one configured bearer token for HTTP requests. The process remains…, Middleware
+
+### Community 512 - "megamarket_connector/settings.py"
+Cohesion: 0.50
+Nodes (4): get_settings(), MegamarketSettings, BaseSettings, Megamarket connector runtime settings (env-driven via MEGAMARKET_ prefix).
+
+### Community 513 - "Taobao Connector"
+Cohesion: 0.40
+Nodes (4): Gotchas, Taobao Connector, Tools available, When to use
+
+### Community 516 - "avito_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Avito MCP server. Exposed as the ``avito-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 518 - "cian_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Cian MCP server. Exposed as the ``cian-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 519 - "citilink_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Citilink-Shop MCP server. Exposed as the ``citilink-mcp``…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 520 - "detmir_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Detsky Mir MCP server. Exposed as the ``detmir-mcp``…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 539 - "dns_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the DNS-Shop MCP server. Exposed as the ``dns-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 540 - "lamoda_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Lamoda MCP server. Exposed as the ``lamoda-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 541 - "offline_cdp_probe"
+Cohesion: 0.50
+Nodes (3): offline_cdp_probe(), fixture, Even successful doctor runs must not depend on a local Chrome session.
+
+### Community 542 - "megamarket_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Megamarket MCP server. Exposed as the ``megamarket-mcp``…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 543 - "ozon_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Ozon MCP server. Exposed as the ``ozon-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 544 - "test_tier1_proxy_is_passed_as_an_argument_not_an_env_var"
 Cohesion: 0.67
-Nodes (3): MarketplaceSourcesResponse, BaseModel, Which connectors mounted, and why the others did not.
+Nodes (4): safe_child_env strips proxy vars, so the value must travel as an argument., test_tier1_proxy_is_passed_as_an_argument_not_an_env_var(), capturing_get(), scenario()
+
+### Community 545 - "taobao_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Taobao MCP server. Exposed as the ``taobao-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 547 - "wb_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Wildberries MCP server. Exposed as the ``wb-mcp`` console…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 548 - "test_wb_search_storefront_does_not_fall_back_to_search_goods"
+Cohesion: 0.83
+Nodes (4): test_wb_search_storefront_does_not_fall_back_to_search_goods(), failing_storefront(), legacy(), scenario()
+
+### Community 549 - "yandex_connector/__main__.py"
+Cohesion: 0.50
+Nodes (3): main(), Entry point for the Yandex Market MCP server. Exposed as the ``yandex-mcp``…, Run the server on the transport selected by the environment (stdio default).
+
+### Community 550 - "test_degraded_yandex_rows_never_rank_with_a_subscription_price"
+Cohesion: 0.67
+Nodes (3): A Plus price must not masquerade as the everyday price in the ranking. Live…, test_degraded_yandex_rows_never_rank_with_a_subscription_price(), degraded_yandex()
+
+### Community 551 - "test_wildberries_adapter_tolerates_a_no_results_response"
+Cohesion: 0.67
+Nodes (3): wb_search can return a distinct no-results model with no items at all., test_wildberries_adapter_tolerates_a_no_results_response(), wb_search()
+
+### Community 552 - "test_wb_search_storefront_empty_products_is_no_results"
+Cohesion: 1.00
+Nodes (3): test_wb_search_storefront_empty_products_is_no_results(), empty_storefront(), scenario()
 
 ## Knowledge Gaps
-- **1525 isolated node(s):** `Assessment`, `WildcardArticle`, `Complete`, `NavId`, `UserState` (+1520 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3859 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **165 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **1541 isolated node(s):** `$schema`, `enabledMcpjsonServers`, `PreToolUse`, `stitch`, `name` (+1536 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 3874 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **152 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `compare_prices()` connect `compare_prices` to `_relevance_warnings`, `MarketOffer`, `wb_connector/server.py`, `Changelog`, `Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка`, `detmir_categories`, `compare_verify_offer`, `TransportDownError`, `[2.2.0] — 2026-09-11`, `v1.8.0`, `Cian Connector`, `log_event`, `Cross-Marketplace Price Comparison`, `json`, `Cian Connector`, `citilink_card`, `Authenticated transport: driving your own Chrome`, `ru-marketplace-mcp`, `Deep Research: ru-marketplace-mcp 2.0.0`, `test_source_selection.py`, `compare_connector/models_output.py`, `citilink_selfcheck`, `raise_tool_error`, `aliexpress_selfcheck`, `aliexpress_connector/server.py`, `English version`?**
-  _High betweenness centrality (0.079) - this node is a cross-community bridge._
-- **Why does `wb_card()` connect `wb_connector/server.py` to `log_event`, `v1.2.1 — правки по итогам стороннего ревью`, `search-service.ts`, `v1.3.0 — MPStats и разбор аудита`, `Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка`, `Fixed`, `v1.2.0 — шесть новых маркетплейсов и один общий сервер`, `TransportDownError`, `citilink_selfcheck`, `test_card_verification_records.py`, `raise_tool_error`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
-- **Why does `log_event()` connect `log_event` to `yandex_card`, `taobao_card`, `megamarket_connector/server.py`, `wb_connector/server.py`, `detmir_categories`, `dns_card`, `cmd_doctor`, `compare_verify_offer`, `TransportDownError`, `[2.2.0] — 2026-09-11`, `PULL_REQUEST_TEMPLATE.md`, `run_server`, `_sync_curl_get`, `json`, `citilink_card`, `Architecture`, `_cian_selfcheck_impl`, `cian_search`, `citilink_selfcheck`, `lamoda_connector/server.py`, `raise_tool_error`, `dns_selfcheck`, `coerce_price`, `aliexpress_selfcheck`, `compare_prices`, `ozon_connector/server.py`, `aliexpress_connector/server.py`?**
-  _High betweenness centrality (0.041) - this node is a cross-community bridge._
+- **Why does `wb_card()` connect `wb_connector/server.py` to `TransportDownError`, `log_event`, `v1.2.1 — правки по итогам стороннего ревью`, `v1.3.0 — MPStats и разбор аудита`, `Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка`, `Fixed`, `ozon_connector/server.py`, `netlab-price-feed.ts`, `test_card_verification_records.py`, `v1.2.0 — шесть новых маркетплейсов и один общий сервер`?**
+  _High betweenness centrality (0.088) - this node is a cross-community bridge._
+- **Why does `2026-10-12 — v0.0.3: артикулы из прайса, группировка, проверка карточек дистрибуторов, характеристики` connect `netlab-price-feed.ts` to `card-verifiers.ts`, `Итерации`, `offers/ui/index.tsx`, `search-service.ts`, `wb_connector/server.py`?**
+  _High betweenness centrality (0.077) - this node is a cross-community bridge._
+- **Why does `Итерации` connect `Итерации` to `contracts/src/index.ts`, `_check_final_host`, `taobao`, `marketplace-relevance.ts`, `product-from-query.ts`, `netlab-price-feed.ts`, `mcp-marketplace-adapter.ts`, `structured-narrator.ts`, `search/src/app.ts`, `useUserStore`, `packages_contracts_dist_index`, `compare-models.ts`, `citilink_connector/server.py`, `gateway/src/app.ts`, `search-service.ts`, `analyze.ts`, `Fixed`, `CLAUDE.md`, `validateGroundedNarration`, `offer-assessment.ts`, `ozon_connector/server.py`, `Контекст проекта ПЕРЕМЕНА Price Radar`, `2026-10-12 — ИИ-функции v0.0.2: понимание запроса, разбор «требует уточнения», обоснование закупки`?**
+  _High betweenness centrality (0.062) - this node is a cross-community bridge._
 - **Are the 84 inferred relationships involving `compare_prices()` (e.g. with `Added` and `Added`) actually correct?**
   _`compare_prices()` has 84 INFERRED edges - model-reasoned connections that need verification._
 - **Are the 73 inferred relationships involving `TransportDownError` (e.g. with `Исправлено` and `aliexpress_card()`) actually correct?**
   _`TransportDownError` has 73 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `Assessment`, `WildcardArticle`, `Complete` to the rest of the system?**
-  _1525 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **What connects `$schema`, `enabledMcpjsonServers`, `PreToolUse` to the rest of the system?**
+  _1541 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `workspace/ui/index.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.11051693404634581 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._

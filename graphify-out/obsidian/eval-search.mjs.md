@@ -21,8 +21,8 @@ tags:
 - [[ok]] - `contains` [EXTRACTED]
 - [[ref_node_fs]] - `imports_from` [EXTRACTED]
 - [[results_1]] - `contains` [EXTRACTED]
-- [[run()_5]] - `contains` [EXTRACTED]
-- [[sleep()]] - `contains` [EXTRACTED]
+- [[run()_6]] - `contains` [EXTRACTED]
+- [[sleep()_1]] - `contains` [EXTRACTED]
 - [[summary_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/eval-searchmjs

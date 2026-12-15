@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py"
 type: "code"
-community: "wb_connector/server.py"
+community: "wb_connector/models_output.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wb_connector/serverpy
+  - community/wb_connector/models_outputpy
 ---
 
 # wb_connector/models_output.py
@@ -39,4 +39,4 @@ tags:
 - [[wb-connectorteststest_parser_live.py]] - `imports_from` [EXTRACTED]
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/wb_connector/models_outputpy

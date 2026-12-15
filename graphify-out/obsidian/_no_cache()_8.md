@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Every test starts with an empty cache a cached body from a previous case would…_1]] - `rationale_for` [EXTRACTED]
 - [[avito-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[fixture_27]] - `references` [EXTRACTED]
+- [[fixture_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_no_cache

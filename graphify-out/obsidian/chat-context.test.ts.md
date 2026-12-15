@@ -12,7 +12,7 @@ tags:
 # chat-context.test.ts
 
 ## Connections
-- [[apps_6]] - `contains` [EXTRACTED]
+- [[apps_7]] - `contains` [EXTRACTED]
 - [[buildGatewayApp()]] - `imports` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]

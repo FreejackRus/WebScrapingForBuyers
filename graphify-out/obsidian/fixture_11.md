@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_storefront_search.py"
+community: "clear_cache"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_storefront_searchpy
+  - community/clear_cache
 ---
 
 # fixture
 
 ## Connections
-- [[storefront_transport()]] - `references` [EXTRACTED]
+- [[clear_cache()_1]] - `references` [EXTRACTED]
+- [[no_delay()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_storefront_searchpy
+#graphify/code #graphify/EXTRACTED #community/clear_cache

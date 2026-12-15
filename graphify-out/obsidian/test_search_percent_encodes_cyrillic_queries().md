@@ -12,8 +12,8 @@ tags:
 # test_search_percent_encodes_cyrillic_queries()
 
 ## Connections
-- [[capture()_14]] - `contains` [EXTRACTED]
-- [[capture()_13]] - `indirect_call` [INFERRED]
+- [[capture()_13]] - `contains` [EXTRACTED]
+- [[capture()_12]] - `indirect_call` [INFERRED]
 - [[yandex-connectorteststest_server.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/capture

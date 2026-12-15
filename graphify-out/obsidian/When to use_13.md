@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/megamarket-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/marketplace/SKILL.md"
 type: "document"
-community: "Megamarket Connector"
-location: "L15"
+community: "marketplace_sources"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Megamarket_Connector
+  - community/marketplace_sources
 ---
 
 # When to use
 
 ## Connections
-- [[Megamarket Connector_1]] - `contains` [EXTRACTED]
+- [[Unified Marketplace Server_1]] - `contains` [EXTRACTED]
+- [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Megamarket_Connector
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

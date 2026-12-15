@@ -47,21 +47,21 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_packages_contracts_dist_index]]
+- 10 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 6 edges to [[_COMMUNITY_offersuiindex.tsx]]
-- 5 edges to [[_COMMUNITY_analysisstoreindex.ts]]
+- 4 edges to [[_COMMUNITY_useUserStore]]
 - 4 edges to [[_COMMUNITY_useSearchStore]]
 - 4 edges to [[_COMMUNITY_commanduiindex.tsx]]
 - 4 edges to [[_COMMUNITY_basket-tools.ts]]
-- 2 edges to [[_COMMUNITY_useUserStore]]
-- 2 edges to [[_COMMUNITY_basket-store.ts]]
-- 1 edge to [[_COMMUNITY_workspaceuiindex.tsx]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 2 edges to [[_COMMUNITY_gatewaysrcapp.ts]]
+- 2 edges to [[_COMMUNITY_sharedlibindex.ts]]
+- 1 edge to [[_COMMUNITY_react]]
+- 1 edge to [[_COMMUNITY_compareuiindex.tsx]]
 - 1 edge to [[_COMMUNITY_analysissrcapp.ts]]
 
 ## Top bridge nodes
 - [[basketuiindex.tsx]] - degree 23, connects to 6 communities
-- [[lib.ts]] - degree 18, connects to 3 communities
-- [[store.ts]] - degree 18, connects to 3 communities
+- [[store.ts]] - degree 18, connects to 4 communities
 - [[packages_contracts_dist_index_basketitem]] - degree 7, connects to 3 communities
+- [[lib.ts]] - degree 18, connects to 2 communities
 - [[widgetsbasketindex.ts]] - degree 9, connects to 2 communities

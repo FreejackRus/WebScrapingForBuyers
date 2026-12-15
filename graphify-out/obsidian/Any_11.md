@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "yandex_card"
+community: "compare_prices"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/compare_prices
 ---
 
 # Any
 
 ## Connections
-- [[_cdp_challenge()]] - `references` [EXTRACTED]
-- [[_guard_values_drift()]] - `references` [EXTRACTED]
-- [[_to_product()]] - `references` [EXTRACTED]
+- [[_available_sources()]] - `references` [EXTRACTED]
+- [[_call_card_tool()]] - `references` [EXTRACTED]
+- [[_client_capabilities()]] - `references` [EXTRACTED]
+- [[_source_error()]] - `references` [EXTRACTED]
+- [[compare_sources()]] - `references` [EXTRACTED]
+- [[compare_verify_offer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/yandex_card
+#graphify/code #graphify/EXTRACTED #community/compare_prices

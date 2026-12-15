@@ -12,7 +12,7 @@ members: 21
 ## Members
 - [[dot-authenticate()]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
 - [[dot-changePassword()]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
-- [[dot-constructor()_13]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
+- [[dot-constructor()_15]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
 - [[dot-fromEnv()]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
 - [[dot-getById()]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
 - [[dot-updateSettings()]] - code - apps/identity/src/infrastructure/memory-auth-store.ts
@@ -41,15 +41,16 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_identitysrcapp.ts]]
-- 4 edges to [[_COMMUNITY_analysisstoreindex.ts]]
 - 3 edges to [[_COMMUNITY_AuthStore]]
 - 2 edges to [[_COMMUNITY_identitysrchttproutes.ts]]
+- 2 edges to [[_COMMUNITY_resilience.test.ts]]
+- 2 edges to [[_COMMUNITY_useUserStore]]
 - 2 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 1 edge to [[_COMMUNITY_analyze.ts]]
-- 1 edge to [[_COMMUNITY_watchlist-checker.ts]]
+- 1 edge to [[_COMMUNITY_storefront-distributor-adapter.ts]]
 
 ## Top bridge nodes
-- [[memory-auth-store.ts]] - degree 21, connects to 6 communities
-- [[auth-store.ts]] - degree 9, connects to 5 communities
+- [[memory-auth-store.ts]] - degree 21, connects to 7 communities
+- [[auth-store.ts]] - degree 9, connects to 6 communities
 - [[MemoryAuthStore]] - degree 9, connects to 2 communities
 - [[dot-fromEnv()]] - degree 4, connects to 1 community

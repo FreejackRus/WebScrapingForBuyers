@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "code"
-community: "web/package.json"
+community: "devDependencies"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web/packagejson
+  - community/devDependencies
 ---
 
 # typescript
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[devDependencies_5]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web/packagejson
+#graphify/code #graphify/EXTRACTED #community/devDependencies

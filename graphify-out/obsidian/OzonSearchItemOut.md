@@ -1,20 +1,20 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/models_output.py"
 type: "code"
-community: "ozon_connector/server.py"
+community: "ozon_connector/models_output.py"
 location: "L97"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/ozon_connector/models_outputpy
 ---
 
 # OzonSearchItemOut
 
 ## Connections
 - [[BaseModel_4]] - `inherits` [EXTRACTED]
-- [[Fixed_19]] - `references` [INFERRED]
+- [[Fixed_15]] - `references` [INFERRED]
 - [[ozon_connectormodels_output.py]] - `contains` [EXTRACTED]
-- [[Исправлено_14]] - `references` [INFERRED]
+- [[Исправлено_11]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/models_outputpy

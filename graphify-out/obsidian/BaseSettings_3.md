@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "functools"
+community: "ozon_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/ozon_connector/settingspy
 ---
 
 # BaseSettings
 
 ## Connections
-- [[DetmirSettings]] - `inherits` [EXTRACTED]
+- [[OzonSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/settingspy

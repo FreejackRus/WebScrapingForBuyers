@@ -1,22 +1,22 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/examples/health_check.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py"
 type: "code"
-community: "main"
-location: "L35"
+community: "json"
+location: "L436"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/main
+  - graphify/EXTRACTED
+  - community/json
 ---
 
 # main()
 
 ## Connections
-- [[detmir_selfcheck()]] - `calls` [INFERRED]
-- [[health_check.py]] - `contains` [EXTRACTED]
-- [[ozon_selfcheck()]] - `calls` [INFERRED]
-- [[run_one()]] - `calls` [EXTRACTED]
-- [[wb_selfcheck()]] - `calls` [INFERRED]
-- [[yandex_selfcheck()]] - `calls` [INFERRED]
+- [[cli.py]] - `contains` [EXTRACTED]
+- [[cmd_doctor()]] - `calls` [EXTRACTED]
+- [[cmd_install()]] - `calls` [EXTRACTED]
+- [[log_event()]] - `calls` [EXTRACTED]
+- [[main()_36]] - `calls` [EXTRACTED]
+- [[marketplace_connector__main__.py]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/main
+#graphify/code #graphify/EXTRACTED #community/json

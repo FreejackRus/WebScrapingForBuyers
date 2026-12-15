@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/__main__.py"
 type: "rationale"
-community: "run_server"
-location: "L21"
+community: "compare_connector/__main__.py"
+location: "L22"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_server
+  - community/compare_connector/__main__py
 ---
 
 # Run the server on the transport selected by the environment (stdio default).
 
 ## Connections
-- [[main()_8]] - `rationale_for` [EXTRACTED]
+- [[main()_21]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_server
+#graphify/rationale #graphify/EXTRACTED #community/compare_connector/__main__py

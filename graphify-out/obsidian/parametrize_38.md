@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "ProductIdentity"
+community: "json"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProductIdentity
+  - community/json
 ---
 
 # parametrize
 
 ## Connections
-- [[test_gtin_rejects_malformed_values()]] - `references` [EXTRACTED]
-- [[test_non_latin_variant_conflicts_are_not_erased()]] - `references` [EXTRACTED]
+- [[test_taobao_tools_resume_the_retained_page()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProductIdentity
+#graphify/code #graphify/EXTRACTED #community/json

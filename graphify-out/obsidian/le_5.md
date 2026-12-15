@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "compare_prices"
+community: "pydantic"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare_prices
+  - community/pydantic
 ---
 
 # le
 
 ## Connections
-- [[compare_prices()]] - `references` [EXTRACTED]
+- [[yandex_search()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compare_prices
+#graphify/code #graphify/EXTRACTED #community/pydantic

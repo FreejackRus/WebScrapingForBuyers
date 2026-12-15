@@ -12,7 +12,7 @@ tags:
 # _FakeWs
 
 ## Connections
-- [[dot-__init__()_4]] - `method` [EXTRACTED]
+- [[dot-__init__()_6]] - `method` [EXTRACTED]
 - [[dot-recv()]] - `method` [EXTRACTED]
 - [[dot-send()]] - `method` [EXTRACTED]
 - [[Replays canned CDP messages; records everything sent.]] - `rationale_for` [EXTRACTED]

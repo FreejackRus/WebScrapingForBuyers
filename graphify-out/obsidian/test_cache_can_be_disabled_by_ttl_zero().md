@@ -18,7 +18,7 @@ tags:
 - [[__aexit__()_11]] - `contains` [EXTRACTED]
 - [[aiter_bytes()_4]] - `contains` [EXTRACTED]
 - [[no_wait()_33]] - `contains` [EXTRACTED]
-- [[scenario()_80]] - `contains` [EXTRACTED]
+- [[scenario()_79]] - `contains` [EXTRACTED]
 - [[stream()_8]] - `contains` [EXTRACTED]
 - [[test_helpers.py]] - `contains` [EXTRACTED]
 

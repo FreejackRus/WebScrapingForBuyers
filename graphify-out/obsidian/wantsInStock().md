@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/application/prompt-intent.ts"
 type: "code"
-community: "procurement-dialogue.ts"
+community: "analyze.ts"
 location: "L111"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/procurement-dialoguets
+  - community/analyzets
 ---
 
 # wantsInStock()
@@ -20,4 +20,4 @@ tags:
 - [[routeProcurementDialogue()]] - `calls` [EXTRACTED]
 - [[wantsTableFilter()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/procurement-dialoguets
+#graphify/code #graphify/EXTRACTED #community/analyzets

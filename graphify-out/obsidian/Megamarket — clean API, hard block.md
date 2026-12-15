@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "dns_selfcheck"
+community: "Anti-bot reality, source by source"
 location: "L299"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/dns_selfcheck
+  - community/Anti-bot_reality_source_by_source
 ---
 
 # Megamarket — clean API, hard block
@@ -15,4 +15,4 @@ tags:
 - [[Sources that needed the CDP tier]] - `contains` [EXTRACTED]
 - [[megamarket_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/dns_selfcheck
+#graphify/document #graphify/EXTRACTED #community/Anti-bot_reality_source_by_source

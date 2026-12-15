@@ -1,19 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.0.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.8.0.md"
 type: "document"
-community: "compare_verify_offer"
-location: "L16"
+community: "compare_prices"
+location: "L13"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/compare_verify_offer
+  - graphify/EXTRACTED
+  - community/compare_prices
 ---
 
 # English
 
 ## Connections
 - [[compare_prices()]] - `references` [INFERRED]
-- [[compare_verify_offer()]] - `references` [INFERRED]
-- [[v2.0.0]] - `contains` [EXTRACTED]
+- [[v1.8.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/compare_verify_offer
+#graphify/document #graphify/EXTRACTED #community/compare_prices

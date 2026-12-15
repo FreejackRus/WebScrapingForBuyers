@@ -1,18 +1,17 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/src/infrastructure/structured-narrator.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L550"
+community: "structured-narrator.ts"
+location: "L454"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # .askJson()
 
 ## Connections
-- [[dot-chatJson()_1]] - `calls` [EXTRACTED]
-- [[OllamaAnalysisNarrator]] - `method` [EXTRACTED]
+- [[StructuredNarrator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

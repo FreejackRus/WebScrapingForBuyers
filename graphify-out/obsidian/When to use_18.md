@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
-location: "L14"
+community: "Citilink Connector"
+location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/Citilink_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[Lamoda Connector]] - `contains` [EXTRACTED]
+- [[Citilink Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/Citilink_Connector

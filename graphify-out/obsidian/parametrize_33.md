@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "test_cli.py"
+community: "test_skills_parity.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_clipy
+  - community/test_skills_paritypy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_install_rejects_extra_arguments_and_unknown_flags()]] - `references` [EXTRACTED]
-- [[test_invalid_doctor_arguments_fail_before_any_checks()]] - `references` [EXTRACTED]
-- [[test_run_one_selfcheck_reads_dict_and_model_responses()]] - `references` [EXTRACTED]
+- [[test_every_connector_has_a_skill()]] - `references` [EXTRACTED]
+- [[test_skill_documents_every_tool_the_server_exposes()]] - `references` [EXTRACTED]
+- [[test_skill_frontmatter_matches_the_published_spec()]] - `references` [EXTRACTED]
+- [[test_skill_invents_no_tools()]] - `references` [EXTRACTED]
+- [[test_skill_states_the_price_null_boundary()]] - `references` [EXTRACTED]
+- [[test_tool_sections_offer_only_mcp_callable_names()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_clipy
+#graphify/code #graphify/EXTRACTED #community/test_skills_paritypy

@@ -22,7 +22,7 @@ members: 35
 - [[models]] - document - .codex/models.md
 - [[orchestration]] - document - .codex/orchestration.md
 - [[review]] - document - .codex/review.md
-- [[tools_8]] - document - .codex/tools.md
+- [[tools_7]] - document - .codex/tools.md
 - [[Архитектурные границы]] - document - AGENTS.md
 - [[Ворота до первой правки кода]] - document - .codex/tools.md
 - [[Выбор роли]] - document - .codex/models.md
@@ -54,7 +54,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_SourceAdapter]]
+- 3 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 
 ## Top bridge nodes
 - [[Архитектурные границы]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py"
 type: "code"
-community: "json"
+community: "detmir_connector/server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/detmir_connector/serverpy
 ---
 
 # detmir_connector/server.py
@@ -20,7 +20,7 @@ tags:
 - [[DetmirSelfcheckEntry]] - `imports` [EXTRACTED]
 - [[DetmirSelfcheckResponse]] - `imports` [EXTRACTED]
 - [[Detsky Mir MCP connector. The easiest of the Russian marketplaces to read…]] - `rationale_for` [EXTRACTED]
-- [[MetaOut_4]] - `imports` [EXTRACTED]
+- [[MetaOut_1]] - `imports` [EXTRACTED]
 - [[_as_dict()_1]] - `contains` [EXTRACTED]
 - [[_as_list()]] - `contains` [EXTRACTED]
 - [[_body_error_status()]] - `contains` [EXTRACTED]
@@ -42,7 +42,7 @@ tags:
 - [[errors.py]] - `imports_from` [EXTRACTED]
 - [[fastmcp_3]] - `imports_from` [EXTRACTED]
 - [[fastmcp_server_middleware_error_handling]] - `imports_from` [EXTRACTED]
-- [[get_settings()_4]] - `imports` [EXTRACTED]
+- [[get_settings()_2]] - `imports` [EXTRACTED]
 - [[httpx]] - `imports` [EXTRACTED]
 - [[json_1]] - `imports` [EXTRACTED]
 - [[logging.py]] - `imports_from` [EXTRACTED]
@@ -57,4 +57,4 @@ tags:
 - [[typing]] - `imports_from` [EXTRACTED]
 - [[urllib_parse]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

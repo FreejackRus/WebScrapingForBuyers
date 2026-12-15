@@ -10,7 +10,7 @@ members: 13
 **Members:** 13 nodes
 
 ## Members
-- [[Fixed_16]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md
+- [[Fixed_17]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md
 - [[New MPStats analytics]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md
 - [[RELEASE_NOTES_v1.3.0]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md
 - [[So it stops happening]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md
@@ -38,7 +38,7 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_success]]
 
 ## Top bridge nodes
-- [[Fixed_16]] - degree 3, connects to 2 communities
+- [[Fixed_17]] - degree 3, connects to 2 communities
 - [[Что чинилось]] - degree 3, connects to 2 communities
 - [[Новое аналитика MPStats]] - degree 2, connects to 1 community
 - [[Проверенность источников]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/layer/WorkspaceShell.tsx"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # WorkspaceShell()
@@ -17,4 +17,4 @@ tags:
 - [[layerindex.ts]] - `re_exports` [EXTRACTED]
 - [[monitoruiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

@@ -1,10 +1,10 @@
 ---
 source_file: "apps/search/package.json"
-type: "concept"
+type: "code"
 community: "search/package.json"
 location: "L16"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/search/packagejson
 ---
@@ -12,6 +12,6 @@ tags:
 # @peremena/service-kit
 
 ## Connections
-- [[searchpackage.json]] - `imports` [EXTRACTED]
+- [[dependencies_2]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/search/packagejson
+#graphify/code #graphify/EXTRACTED #community/search/packagejson

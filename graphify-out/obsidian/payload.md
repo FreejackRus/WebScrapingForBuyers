@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/card-verifiers.test.ts"
+source_file: "scripts/hooks/require-agent-preamble.mjs"
 type: "code"
-community: "card-verifiers.ts"
-location: "L6"
+community: "citilink-agent.mjs"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/card-verifiersts
+  - community/citilink-agentmjs
 ---
 
 # payload
 
 ## Connections
-- [[card-verifiers.test.ts]] - `contains` [EXTRACTED]
+- [[require-agent-preamble.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/EXTRACTED #community/citilink-agentmjs

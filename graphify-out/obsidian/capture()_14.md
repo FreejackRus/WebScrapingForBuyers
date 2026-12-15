@@ -1,18 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/tests/test_server.py"
+source_file: "scripts/backup-state.py"
 type: "code"
-community: "capture"
-location: "L134"
+community: "backup-state.py"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/capture
+  - community/backup-statepy
 ---
 
 # capture()
 
 ## Connections
-- [[load()_1]] - `calls` [EXTRACTED]
-- [[test_search_percent_encodes_cyrillic_queries()]] - `contains` [EXTRACTED]
+- [[backup-state.py]] - `contains` [EXTRACTED]
+- [[checksum()]] - `calls` [EXTRACTED]
+- [[main()_20]] - `calls` [EXTRACTED]
+- [[verified()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/capture
+#graphify/code #graphify/EXTRACTED #community/backup-statepy

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "firewall_pow.py"
+community: "json"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/firewall_powpy
+  - community/json
 ---
 
 # base64
@@ -17,4 +17,4 @@ tags:
 - [[test_chrome_cdp_snapshot.py]] - `imports` [EXTRACTED]
 - [[test_firewall_pow.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/firewall_powpy
+#graphify/concept #graphify/EXTRACTED #community/json

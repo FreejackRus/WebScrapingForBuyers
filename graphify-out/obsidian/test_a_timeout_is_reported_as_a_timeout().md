@@ -16,6 +16,6 @@ tags:
 - [[slow()]] - `indirect_call` [INFERRED]
 - [[stub_sources()]] - `calls` [EXTRACTED]
 - [[wb()_4]] - `contains` [EXTRACTED]
-- [[wb()_8]] - `indirect_call` [INFERRED]
+- [[wb()_7]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/offer

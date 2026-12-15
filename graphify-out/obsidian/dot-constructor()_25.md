@@ -1,18 +1,18 @@
 ---
-source_file: "apps/gateway/src/search-history.ts"
+source_file: "apps/gateway/src/basket-store.ts"
 type: "code"
-community: "SearchHistory"
-location: "L46"
+community: "BasketStore"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SearchHistory
+  - community/BasketStore
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()_5]] - `calls` [EXTRACTED]
-- [[SearchHistory]] - `method` [EXTRACTED]
+- [[dot-load()_6]] - `calls` [EXTRACTED]
+- [[BasketStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SearchHistory
+#graphify/code #graphify/EXTRACTED #community/BasketStore

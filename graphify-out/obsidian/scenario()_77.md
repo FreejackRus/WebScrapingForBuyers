@@ -1,21 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
 type: "code"
-community: "_RecordingPacer"
-location: "L2178"
+community: "test_fetch_composer_reports_cdp_navigation_block_as_blocked"
+location: "L402"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/_RecordingPacer
+  - graphify/INFERRED
+  - community/test_fetch_composer_reports_cdp_navigation_block_as_blocked
 ---
 
 # scenario()
 
 ## Connections
-- [[_clear_wb_cache()]] - `calls` [EXTRACTED]
-- [[_tool_error_payload()_1]] - `calls` [EXTRACTED]
-- [[fake_safe_get_text()_2]] - `indirect_call` [INFERRED]
-- [[no_wait()_2]] - `indirect_call` [INFERRED]
-- [[test_a_refusal_streak_reaches_the_operator()]] - `contains` [EXTRACTED]
+- [[blocked_cdp()]] - `indirect_call` [INFERRED]
+- [[blocked_get()]] - `indirect_call` [INFERRED]
+- [[test_fetch_composer_reports_cdp_navigation_block_as_blocked()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_RecordingPacer
+#graphify/code #graphify/INFERRED #community/test_fetch_composer_reports_cdp_navigation_block_as_blocked

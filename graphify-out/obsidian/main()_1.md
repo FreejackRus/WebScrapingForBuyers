@@ -1,20 +1,22 @@
 ---
-source_file: "scripts/backup-state.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py"
 type: "code"
-community: "backup-state.py"
-location: "L90"
+community: "mcp_wire.py"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backup-statepy
+  - community/mcp_wirepy
 ---
 
 # main()
 
 ## Connections
-- [[backup-state.py]] - `contains` [EXTRACTED]
-- [[capture()_4]] - `calls` [EXTRACTED]
-- [[restore()]] - `calls` [EXTRACTED]
-- [[verified()]] - `calls` [EXTRACTED]
+- [[_check_gate()]] - `calls` [EXTRACTED]
+- [[_load_baseline()]] - `calls` [EXTRACTED]
+- [[_snapshot()]] - `calls` [EXTRACTED]
+- [[estimate_tokens()]] - `calls` [EXTRACTED]
+- [[fetch_tools()]] - `calls` [EXTRACTED]
+- [[mcp_wire.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backup-statepy
+#graphify/code #graphify/EXTRACTED #community/mcp_wirepy

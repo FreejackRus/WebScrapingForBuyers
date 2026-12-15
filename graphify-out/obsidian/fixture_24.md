@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "fake_browser"
+community: "raw_browser"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/fake_browser
+  - community/raw_browser
 ---
 
 # fixture
 
 ## Connections
-- [[fake_browser()]] - `references` [EXTRACTED]
+- [[raw_browser()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/fake_browser
+#graphify/code #graphify/EXTRACTED #community/raw_browser

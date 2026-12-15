@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "raise_tool_error"
+community: "log_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/log_event
 ---
 
 # Field
 
 ## Connections
-- [[avito_card()]] - `references` [EXTRACTED]
-- [[avito_search()_1]] - `references` [EXTRACTED]
-- [[avito_seller()]] - `references` [EXTRACTED]
+- [[megamarket_card()]] - `references` [EXTRACTED]
+- [[megamarket_search()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/log_event

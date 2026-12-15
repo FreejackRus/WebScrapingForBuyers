@@ -16,6 +16,6 @@ tags:
 - [[analysisstoreindex.ts]] - `imports` [EXTRACTED]
 - [[analyze.ts]] - `imports` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/analysis-narratorts

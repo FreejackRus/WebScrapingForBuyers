@@ -1,18 +1,18 @@
 ---
-source_file: "apps/search/src/infrastructure/history/price-history-store.ts"
+source_file: "apps/gateway/src/search-history.ts"
 type: "code"
-community: "watchlist-checker.ts"
-location: "L28"
+community: "SearchHistory"
+location: "L46"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/SearchHistory
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()_4]] - `calls` [EXTRACTED]
-- [[PriceHistoryStore]] - `method` [EXTRACTED]
+- [[dot-load()_5]] - `calls` [EXTRACTED]
+- [[SearchHistory]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/SearchHistory

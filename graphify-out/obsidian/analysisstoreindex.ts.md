@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/store/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # analysis/store/index.ts
@@ -18,7 +18,7 @@ tags:
 - [[analysisapiindex.ts]] - `imports_from` [EXTRACTED]
 - [[analysisstorehistory.test.ts]] - `imports_from` [EXTRACTED]
 - [[analysisApi]] - `imports` [EXTRACTED]
-- [[chatHistory()_1]] - `contains` [EXTRACTED]
+- [[chatHistory()]] - `contains` [EXTRACTED]
 - [[emptyMessages]] - `contains` [EXTRACTED]
 - [[entitiesanalysisindex.ts]] - `re_exports` [EXTRACTED]
 - [[nextId()]] - `contains` [EXTRACTED]
@@ -30,6 +30,6 @@ tags:
 - [[packages_contracts_dist_index_offercitation]] - `imports` [EXTRACTED]
 - [[storecontext.test.ts]] - `imports_from` [EXTRACTED]
 - [[useAnalysisStore]] - `contains` [EXTRACTED]
-- [[zustand_1]] - `imports_from` [EXTRACTED]
+- [[zustand]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

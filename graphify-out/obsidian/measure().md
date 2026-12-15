@@ -1,21 +1,21 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/scripts/mcp_startup.py"
 type: "code"
-community: "mcp_startup.py"
+community: "StdioProbe"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp_startuppy
+  - community/StdioProbe
 ---
 
 # measure()
 
 ## Connections
-- [[Path_16]] - `references` [EXTRACTED]
+- [[Path_14]] - `references` [EXTRACTED]
 - [[ProbeError]] - `uses` [INFERRED]
 - [[StdioProbe]] - `calls` [EXTRACTED]
-- [[main()_33]] - `calls` [EXTRACTED]
+- [[main()_15]] - `calls` [EXTRACTED]
 - [[mcp_startup.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp_startuppy
+#graphify/code #graphify/EXTRACTED #community/StdioProbe

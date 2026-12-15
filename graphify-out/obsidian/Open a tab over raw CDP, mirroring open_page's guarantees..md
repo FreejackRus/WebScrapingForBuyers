@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "rationale"
 community: "chrome_cdp.py"
-location: "L915"
+location: "L917"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED

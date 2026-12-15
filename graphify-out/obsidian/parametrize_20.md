@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_rejects_non_numeric_ids"
+community: "test_source_warnings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_rejects_non_numeric_ids
+  - community/test_source_warningspy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_card_rejects_non_numeric_ids()]] - `references` [EXTRACTED]
-- [[test_search_rejects_too_short_queries()]] - `references` [EXTRACTED]
+- [[test_every_native_adapter_preserves_warnings()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_rejects_non_numeric_ids
+#graphify/code #graphify/EXTRACTED #community/test_source_warningspy

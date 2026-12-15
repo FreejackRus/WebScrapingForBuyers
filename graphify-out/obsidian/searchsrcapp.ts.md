@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/app.ts"
 type: "code"
-community: "SourceAdapter"
+community: "search/src/app.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # search/src/app.ts
@@ -52,4 +52,4 @@ tags:
 - [[source-monitor.ts]] - `imports_from` [EXTRACTED]
 - [[wildcard-article.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

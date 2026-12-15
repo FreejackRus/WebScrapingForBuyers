@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/features/analysis/apply-chat/index.ts"
 type: "code"
-community: "useSearchStore"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/useUserStore
 ---
 
 # apply-chat/index.ts
@@ -20,4 +20,4 @@ tags:
 - [[packages_contracts_dist_index_analysisresult]] - `imports` [EXTRACTED]
 - [[useSearchStore]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useSearchStore
+#graphify/code #graphify/EXTRACTED #community/useUserStore

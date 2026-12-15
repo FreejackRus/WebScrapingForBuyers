@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L111"
+community: "Citilink Connector"
+location: "L74"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Citilink_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Yandex Market Connector_1]] - `contains` [EXTRACTED]
+- [[Citilink Connector_1]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Citilink_Connector

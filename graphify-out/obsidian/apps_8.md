@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/application/disabled-sources.test.ts"
+source_file: "apps/gateway/src/gateway.test.ts"
 type: "code"
-community: "search-service.ts"
-location: "L9"
+community: "gateway/src/app.ts"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/search-servicets
+  - community/gateway/src/appts
 ---
 
 # apps
 
 ## Connections
-- [[applicationdisabled-sources.test.ts]] - `contains` [EXTRACTED]
+- [[gateway.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/search-servicets
+#graphify/code #graphify/EXTRACTED #community/gateway/src/appts

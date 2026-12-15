@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/lamoda-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/aliexpress-connector/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
-location: "L18"
+community: "AliExpress connector"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/AliExpress_connector
 ---
 
 # Tools available
 
 ## Connections
-- [[Lamoda Connector_1]] - `contains` [EXTRACTED]
-- [[lamoda_selfcheck()]] - `references` [INFERRED]
+- [[AliExpress connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/AliExpress_connector

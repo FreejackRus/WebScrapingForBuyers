@@ -1,17 +1,19 @@
 ---
-source_file: "apps/search/src/app.test.ts"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
 type: "code"
-community: "SourceAdapter"
-location: "L101"
+community: "search"
+location: "L89"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SourceAdapter
+  - graphify/INFERRED
+  - community/search
 ---
 
 # search()
 
 ## Connections
-- [[app.test.ts]] - `contains` [EXTRACTED]
+- [[offer()_4]] - `calls` [EXTRACTED]
+- [[test_default_comparison_omits_deselected_sources_but_explicit_request_is_rejected()]] - `indirect_call` [INFERRED]
+- [[test_selected_missing_connector_still_makes_default_comparison_partial()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/INFERRED #community/search

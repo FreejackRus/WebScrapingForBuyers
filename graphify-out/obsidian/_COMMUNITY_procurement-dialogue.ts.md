@@ -1,13 +1,13 @@
 ---
 type: community
-cohesion: 0.09
-members: 40
+cohesion: 0.10
+members: 38
 ---
 
 # procurement-dialogue.ts
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 40 nodes
+**Cohesion:** 0.10 - loosely connected
+**Members:** 38 nodes
 
 ## Members
 - [[CONDITION_LABEL]] - code - apps/analysis/src/application/procurement-dialogue.ts
@@ -29,12 +29,11 @@ members: 40
 - [[graphify reference transcribe video and audio]] - document - .codex/skills/graphify/references/transcribe.md
 - [[identity-sources]] - document - mcp-servers/ru-marketplace-mcp/work/v2-research/identity-sources.md
 - [[narrator()]] - code - apps/analysis/src/application/procurement-dialogue.test.ts
-- [[offer()_12]] - code - apps/analysis/src/application/procurement-dialogue.test.ts
+- [[offer()_11]] - code - apps/analysis/src/application/procurement-dialogue.test.ts
 - [[offersWord()_1]] - code - apps/analysis/src/application/procurement-dialogue.ts
 - [[packages_contracts_dist_index_offertablefilter]] - concept
 - [[packagingLabel()]] - code - apps/analysis/src/application/procurement-dialogue.ts
 - [[parseMaxPrice()]] - code - apps/analysis/src/application/prompt-intent.ts
-- [[parseSources()]] - code - apps/analysis/src/application/prompt-intent.ts
 - [[previousOffer()]] - code - apps/analysis/src/application/procurement-dialogue.ts
 - [[price()]] - code - apps/analysis/src/application/procurement-dialogue.ts
 - [[procurement-dialogue.test.ts]] - code - apps/analysis/src/application/procurement-dialogue.test.ts
@@ -49,7 +48,6 @@ members: 40
 - [[titleHas()]] - code - apps/analysis/src/application/procurement-dialogue.ts
 - [[transcribe]] - document - .codex/skills/graphify/references/transcribe.md
 - [[v2 identity and offer evidence]] - document - mcp-servers/ru-marketplace-mcp/work/v2-research/identity-sources.md
-- [[wantsInStock()]] - code - apps/analysis/src/application/prompt-intent.ts
 
 ## Live Query (requires Dataview plugin)
 
@@ -59,23 +57,23 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 19 edges to [[_COMMUNITY_analyze.ts]]
-- 10 edges to [[_COMMUNITY_packages_contracts_dist_index]]
-- 6 edges to [[_COMMUNITY_compare-models.ts]]
+- 18 edges to [[_COMMUNITY_analyze.ts]]
+- 9 edges to [[_COMMUNITY_packages_contracts_dist_index]]
+- 5 edges to [[_COMMUNITY_analysissrcapp.ts]]
 - 4 edges to [[_COMMUNITY_analysis-narrator.ts]]
-- 2 edges to [[_COMMUNITY_raise_tool_error]]
-- 2 edges to [[_COMMUNITY_offersuiindex.tsx]]
+- 3 edges to [[_COMMUNITY_offersuiindex.tsx]]
+- 2 edges to [[_COMMUNITY_avito_connectorserver.py]]
+- 2 edges to [[_COMMUNITY_useUserStore]]
 - 1 edge to [[_COMMUNITY_coerce_price]]
-- 1 edge to [[_COMMUNITY_aliexpress_selfcheck]]
+- 1 edge to [[_COMMUNITY_Anti-bot reality, source by source]]
 - 1 edge to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
-- 1 edge to [[_COMMUNITY_offersuiindex.test.tsx]]
-- 1 edge to [[_COMMUNITY_analysisstoreindex.ts]]
-- 1 edge to [[_COMMUNITY_SourceAdapter]]
+- 1 edge to [[_COMMUNITY_search-service.ts]]
+- 1 edge to [[_COMMUNITY_storefront-distributor-adapter.ts]]
 - 1 edge to [[_COMMUNITY_useSearchStore]]
 
 ## Top bridge nodes
-- [[procurement-dialogue.ts]] - degree 38, connects to 7 communities
-- [[packages_contracts_dist_index_offertablefilter]] - degree 9, connects to 6 communities
+- [[procurement-dialogue.ts]] - degree 38, connects to 8 communities
+- [[packages_contracts_dist_index_offertablefilter]] - degree 9, connects to 5 communities
 - [[procurement-dialogue.test.ts]] - degree 14, connects to 4 communities
 - [[price()]] - degree 7, connects to 3 communities
 - [[routeProcurementDialogue()]] - degree 24, connects to 2 communities

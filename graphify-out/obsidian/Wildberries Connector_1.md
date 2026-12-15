@@ -12,14 +12,14 @@ tags:
 # Wildberries Connector
 
 ## Connections
-- [[DSH activation_24]] - `contains` [EXTRACTED]
+- [[DSH activation_15]] - `contains` [EXTRACTED]
 - [[Gotchas_1]] - `contains` [EXTRACTED]
-- [[Sources of truth_2]] - `contains` [EXTRACTED]
+- [[Sources of truth_3]] - `contains` [EXTRACTED]
 - [[ToS note_1]] - `contains` [EXTRACTED]
 - [[Tools available_1]] - `contains` [EXTRACTED]
-- [[Trust boundary_8]] - `contains` [EXTRACTED]
-- [[When to use_11]] - `contains` [EXTRACTED]
-- [[Workflow patterns_7]] - `contains` [EXTRACTED]
+- [[Trust boundary_6]] - `contains` [EXTRACTED]
+- [[When to use_14]] - `contains` [EXTRACTED]
+- [[Workflow patterns_4]] - `contains` [EXTRACTED]
 - [[ru-marketplace-mcpskillswb-connectorSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Wildberries_Connector

@@ -1,22 +1,23 @@
 ---
 source_file: "apps/search/src/application/source-monitor.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L57"
+community: "search/src/app.ts"
+location: "L66"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # SourceMonitor
 
 ## Connections
-- [[dot-constructor()_20]] - `method` [EXTRACTED]
+- [[dot-constructor()_22]] - `method` [EXTRACTED]
 - [[dot-load()_3]] - `method` [EXTRACTED]
 - [[dot-report()_1]] - `method` [EXTRACTED]
 - [[dot-round()]] - `method` [EXTRACTED]
 - [[dot-runOnce()]] - `method` [EXTRACTED]
+- [[dot-runScheduledRound()]] - `method` [EXTRACTED]
 - [[dot-save()_1]] - `method` [EXTRACTED]
 - [[dot-schedule()_2]] - `method` [EXTRACTED]
 - [[dot-stop()_1]] - `method` [EXTRACTED]
@@ -26,4 +27,4 @@ tags:
 - [[source-monitor.test.ts]] - `imports` [EXTRACTED]
 - [[source-monitor.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

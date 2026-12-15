@@ -19,11 +19,11 @@ members: 36
 - [[no_probe()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[no_wait()_34]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[no_wait()_35]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
-- [[probe()_5]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
+- [[probe()_3]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
+- [[scenario()_81]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[scenario()_82]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[scenario()_83]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[scenario()_84]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
-- [[scenario()_85]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[stream()_9]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[test_attach_image_urls_uses_a_probed_host_for_new_vols()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
 - [[test_attach_image_urls_uses_the_table_and_skips_unknown_vols()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py
@@ -59,11 +59,11 @@ SORT file.name ASC
 - 23 edges to [[_COMMUNITY__patch_questions]]
 - 13 edges to [[_COMMUNITY__clear_wb_cache]]
 - 11 edges to [[_COMMUNITY__tool_error_payload]]
-- 7 edges to [[_COMMUNITY_json]]
+- 5 edges to [[_COMMUNITY_json]]
 - 4 edges to [[_COMMUNITY_test_safe_get_text_does_not_retry_http_status_errors]]
 - 2 edges to [[_COMMUNITY__RecordingPacer]]
 - 2 edges to [[_COMMUNITY__healthy_selfcheck_responder]]
-- 2 edges to [[_COMMUNITY_test_card_verification_records.py]]
+- 2 edges to [[_COMMUNITY_types]]
 - 1 edge to [[_COMMUNITY__FakeCurlResponse]]
 - 1 edge to [[_COMMUNITY_test_cache_serves_a_repeated_successful_read]]
 - 1 edge to [[_COMMUNITY_test_cache_does_not_remember_a_rate_limit]]
@@ -71,11 +71,13 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_safe_get_text_has_wall_clock_timeout]]
 - 1 edge to [[_COMMUNITY_test_cache_can_be_disabled_by_ttl_zero]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_test_distribution_contract.py]]
+- 1 edge to [[_COMMUNITY_e2e_stdio_check.py]]
 - 1 edge to [[_COMMUNITY_transport__init__.py]]
+- 1 edge to [[_COMMUNITY_pydantic]]
+- 1 edge to [[_COMMUNITY_ozon_connectorserver.py]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 
 ## Top bridge nodes
-- [[test_helpers.py]] - degree 114, connects to 19 communities
-- [[scenario()_85]] - degree 3, connects to 1 community
+- [[test_helpers.py]] - degree 114, connects to 21 communities
+- [[scenario()_84]] - degree 3, connects to 1 community
 - [[test_wb_selfcheck_null_roots_are_drift()]] - degree 3, connects to 1 community

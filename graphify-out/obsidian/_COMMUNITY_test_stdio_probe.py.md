@@ -11,17 +11,17 @@ members: 25
 
 ## Members
 - [[MonkeyPatch]] - code
-- [[Path_12]] - code
+- [[Path_11]] - code
 - [[Popen]] - code
 - [[Step 7d - MCP server (only if --mcp flag)]] - document - .codex/skills/graphify/references/exports.md
 - [[Subprocess regressions for the operational probes (no Dockernetwork needed).]] - rationale - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[command()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[fixture_9]] - code
-- [[main()_26]] - code - mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py
-- [[parametrize_18]] - code
+- [[main()_9]] - code - mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py
+- [[parametrize_14]] - code
 - [[replace_command()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
-- [[run()_1]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[run()_2]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
+- [[run()_3]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[start()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[test_all_probe_entrypoints_check_protocol()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
 - [[test_all_probe_entrypoints_fail_on_silence()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py
@@ -44,17 +44,16 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 11 edges to [[_COMMUNITY_StdioProbe]]
+- 12 edges to [[_COMMUNITY_StdioProbe]]
 - 6 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_mcp_wire.py]]
 - 1 edge to [[_COMMUNITY_graphify reference extra exports and benchmark]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_mcp_startup.py]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 
 ## Top bridge nodes
-- [[test_stdio_probe.py]] - degree 26, connects to 6 communities
-- [[main()_26]] - degree 6, connects to 2 communities
+- [[test_stdio_probe.py]] - degree 26, connects to 5 communities
+- [[main()_9]] - degree 6, connects to 2 communities
 - [[replace_command()]] - degree 11, connects to 1 community
 - [[test_cleanup_stops_wrapper_and_its_child()]] - degree 5, connects to 1 community
 - [[test_invalid_results_fail()]] - degree 5, connects to 1 community

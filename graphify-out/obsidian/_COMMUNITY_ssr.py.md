@@ -46,15 +46,15 @@ SORT file.name ASC
 ## Connections to other communities
 - 34 edges to [[_COMMUNITY_Any]]
 - 6 edges to [[_COMMUNITY_merge_card_collections]]
-- 5 edges to [[_COMMUNITY_json]]
+- 4 edges to [[_COMMUNITY_json]]
+- 3 edges to [[_COMMUNITY_pydantic]]
 - 3 edges to [[_COMMUNITY_zone_snippets]]
-- 2 edges to [[_COMMUNITY_yandex_card]]
 - 1 edge to [[_COMMUNITY_Fixed]]
-- 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
-- 1 edge to [[_COMMUNITY_wb-connectorteststest_parser_live.py]]
+- 1 edge to [[_COMMUNITY_test_search_offer_integrity.py]]
+- 1 edge to [[_COMMUNITY_chrome_cdp.py]]
 
 ## Top bridge nodes
-- [[ssr.py]] - degree 40, connects to 6 communities
+- [[ssr.py]] - degree 40, connects to 7 communities
 - [[parse_card()]] - degree 17, connects to 3 communities
 - [[_as_dict()]] - degree 13, connects to 2 communities
 - [[_to_int()]] - degree 11, connects to 2 communities

@@ -1,17 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/marketplace/SKILL.md"
 type: "document"
-community: "Cian Connector"
-location: "L122"
+community: "marketplace_sources"
+location: "L47"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/Cian_Connector
+  - graphify/INFERRED
+  - community/marketplace_sources
 ---
 
 # Gotchas
 
 ## Connections
-- [[Cian Connector]] - `contains` [EXTRACTED]
+- [[Unified Marketplace Server_1]] - `contains` [EXTRACTED]
+- [[ali()]] - `references` [INFERRED]
+- [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Cian_Connector
+#graphify/document #graphify/INFERRED #community/marketplace_sources

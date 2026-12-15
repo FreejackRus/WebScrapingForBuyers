@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "rationale"
-community: "TransportDownError"
+community: "cian_connector/server.py"
 location: "L862"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/TransportDownError
+  - community/cian_connector/serverpy
 ---
 
 # Read one Cian offer: price and its history, layout, building, address, metro,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[cian_card()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/TransportDownError
+#graphify/rationale #graphify/EXTRACTED #community/cian_connector/serverpy

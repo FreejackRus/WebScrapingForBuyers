@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Path_18]] - `references` [EXTRACTED]
-- [[main()_36]] - `calls` [EXTRACTED]
+- [[main()_33]] - `calls` [EXTRACTED]
 - [[model_routing_eval.py]] - `contains` [EXTRACTED]
 - [[test_model_routing_matrix_is_complete()]] - `calls` [EXTRACTED]
 - [[test_ops_gates.py]] - `imports` [EXTRACTED]

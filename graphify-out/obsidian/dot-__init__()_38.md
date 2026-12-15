@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/test_ci_concurrency.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "code"
-community: "test_ci_concurrency.py"
-location: "L100"
+community: "PageLike"
+location: "L607"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_ci_concurrencypy
+  - community/PageLike
 ---
 
 # .__init__()
 
 ## Connections
-- [[_Reader]] - `method` [EXTRACTED]
-- [[_tokenize()]] - `calls` [EXTRACTED]
+- [[_RawCdpPage]] - `method` [EXTRACTED]
+- [[_WsLike]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ci_concurrencypy
+#graphify/code #graphify/EXTRACTED #community/PageLike

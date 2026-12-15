@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "mcp_startup.py"
+community: "StdioProbe"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/mcp_startuppy
+  - community/StdioProbe
 ---
 
 # argparse
@@ -18,4 +18,4 @@ tags:
 - [[model_routing_eval.py]] - `imports` [EXTRACTED]
 - [[routing_eval.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/mcp_startuppy
+#graphify/concept #graphify/EXTRACTED #community/StdioProbe

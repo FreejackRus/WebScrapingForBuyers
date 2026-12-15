@@ -1,22 +1,23 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/models_output.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/models_output.py"
 type: "code"
-community: "cian_connector/server.py"
-location: "L15"
+community: "avito_connector/server.py"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cian_connector/serverpy
+  - community/avito_connector/serverpy
 ---
 
 # MetaOut
 
 ## Connections
+- [[Avito carries the shared envelope unchanged.]] - `rationale_for` [EXTRACTED]
 - [[MetaOutBase]] - `inherits` [EXTRACTED]
-- [[Validation metadata attached to every response.]] - `rationale_for` [EXTRACTED]
-- [[cian_card()]] - `uses` [INFERRED]
-- [[cian_connectormodels_output.py]] - `contains` [EXTRACTED]
-- [[cian_connectorserver.py]] - `imports` [EXTRACTED]
-- [[cian_search()]] - `uses` [INFERRED]
+- [[avito_card()]] - `uses` [INFERRED]
+- [[avito_connectormodels_output.py]] - `contains` [EXTRACTED]
+- [[avito_connectorserver.py]] - `imports` [EXTRACTED]
+- [[avito_search()_1]] - `uses` [INFERRED]
+- [[avito_seller()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

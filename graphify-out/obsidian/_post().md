@@ -1,24 +1,24 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "code"
-community: "megamarket_connector/server.py"
+community: "log_event"
 location: "L218"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/log_event
 ---
 
 # _post()
 
 ## Connections
-- [[Any_21]] - `references` [EXTRACTED]
+- [[Any_20]] - `references` [EXTRACTED]
 - [[NavBlocked]] - `uses` [INFERRED]
 - [[POST through CDP and unwrap the envelope, mapping failures to the taxonomy.]] - `rationale_for` [EXTRACTED]
 - [[ParserDriftError]] - `uses` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
 - [[_blocked_error()_2]] - `calls` [EXTRACTED]
-- [[_cdp_post_json()_1]] - `calls` [EXTRACTED]
+- [[_cdp_post_json()]] - `calls` [EXTRACTED]
 - [[_is_ip_block()]] - `calls` [EXTRACTED]
 - [[_megamarket_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[_resolve_address_id()]] - `calls` [EXTRACTED]
@@ -28,4 +28,4 @@ tags:
 - [[megamarket_search()_1]] - `calls` [EXTRACTED]
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/log_event

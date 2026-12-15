@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_no_cache"
+community: "mcp-core/tests/test_browser_handoff.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_no_cache
+  - community/mcp-core/tests/test_browser_handoffpy
 ---
 
 # fixture
 
 ## Connections
-- [[_no_cache()_8]] - `references` [EXTRACTED]
+- [[browser()_4]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_no_cache
+#graphify/code #graphify/EXTRACTED #community/mcp-core/tests/test_browser_handoffpy

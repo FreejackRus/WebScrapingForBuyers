@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/cache.py"
 type: "code"
-community: "_FakeCurlResponse"
-location: "L2007"
+community: "CacheStats"
+location: "L60"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeCurlResponse
+  - community/CacheStats
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeCurlResponse]] - `method` [EXTRACTED]
+- [[CacheStats]] - `calls` [EXTRACTED]
+- [[TTLCache]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeCurlResponse
+#graphify/code #graphify/EXTRACTED #community/CacheStats

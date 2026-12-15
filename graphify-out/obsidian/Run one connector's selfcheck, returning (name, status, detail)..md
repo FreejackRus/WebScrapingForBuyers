@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py"
 type: "rationale"
-community: "cmd_doctor"
+community: "json"
 location: "L308"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/cmd_doctor
+  - community/json
 ---
 
 # Run one connector's selfcheck, returning (name, status, detail).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_run_one_selfcheck()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/cmd_doctor
+#graphify/rationale #graphify/EXTRACTED #community/json

@@ -1,19 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
+source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.1.0.md"
 type: "document"
-community: "Changelog"
-location: "L2143"
+community: "_check_final_host"
+location: "L25"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Changelog
+  - graphify/EXTRACTED
+  - community/_check_final_host
 ---
 
 # Changed
 
 ## Connections
-- [[1.1.0 — 2026-07-26 (English)]] - `contains` [EXTRACTED]
-- [[_card_item_dict()]] - `references` [INFERRED]
-- [[get_text_budgeted()]] - `references` [INFERRED]
+- [[v2.1.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/Changelog
+#graphify/document #graphify/EXTRACTED #community/_check_final_host

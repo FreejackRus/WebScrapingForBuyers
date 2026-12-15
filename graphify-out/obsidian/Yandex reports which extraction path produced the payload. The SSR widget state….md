@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py"
 type: "rationale"
-community: "json"
+community: "pydantic"
 location: "L18"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/json
+  - community/pydantic
 ---
 
 # Yandex reports which extraction path produced the payload. The SSR widget state…
 
 ## Connections
-- [[MetaOut_9]] - `rationale_for` [EXTRACTED]
+- [[MetaOut_7]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/json
+#graphify/rationale #graphify/EXTRACTED #community/pydantic

@@ -1,19 +1,19 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/fallback-source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L11"
+community: "packages_contracts_dist_index"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/packages_contracts_dist_index
 ---
 
 # presentChainedSourceErrors()
 
 ## Connections
-- [[dot-search()_14]] - `calls` [EXTRACTED]
+- [[dot-search()_13]] - `calls` [EXTRACTED]
 - [[fallback-source-adapter.ts]] - `contains` [EXTRACTED]
 - [[isWbStaleCatalogMiss()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

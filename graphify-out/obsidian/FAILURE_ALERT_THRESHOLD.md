@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/application/source-monitor.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L21"
+community: "search/src/app.ts"
+location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # FAILURE_ALERT_THRESHOLD
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[source-monitor.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

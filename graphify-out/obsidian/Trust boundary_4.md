@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/compare-prices/SKILL.md"
 type: "document"
-community: "detmir_categories"
-location: "L90"
+community: "Cross-Marketplace Price Comparison"
+location: "L165"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/Cross-Marketplace_Price_Comparison
 ---
 
 # Trust boundary
 
 ## Connections
-- [[Detsky Mir Connector]] - `contains` [EXTRACTED]
+- [[Cross-Marketplace Price Comparison]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/Cross-Marketplace_Price_Comparison

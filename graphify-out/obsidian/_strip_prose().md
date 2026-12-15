@@ -12,7 +12,7 @@ tags:
 # _strip_prose()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
+- [[Any_29]] - `references` [EXTRACTED]
 - [[_project()]] - `calls` [EXTRACTED]
 - [[_strip_prose()]] - `calls` [EXTRACTED]
 - [[test_prose_is_not_part_of_the_contract()]] - `calls` [EXTRACTED]

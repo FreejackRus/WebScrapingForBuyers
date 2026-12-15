@@ -2,7 +2,7 @@
 source_file: "docs/PROJECT_CONTEXT.md"
 type: "document"
 community: "contracts/src/index.ts"
-location: "L575"
+location: "L576"
 tags:
   - graphify/document
   - graphify/EXTRACTED

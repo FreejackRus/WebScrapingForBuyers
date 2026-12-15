@@ -1,20 +1,18 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/netlab-client.ts"
+source_file: "apps/search/src/infrastructure/sources/ocs-client.ts"
 type: "code"
-community: "b2b-distributor-adapter.ts"
-location: "L43"
+community: "storefront-distributor-adapter.ts"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/b2b-distributor-adapterts
+  - community/storefront-distributor-adapterts
 ---
 
 # baseOf()
 
 ## Connections
-- [[netlab-client.ts]] - `contains` [EXTRACTED]
-- [[netlabAuthenticate()]] - `calls` [EXTRACTED]
-- [[netlabGoodsByUid()]] - `calls` [EXTRACTED]
-- [[netlabGoodsSearch()]] - `calls` [EXTRACTED]
+- [[buildSearchUrl()]] - `calls` [EXTRACTED]
+- [[ocs-client.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/b2b-distributor-adapterts
+#graphify/code #graphify/EXTRACTED #community/storefront-distributor-adapterts

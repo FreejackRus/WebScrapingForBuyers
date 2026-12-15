@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/src/basket-routes.test.ts"
+source_file: "apps/search/src/app.test.ts"
 type: "code"
-community: "basket-routes.test.ts"
-location: "L15"
+community: "packages_contracts_dist_index"
+location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/basket-routestestts
+  - community/packages_contracts_dist_index
 ---
 
 # apps
 
 ## Connections
-- [[basket-routes.test.ts]] - `contains` [EXTRACTED]
+- [[app.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/basket-routestestts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

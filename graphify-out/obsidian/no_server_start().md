@@ -12,7 +12,7 @@ tags:
 # no_server_start()
 
 ## Connections
-- [[fixture_8]] - `references` [EXTRACTED]
+- [[fixture_10]] - `references` [EXTRACTED]
 - [[test_main.py]] - `contains` [EXTRACTED]
 - [[unexpected_start()]] - `indirect_call` [INFERRED]
 

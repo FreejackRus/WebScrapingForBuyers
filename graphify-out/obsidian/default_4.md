@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "yandex_card"
+community: "ozon_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/ozon_connector/serverpy
 ---
 
 # default
 
 ## Connections
-- [[yandex_card()]] - `references` [EXTRACTED]
-- [[yandex_search()]] - `references` [EXTRACTED]
+- [[ozon_reviews()]] - `references` [EXTRACTED]
+- [[ozon_search()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/yandex_card
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/server.py"
 type: "code"
-community: "ozon_connector/server.py"
+community: "success"
 location: "L1668"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/ozon_connector/serverpy
+  - community/success
 ---
 
 # _smoke_reviews()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ozon_selfcheck_impl()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/ozon_connector/serverpy
+#graphify/code #graphify/INFERRED #community/success

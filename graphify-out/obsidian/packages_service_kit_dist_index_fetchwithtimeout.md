@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "gateway/src/app.ts"
+community: "watchlist-checker.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gateway/src/appts
+  - community/watchlist-checkerts
 ---
 
 # packages_service_kit_dist_index_fetchwithtimeout
@@ -15,4 +15,4 @@ tags:
 - [[gatewaysrcapp.ts]] - `imports` [EXTRACTED]
 - [[watchlist-checker.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gateway/src/appts
+#graphify/concept #graphify/EXTRACTED #community/watchlist-checkerts

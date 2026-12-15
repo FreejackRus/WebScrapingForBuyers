@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "taobao_connector/models_output.py"
+community: "aliexpress_connector/models_output.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao_connector/models_outputpy
+  - community/aliexpress_connector/models_outputpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[TaobaoCardResponse]] - `inherits` [EXTRACTED]
-- [[TaobaoSearchItemOut]] - `inherits` [EXTRACTED]
-- [[TaobaoSearchResponse]] - `inherits` [EXTRACTED]
+- [[AliCardResponse]] - `inherits` [EXTRACTED]
+- [[AliSearchItemOut]] - `inherits` [EXTRACTED]
+- [[AliSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao_connector/models_outputpy
+#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/models_outputpy

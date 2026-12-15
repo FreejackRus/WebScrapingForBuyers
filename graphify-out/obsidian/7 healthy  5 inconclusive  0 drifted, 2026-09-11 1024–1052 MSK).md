@@ -12,7 +12,7 @@ tags:
 # 7 healthy / 5 inconclusive / 0 drifted, 2026-09-11 10:24–10:52 MSK)
 
 ## Connections
-- [[Verification]] - `contains` [EXTRACTED]
+- [[Verification_1]] - `contains` [EXTRACTED]
 - [[_search_taobao()]] - `references` [INFERRED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[yandex_card()]] - `references` [INFERRED]

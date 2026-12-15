@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_card_verification_records.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_decision_server.py"
 type: "code"
-community: "ozon_connector/server.py"
-location: "L75"
+community: "types"
+location: "L34"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/types
 ---
 
 # card()
 
 ## Connections
-- [[OzonCardResponse]] - `calls` [EXTRACTED]
-- [[test_ozon_verifies_regular_price_not_card_discount()]] - `contains` [EXTRACTED]
+- [[test_decision_inspect_rejects_stray_digits_in_wildberries_input()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/types

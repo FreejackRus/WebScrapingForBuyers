@@ -1,18 +1,18 @@
 ---
-source_file: "apps/search/src/domain/source-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/netlab-price-feed.ts"
 type: "code"
-community: "search-service.ts"
-location: "L10"
+community: "netlab-price-feed.ts"
+location: "L375"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/search-servicets
+  - community/netlab-price-feedts
 ---
 
 # .articlesFor()
 
 ## Connections
-- [[2026-10-12 — v0.0.3 артикулы из прайса, группировка, проверка карточек дистрибуторов, характеристики]] - `references` [INFERRED]
-- [[SourceAdapter]] - `method` [EXTRACTED]
+- [[NetlabPriceFeedAdapter]] - `method` [EXTRACTED]
+- [[netlabArticles()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/search-servicets
+#graphify/code #graphify/EXTRACTED #community/netlab-price-feedts

@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/examples/compare_with_china.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/__main__.py"
 type: "code"
-community: "compare_prices"
-location: "L19"
+community: "megamarket_connector/__main__.py"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare_prices
+  - community/megamarket_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[compare_prices()]] - `calls` [EXTRACTED]
-- [[compare_with_china.py]] - `contains` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._8]] - `rationale_for` [EXTRACTED]
+- [[megamarket_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/compare_prices
+#graphify/code #graphify/EXTRACTED #community/megamarket_connector/__main__py

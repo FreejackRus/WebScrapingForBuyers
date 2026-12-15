@@ -2,7 +2,7 @@
 source_file: "apps/search/src/application/search-service.ts"
 type: "code"
 community: "search-service.ts"
-location: "L85"
+location: "L86"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -14,10 +14,11 @@ tags:
 ## Connections
 - [[dot-attachHistoryKey()]] - `method` [EXTRACTED]
 - [[dot-collect()_1]] - `method` [EXTRACTED]
-- [[dot-constructor()_14]] - `method` [EXTRACTED]
+- [[dot-constructor()_16]] - `method` [EXTRACTED]
 - [[dot-emit()]] - `method` [EXTRACTED]
 - [[dot-forget()]] - `method` [EXTRACTED]
 - [[dot-get()_5]] - `method` [EXTRACTED]
+- [[dot-hasRunningSearches()]] - `method` [EXTRACTED]
 - [[dot-listSources()]] - `method` [EXTRACTED]
 - [[dot-matchingQuery()]] - `method` [EXTRACTED]
 - [[dot-prune()]] - `method` [EXTRACTED]
@@ -41,8 +42,8 @@ tags:
 - [[search-service.ts]] - `contains` [EXTRACTED]
 - [[searchsrcapp.ts]] - `imports` [EXTRACTED]
 - [[searchsrchttproutes.ts]] - `imports` [EXTRACTED]
-- [[setup()]] - `calls` [EXTRACTED]
 - [[setup()_1]] - `calls` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 - [[titles()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/search-servicets

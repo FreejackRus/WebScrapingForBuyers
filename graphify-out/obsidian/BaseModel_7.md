@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "json"
+community: "pydantic"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/pydantic
 ---
 
 # BaseModel
 
 ## Connections
-- [[DnsCardResponse]] - `inherits` [EXTRACTED]
-- [[DnsSearchItemOut]] - `inherits` [EXTRACTED]
-- [[DnsSearchResponse]] - `inherits` [EXTRACTED]
+- [[MetaOutBase]] - `inherits` [EXTRACTED]
+- [[SelfCheckEntryBase]] - `inherits` [EXTRACTED]
+- [[SelfCheckResponseBase]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/pydantic

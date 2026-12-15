@@ -12,6 +12,6 @@ tags:
 # exceljs
 
 ## Connections
-- [[dependencies_1]] - `contains` [EXTRACTED]
+- [[dependencies_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/search/packagejson

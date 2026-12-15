@@ -22,7 +22,7 @@ tags:
 - [[MarketplaceToolCaller]] - `contains` [EXTRACTED]
 - [[McpMarketplaceAdapter]] - `contains` [EXTRACTED]
 - [[OFFERS_PER_SOURCE]] - `imports` [EXTRACTED]
-- [[RetryOptions]] - `contains` [EXTRACTED]
+- [[OptionalFetch]] - `contains` [EXTRACTED]
 - [[SourceAdapter]] - `imports` [EXTRACTED]
 - [[WB_CATALOG_UNAVAILABLE_403]] - `contains` [EXTRACTED]
 - [[WB_DEFAULT_DEST]] - `contains` [EXTRACTED]
@@ -103,6 +103,7 @@ tags:
 - [[wbItemsClashSelectedCategory()]] - `contains` [EXTRACTED]
 - [[wildcard-article.ts]] - `imports_from` [EXTRACTED]
 - [[wildcardArticleOf()]] - `imports` [EXTRACTED]
+- [[withOptionalDeadline()]] - `contains` [EXTRACTED]
 - [[withRawFound()]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts

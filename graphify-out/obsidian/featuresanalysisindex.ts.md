@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/features/analysis/index.ts"
 type: "code"
-community: "useSearchStore"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/useUserStore
 ---
 
 # features/analysis/index.ts
@@ -16,4 +16,4 @@ tags:
 - [[applyChatResult()]] - `re_exports` [EXTRACTED]
 - [[chatuiindex.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useSearchStore
+#graphify/code #graphify/EXTRACTED #community/useUserStore

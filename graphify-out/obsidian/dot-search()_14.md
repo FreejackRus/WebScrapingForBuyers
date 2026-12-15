@@ -1,22 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/fallback-source-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/demo-source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L29"
+community: "Как получить доступ"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/Как_получить_доступ
 ---
 
 # .search()
 
 ## Connections
-- [[dot-search()_14]] - `calls` [EXTRACTED]
-- [[FallbackSourceAdapter]] - `method` [EXTRACTED]
-- [[isAntibotTransportError()]] - `calls` [EXTRACTED]
-- [[isMcpUnavailableError()]] - `calls` [EXTRACTED]
-- [[isWbStaleCatalogMiss()]] - `calls` [EXTRACTED]
-- [[presentChainedSourceErrors()]] - `calls` [EXTRACTED]
+- [[DemoSourceAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/Как_получить_доступ

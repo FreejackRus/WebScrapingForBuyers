@@ -1,19 +1,20 @@
 ---
-source_file: "apps/gateway/src/watchlist.ts"
+source_file: "apps/search/src/infrastructure/sources/netlab-price-feed.ts"
 type: "code"
-community: "WatchlistStore"
-location: "L117"
+community: "netlab-price-feed.ts"
+location: "L355"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WatchlistStore
+  - community/netlab-price-feedts
 ---
 
 # .load()
 
 ## Connections
-- [[dot-constructor()_8]] - `calls` [EXTRACTED]
-- [[WatchlistStore]] - `method` [EXTRACTED]
-- [[isWatchItem()]] - `indirect_call` [INFERRED]
+- [[dot-search()_4]] - `calls` [EXTRACTED]
+- [[NetlabPriceFeedAdapter]] - `method` [EXTRACTED]
+- [[createDistributorSourcesFromEnv()]] - `calls` [INFERRED]
+- [[downloadNetlabFeed()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/WatchlistStore
+#graphify/code #graphify/EXTRACTED #community/netlab-price-feedts

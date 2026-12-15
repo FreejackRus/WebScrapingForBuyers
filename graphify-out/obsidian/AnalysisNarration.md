@@ -16,6 +16,6 @@ tags:
 - [[analysis-narrator.ts]] - `contains` [EXTRACTED]
 - [[analyze.test.ts]] - `imports` [EXTRACTED]
 - [[grounded-narrator.test.ts]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/analysis-narratorts

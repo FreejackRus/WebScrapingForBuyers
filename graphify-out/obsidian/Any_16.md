@@ -1,19 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "json"
+community: "_resume_note"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/_resume_note
 ---
 
 # Any
 
 ## Connections
-- [[_cdp_render()]] - `references` [EXTRACTED]
-- [[_https_image_url()_1]] - `references` [EXTRACTED]
-- [[_is_qrator_wall()]] - `references` [EXTRACTED]
-- [[_search_item_from_tile()_1]] - `references` [EXTRACTED]
+- [[_payload_digest()]] - `references` [EXTRACTED]
+- [[_resume_note()]] - `references` [EXTRACTED]
+- [[handoff_diagnostics()]] - `references` [EXTRACTED]
+- [[read_with_handoff()]] - `references` [EXTRACTED]
+- [[snapshot_handoff()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/_resume_note

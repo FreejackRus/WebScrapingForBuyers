@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/application/prompt-intent.ts"
 type: "code"
-community: "procurement-dialogue.ts"
+community: "analyze.ts"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/procurement-dialoguets
+  - community/analyzets
 ---
 
 # parseSources()
@@ -19,4 +19,4 @@ tags:
 - [[prompt-intent.ts]] - `contains` [EXTRACTED]
 - [[routeProcurementDialogue()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/procurement-dialoguets
+#graphify/code #graphify/EXTRACTED #community/analyzets

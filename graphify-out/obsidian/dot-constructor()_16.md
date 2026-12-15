@@ -1,8 +1,8 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/card-verifiers.ts"
+source_file: "apps/search/src/application/search-service.ts"
 type: "code"
 community: "card-verifiers.ts"
-location: "L132"
+location: "L94"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,9 @@ tags:
 # .constructor()
 
 ## Connections
-- [[StorefrontCardVerifier]] - `method` [EXTRACTED]
+- [[CardVerifier]] - `references` [EXTRACTED]
+- [[PriceHistoryStore]] - `references` [EXTRACTED]
+- [[SearchService]] - `method` [EXTRACTED]
+- [[SourceAdapter]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/card-verifiersts

@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_card_verification_records.py"
 type: "code"
 community: "test_card_verification_records.py"
-location: "L100"
+location: "L110"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # card()
 
 ## Connections
-- [[test_invalid_observed_price_stays_unknown()]] - `contains` [EXTRACTED]
+- [[test_mcp_rejects_nonfinite_expected_price_before_querying_source()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy

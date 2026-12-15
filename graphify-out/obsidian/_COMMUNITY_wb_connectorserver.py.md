@@ -1,25 +1,22 @@
 ---
 type: community
 cohesion: 0.03
-members: 165
+members: 159
 ---
 
 # wb_connector/server.py
 
 **Cohesion:** 0.03 - loosely connected
-**Members:** 165 nodes
+**Members:** 159 nodes
 
 ## Members
 - [[dot-wait()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[8а. Навыки по одному на коннектор]] - document - mcp-servers/ru-marketplace-mcp/docs/archive/AUDIT_REPORT_2026-08_v1.2.0-snapshot.md
 - [[A canary read that cannot be answered from the cache. Every probe uses a fixed…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[A page of products from one catalog category. ``items`` uses the same shape as…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[A slice of the WB catalog tree. The full menu is ~800 KB, which is far too…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[Adapter exposing WB's module-level polite gate as a ``RateLimiter``. Core's…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Any]] - code
 - [[Assert the non-error branch of ``_expect_json_object``. Reached only when the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[AsyncClient]] - code
-- [[BaseModel]] - code
 - [[Basket host for ``vol`` from the known table, or None past its end.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Breadth-first search for a category by name, url or id. Breadth-first on…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Browse the Wildberries catalog tree. Use this to discover what exists before…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
@@ -38,6 +35,7 @@ members: 165
 - [[Fetch reviews by imt_id (root_id from wb_root_info). All product variants share…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Fetch via curl_cffi, honouring ``_safe_get_text``'s (status, text, err)…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Field]] - code
+- [[Find out who actually sells a Wildberries product. uv run python…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py
 - [[Find the host serving ``nm_id``'s photo and cache it for its vol.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Fix WB double-encoded UTF-8. Best-effort keeps correct strings alone. Accepts…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Fixed]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
@@ -50,16 +48,17 @@ members: 165
 - [[Keep only unambiguous typed color evidence, never infer it from a title.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Legacy bare HTTP to search.wb.ru v9. Used when WB_SEARCH_TRANSPORT=http.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Legacy fallback search-goods ids, then enrich through cardv4. Kept only as a…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[Legal identity behind a WB supplier id. WB publishes the registered entity for…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[List the products in a catalog category, using the shard and query from…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Look up the registered legal entity behind a WB seller. Answers who actually…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[MetaOut]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[One buyer question, with the seller's answer when there is one.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[One node of the WB catalog tree. ``shard`` and ``query`` together form the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
+- [[NoReturn]] - code
+- [[Open search.aspx in Chrome and capture the page's catalog XHR body. Matches…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[PURE recover numeric product ids from a search-goods response (no network).…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Parse WB ISO createdDate to a unix ts for tiebreak sorting (0 if absent or non-…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[ParserDriftError]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/errors.py
+- [[Public search.aspx URL that triggers the __internalu-search XHR.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Pull products + total from a search.wb.ru  storefront catalog JSON body.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[Pydantic output models for the WB connector (Stage 2). Every tool returns a…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
+- [[Raise ToolError when the CDP capture is unusable (empty  403  no route).]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Resolve WB's proxy explicit ``WB_PROXY`` first, then the standard vars.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Return (current_rub, original_rub), or (None, None) if no live offer. WB v4…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Return ``(obj, None)`` for a JSON object, else ``(None, error_dict)``. Exactly…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
@@ -80,18 +79,8 @@ members: 165
 - [[True when a JSON endpoint answered with an HTML page instead. WB's edge serves…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[WB carries the shared envelope unchanged.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[WB integer kopecks - float rubles, tolerant of a number-string drift. Returns…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[WbCategoriesResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbCategoryNode]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbCategoryProductsResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[WbNoResultsResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbQuestionItem]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbQuestionsResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbReviewItem]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbReviewsResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbRootInfoResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbSearchResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[WbSelfCheckResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbSellerResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[Wildberries MCP connector. Public WB catalog APIs (not Seller API). No…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Wildberries — `wb_`]] - document - mcp-servers/ru-marketplace-mcp/README.md
 - [[Wildberries — `wb_`_1]] - document - mcp-servers/ru-marketplace-mcp/README.md
@@ -101,6 +90,7 @@ members: 165
 - [[_as_int()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_attach_image_urls()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_attempt_raw_live_capture()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[_attempt_refetch_fallback()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_basket_for_sku()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_basket_from_table()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_budgeted_get_text()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
@@ -125,6 +115,7 @@ members: 165
 - [[_menu_node()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_needs_impersonation()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_normalise_ws()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[_observe()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_page_fingerprint()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_polite_wait()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_probe_basket()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
@@ -137,37 +128,40 @@ members: 165
 - [[_search_transport()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_search_via_http_v9()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_search_via_search_goods()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[_search_via_storefront()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_single_product_color()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_static_menu_urls()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_static_seller_urls()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[_storefront_search_url()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_val()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[_verify_storefront_capture()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_wb_client()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_wb_image_path()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[_wb_review_date_ts()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[default]] - code
 - [[description]] - code
 - [[ge]] - code
-- [[get_settings()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/settings.py
 - [[gt]] - code
 - [[hit()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[le]] - code
 - [[main()]] - code - mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py
 - [[max_length]] - code
 - [[min_length]] - code
+- [[order()]] - code - apps/search/src/domain/procurement-rank.test.ts
+- [[raise_tool_error()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/errors.py
+- [[read()]] - code - mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/server.py
+- [[read()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/server.py
+- [[seller_lookup.py]] - code - mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py
 - [[string]] - concept
-- [[test_wildberries_adapter_tolerates_a_no_results_response()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[tool]] - code
 - [[wb_card()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_categories()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_category_products()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[wb_connectormodels_output.py]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[wb_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_questions()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_reviews()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_root_info()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
-- [[wb_search can return a distinct no-results model with no items at all.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
-- [[wb_search()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
-- [[wb_search()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
+- [[wb_search()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_selfcheck()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[wb_seller()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py
 - [[Добавлено]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
@@ -184,46 +178,52 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 34 edges to [[_COMMUNITY_TransportDownError]]
-- 25 edges to [[_COMMUNITY_json]]
-- 21 edges to [[_COMMUNITY_test_card_verification_records.py]]
-- 16 edges to [[_COMMUNITY_log_event]]
-- 12 edges to [[_COMMUNITY_citilink_card]]
-- 11 edges to [[_COMMUNITY_raise_tool_error]]
-- 7 edges to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
-- 4 edges to [[_COMMUNITY_Changelog]]
+- 48 edges to [[_COMMUNITY_TransportDownError]]
+- 26 edges to [[_COMMUNITY_json]]
+- 24 edges to [[_COMMUNITY_wb_connectormodels_output.py]]
+- 21 edges to [[_COMMUNITY_log_event]]
+- 15 edges to [[_COMMUNITY_ozon_connectorserver.py]]
+- 11 edges to [[_COMMUNITY_chrome_cdp.py]]
+- 10 edges to [[_COMMUNITY_lamoda_connectorserver.py]]
+- 10 edges to [[_COMMUNITY_pydantic]]
+- 9 edges to [[_COMMUNITY_detmir_connectorserver.py]]
+- 8 edges to [[_COMMUNITY_citilink_connectorserver.py]]
+- 7 edges to [[_COMMUNITY_avito_connectorserver.py]]
+- 7 edges to [[_COMMUNITY_taobao_connectorserver.py]]
+- 6 edges to [[_COMMUNITY_test_source_warnings.py]]
+- 6 edges to [[_COMMUNITY_test_card_verification_records.py]]
+- 5 edges to [[_COMMUNITY_cian_connectorserver.py]]
+- 5 edges to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
+- 5 edges to [[_COMMUNITY_compare_prices]]
+- 5 edges to [[_COMMUNITY_wb_connectorsettings.py]]
+- 4 edges to [[_COMMUNITY_aliexpress_card]]
 - 4 edges to [[_COMMUNITY_Fixed]]
 - 4 edges to [[_COMMUNITY_transport__init__.py]]
-- 3 edges to [[_COMMUNITY_functools]]
+- 2 edges to [[_COMMUNITY_aliexpress_connectorserver.py]]
+- 2 edges to [[_COMMUNITY_test_wildberries_adapter_tolerates_a_no_results_response]]
+- 2 edges to [[_COMMUNITY_search-service.ts]]
+- 2 edges to [[_COMMUNITY_success]]
 - 2 edges to [[_COMMUNITY_get_text_budgeted]]
-- 2 edges to [[_COMMUNITY_chrome_cdp.py]]
 - 2 edges to [[_COMMUNITY_v1.2.0 — шесть новых маркетплейсов и один общий сервер]]
-- 2 edges to [[_COMMUNITY_pytest]]
-- 2 edges to [[_COMMUNITY_compare_prices]]
-- 2 edges to [[_COMMUNITY_dns_card]]
-- 2 edges to [[_COMMUNITY_packages_contracts_dist_index]]
-- 2 edges to [[_COMMUNITY_wb-connectorteststest_parser_live.py]]
-- 2 edges to [[_COMMUNITY_aliexpress_selfcheck]]
+- 2 edges to [[_COMMUNITY_Changelog]]
 - 2 edges to [[_COMMUNITY_Wildberries Connector]]
 - 2 edges to [[_COMMUNITY_Wildberries Connector_1]]
-- 1 edge to [[_COMMUNITY_compare-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_taobao]]
+- 1 edge to [[_COMMUNITY_test_wb_search_storefront_does_not_fall_back_to_search_goods]]
 - 1 edge to [[_COMMUNITY_Итерации]]
 - 1 edge to [[_COMMUNITY_test_http_tier.py]]
-- 1 edge to [[_COMMUNITY_search-service.ts]]
-- 1 edge to [[_COMMUNITY_citilink_selfcheck]]
+- 1 edge to [[_COMMUNITY_netlab-price-feed.ts]]
 - 1 edge to [[_COMMUNITY_v1.2.1 — правки по итогам стороннего ревью]]
 - 1 edge to [[_COMMUNITY_v1.3.0 — MPStats и разбор аудита]]
-- 1 edge to [[_COMMUNITY_yandex_card]]
-- 1 edge to [[_COMMUNITY_main]]
-- 1 edge to [[_COMMUNITY_success]]
-- 1 edge to [[_COMMUNITY_test_storefront_search.py]]
-- 1 edge to [[_COMMUNITY_avito_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_ozon_connectorserver.py]]
+- 1 edge to [[_COMMUNITY_Anti-bot reality, source by source]]
+- 1 edge to [[_COMMUNITY_pytest]]
+- 1 edge to [[_COMMUNITY_ozon_connectormodels_output.py]]
+- 1 edge to [[_COMMUNITY_ru-marketplace-mcp]]
 - 1 edge to [[_COMMUNITY_English version]]
 
 ## Top bridge nodes
-- [[wb_card()]] - degree 41, connects to 11 communities
-- [[wb_connectorserver.py]] - degree 101, connects to 9 communities
+- [[raise_tool_error()]] - degree 77, connects to 17 communities
+- [[ParserDriftError]] - degree 49, connects to 13 communities
+- [[wb_connectorserver.py]] - degree 101, connects to 10 communities
+- [[wb_card()]] - degree 41, connects to 10 communities
 - [[wb_category_products()]] - degree 34, connects to 5 communities
-- [[wb_search()_1]] - degree 27, connects to 5 communities
-- [[wb_selfcheck()]] - degree 21, connects to 5 communities

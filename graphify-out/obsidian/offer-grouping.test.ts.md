@@ -1,19 +1,19 @@
 ---
 source_file: "apps/search/src/domain/offer-grouping.test.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "marketplace-relevance.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/marketplace-relevancets
 ---
 
 # offer-grouping.test.ts
 
 ## Connections
-- [[k380]] - `contains` [EXTRACTED]
-- [[offer()_1]] - `contains` [EXTRACTED]
+- [[k380_1]] - `contains` [EXTRACTED]
+- [[offer()_3]] - `contains` [EXTRACTED]
 - [[offer-grouping.ts]] - `imports_from` [EXTRACTED]
 - [[offerModelKey()]] - `imports` [EXTRACTED]
 - [[packQuantity()]] - `imports` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[wildcard-article.ts]] - `imports_from` [EXTRACTED]
 - [[withGrouping()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/marketplace-relevancets

@@ -1,20 +1,20 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/server.py"
 type: "code"
-community: "MarketplaceSourcesResponse"
+community: "marketplace_sources"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MarketplaceSourcesResponse
+  - community/marketplace_sources
 ---
 
 # MarketplaceSourcesResponse
 
 ## Connections
-- [[BaseModel_14]] - `inherits` [EXTRACTED]
+- [[BaseModel_5]] - `inherits` [EXTRACTED]
 - [[Which connectors mounted, and why the others did not.]] - `rationale_for` [EXTRACTED]
 - [[marketplace_connectorserver.py]] - `contains` [EXTRACTED]
 - [[marketplace_sources()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MarketplaceSourcesResponse
+#graphify/code #graphify/EXTRACTED #community/marketplace_sources

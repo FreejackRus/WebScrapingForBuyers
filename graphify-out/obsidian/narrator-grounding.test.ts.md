@@ -12,13 +12,13 @@ tags:
 # narrator-grounding.test.ts
 
 ## Connections
-- [[OllamaAnalysisNarrator]] - `imports` [EXTRACTED]
+- [[VllmAnalysisNarrator]] - `imports` [EXTRACTED]
 - [[context_1]] - `contains` [EXTRACTED]
 - [[mockReply()]] - `contains` [EXTRACTED]
-- [[offer_4]] - `contains` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
+- [[offer_3]] - `contains` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
+- [[vllm-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

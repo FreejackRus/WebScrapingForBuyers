@@ -12,7 +12,7 @@ tags:
 # .remove()
 
 ## Connections
-- [[dot-schedule()_1]] - `calls` [EXTRACTED]
+- [[dot-schedule()]] - `calls` [EXTRACTED]
 - [[WatchlistStore]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WatchlistStore

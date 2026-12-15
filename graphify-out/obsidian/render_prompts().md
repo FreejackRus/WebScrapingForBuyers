@@ -12,9 +12,9 @@ tags:
 # render_prompts()
 
 ## Connections
-- [[Any_28]] - `references` [EXTRACTED]
+- [[Any_27]] - `references` [EXTRACTED]
 - [[Map every case id to its rendered prompt (for orchestrators).]] - `rationale_for` [EXTRACTED]
-- [[main()_36]] - `calls` [EXTRACTED]
+- [[main()_33]] - `calls` [EXTRACTED]
 - [[model_routing_eval.py]] - `contains` [EXTRACTED]
 - [[render_prompt()]] - `calls` [EXTRACTED]
 

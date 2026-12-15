@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/server.py"
 type: "code"
-community: "raise_tool_error"
+community: "avito_connector/server.py"
 location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/avito_connector/serverpy
 ---
 
 # _blocked_error()
@@ -16,4 +16,4 @@ tags:
 - [[_raise_for_fetch_failure()]] - `calls` [EXTRACTED]
 - [[avito_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

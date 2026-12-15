@@ -1,18 +1,17 @@
 ---
 source_file: "apps/search/src/app.test.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L300"
+community: "packages_contracts_dist_index"
+location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/packages_contracts_dist_index
 ---
 
 # .search()
 
 ## Connections
-- [[dot-search()_9]] - `calls` [EXTRACTED]
-- [[RealTestSource]] - `method` [EXTRACTED]
+- [[TestSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

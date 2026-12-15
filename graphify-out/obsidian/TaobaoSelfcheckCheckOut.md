@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/models_output.py"
 type: "code"
-community: "taobao_connector/models_output.py"
+community: "taobao_connector/server.py"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao_connector/models_outputpy
+  - community/taobao_connector/serverpy
 ---
 
 # TaobaoSelfcheckCheckOut
@@ -16,4 +16,4 @@ tags:
 - [[Taobao sub-check entry.]] - `rationale_for` [EXTRACTED]
 - [[taobao_connectormodels_output.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao_connector/models_outputpy
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

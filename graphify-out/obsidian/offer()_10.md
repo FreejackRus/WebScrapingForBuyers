@@ -1,17 +1,17 @@
 ---
-source_file: "apps/web/src/widgets/search/workspace/ui/index.test.tsx"
+source_file: "apps/web/src/entities/offer/lib/table-filter.test.ts"
 type: "code"
-community: "packages_contracts_dist_index"
-location: "L30"
+community: "offers/ui/index.tsx"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offers/ui/indextsx
 ---
 
 # offer()
 
 ## Connections
-- [[workspaceuiindex.test.tsx]] - `contains` [EXTRACTED]
+- [[table-filter.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offers/ui/indextsx

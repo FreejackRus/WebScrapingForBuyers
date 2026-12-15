@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py"
 type: "code"
-community: "json"
+community: "wb_connector/server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/wb_connector/serverpy
 ---
 
 # seller_lookup.py
@@ -18,4 +18,4 @@ tags:
 - [[sys]] - `imports` [EXTRACTED]
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

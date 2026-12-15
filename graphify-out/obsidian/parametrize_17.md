@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_main.py"
+community: "test_card_rejects_non_numeric_ids"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mainpy
+  - community/test_card_rejects_non_numeric_ids
 ---
 
 # parametrize
 
 ## Connections
-- [[test_help_does_not_start_the_server()]] - `references` [EXTRACTED]
-- [[test_operator_subcommands_forward_their_arguments()]] - `references` [EXTRACTED]
-- [[test_unknown_argument_exits_with_error()]] - `references` [EXTRACTED]
+- [[test_card_rejects_non_numeric_ids()]] - `references` [EXTRACTED]
+- [[test_search_rejects_too_short_queries()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mainpy
+#graphify/code #graphify/EXTRACTED #community/test_card_rejects_non_numeric_ids

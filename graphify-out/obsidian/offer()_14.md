@@ -1,5 +1,5 @@
 ---
-source_file: "apps/search/src/domain/price-history.test.ts"
+source_file: "apps/search/src/domain/procurement-rank.test.ts"
 type: "code"
 community: "search-service.ts"
 location: "L6"
@@ -12,6 +12,6 @@ tags:
 # offer()
 
 ## Connections
-- [[price-history.test.ts]] - `contains` [EXTRACTED]
+- [[procurement-rank.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/search-servicets

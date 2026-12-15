@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[SearchWorkspace()]] - `imports` [EXTRACTED]
-- [[offer()_10]] - `contains` [EXTRACTED]
+- [[offer()_9]] - `contains` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_searchsnapshot]] - `imports` [EXTRACTED]

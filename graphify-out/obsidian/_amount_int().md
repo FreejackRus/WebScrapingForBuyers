@@ -12,7 +12,7 @@ tags:
 # _amount_int()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Read a price out of the presentational ``amount.intPart`` shape. This is the…]] - `rationale_for` [EXTRACTED]
 - [[_to_number()]] - `calls` [EXTRACTED]
 - [[parse_search()]] - `calls` [EXTRACTED]

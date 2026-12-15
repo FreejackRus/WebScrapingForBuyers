@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/cian-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
 type: "document"
-community: "_cian_selfcheck_impl"
-location: "L22"
+community: "marketplace_sources"
+location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/_cian_selfcheck_impl
+  - community/marketplace_sources
 ---
 
 # Tools available
 
 ## Connections
-- [[Cian Connector_1]] - `contains` [EXTRACTED]
-- [[cian_selfcheck()]] - `references` [INFERRED]
+- [[Lamoda Connector]] - `contains` [EXTRACTED]
+- [[lamoda_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/_cian_selfcheck_impl
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

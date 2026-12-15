@@ -12,7 +12,7 @@ tags:
 # .fetch()
 
 ## Connections
-- [[dot-callTool()]] - `calls` [INFERRED]
+- [[dot-callTool()_1]] - `calls` [INFERRED]
 - [[CardFacts]] - `references` [EXTRACTED]
 - [[OzonCardVerifier]] - `method` [EXTRACTED]
 - [[ozonCardFacts()]] - `calls` [EXTRACTED]

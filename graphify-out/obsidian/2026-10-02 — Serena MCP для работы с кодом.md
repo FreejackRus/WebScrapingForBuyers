@@ -2,7 +2,7 @@
 source_file: "docs/PROJECT_CONTEXT.md"
 type: "document"
 community: "Итерации"
-location: "L1402"
+location: "L1403"
 tags:
   - graphify/document
   - graphify/EXTRACTED

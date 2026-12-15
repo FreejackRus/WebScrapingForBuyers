@@ -18,7 +18,7 @@ tags:
 - [[LamodaSelfcheckCheckOut]] - `contains` [EXTRACTED]
 - [[LamodaSelfcheckResponse]] - `contains` [EXTRACTED]
 - [[LamodaSizeOut]] - `contains` [EXTRACTED]
-- [[MetaOut_10]] - `contains` [EXTRACTED]
+- [[MetaOut_8]] - `contains` [EXTRACTED]
 - [[Pydantic output models for the Lamoda MCP connector.]] - `rationale_for` [EXTRACTED]
 - [[lamoda_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[models.py]] - `imports_from` [EXTRACTED]

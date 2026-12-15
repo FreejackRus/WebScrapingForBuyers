@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[DetmirCardResponse]] - `uses` [INFERRED]
 - [[ProductIdentity]] - `uses` [INFERRED]
-- [[card()_2]] - `contains` [EXTRACTED]
-- [[card()_6]] - `indirect_call` [INFERRED]
+- [[card()_9]] - `contains` [EXTRACTED]
+- [[card()_5]] - `indirect_call` [INFERRED]
 - [[test_card_verification_records.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_card_verification_recordspy

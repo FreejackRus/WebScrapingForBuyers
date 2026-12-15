@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/card-verifiers.ts"
 type: "code"
-community: "card-verifiers.ts"
+community: "search/src/app.ts"
 location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/card-verifiersts
+  - community/search/src/appts
 ---
 
 # createCardVerifiersFromEnv()
@@ -19,4 +19,4 @@ tags:
 - [[card-verifiers.ts]] - `contains` [EXTRACTED]
 - [[searchsrcapp.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

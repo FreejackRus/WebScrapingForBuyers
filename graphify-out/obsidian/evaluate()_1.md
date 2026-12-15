@@ -2,7 +2,7 @@
 source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
 community: "compare-models.ts"
-location: "L136"
+location: "L134"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -15,7 +15,7 @@ tags:
 - [[analyzeSnapshot()]] - `calls` [EXTRACTED]
 - [[answerCopilot()]] - `calls` [EXTRACTED]
 - [[compare-models.ts]] - `contains` [EXTRACTED]
-- [[main()_20]] - `calls` [EXTRACTED]
+- [[main()_3]] - `calls` [EXTRACTED]
 - [[narratorFor()]] - `calls` [EXTRACTED]
 - [[recording()]] - `calls` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # ChallengeRequiredError
 
 ## Connections
-- [[dot-__init__()_29]] - `method` [EXTRACTED]
+- [[dot-__init__()_28]] - `method` [EXTRACTED]
 - [[dot-to_dict()]] - `method` [EXTRACTED]
 - [[A marketplace requires a user-mediated browser challenge completion.]] - `rationale_for` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
@@ -22,7 +22,7 @@ tags:
 - [[lamoda_search()]] - `uses` [INFERRED]
 - [[taobao()]] - `calls` [EXTRACTED]
 - [[taobao_card()]] - `uses` [INFERRED]
-- [[taobao_search()]] - `uses` [INFERRED]
+- [[taobao_search()_1]] - `uses` [INFERRED]
 - [[test_challenge_keeps_partial_results_and_recovers_only_failed_source()]] - `uses` [INFERRED]
 - [[test_challenge_required_error_is_machine_readable_and_retryable()]] - `uses` [INFERRED]
 - [[test_retained_challenge_has_explicit_expiry()]] - `uses` [INFERRED]

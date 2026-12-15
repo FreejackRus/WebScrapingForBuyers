@@ -12,7 +12,7 @@ tags:
 # wb()
 
 ## Connections
-- [[offer()_5]] - `calls` [EXTRACTED]
+- [[offer()_4]] - `calls` [EXTRACTED]
 - [[test_a_timeout_is_reported_as_a_timeout()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offer

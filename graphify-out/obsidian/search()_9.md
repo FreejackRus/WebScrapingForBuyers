@@ -2,18 +2,17 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
 type: "code"
 community: "search"
-location: "L89"
+location: "L104"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/search
 ---
 
 # search()
 
 ## Connections
-- [[offer()_5]] - `calls` [EXTRACTED]
-- [[test_default_comparison_omits_deselected_sources_but_explicit_request_is_rejected()]] - `indirect_call` [INFERRED]
-- [[test_selected_missing_connector_still_makes_default_comparison_partial()]] - `indirect_call` [INFERRED]
+- [[offer()_4]] - `calls` [EXTRACTED]
+- [[test_selected_missing_connector_still_makes_default_comparison_partial()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/search
+#graphify/code #graphify/EXTRACTED #community/search

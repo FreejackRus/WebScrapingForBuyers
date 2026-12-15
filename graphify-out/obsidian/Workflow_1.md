@@ -1,21 +1,23 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/compare-prices/SKILL.md"
+source_file: ".agents/skills/prototype/SKILL.md"
 type: "document"
-community: "Cross-Marketplace Price Comparison"
-location: "L84"
+community: "Prototyping Variants"
+location: "L33"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Cross-Marketplace_Price_Comparison
+  - graphify/EXTRACTED
+  - community/Prototyping_Variants
 ---
 
 # Workflow
 
 ## Connections
-- [[dot-retryable()]] - `references` [INFERRED]
-- [[Cross-Marketplace Price Comparison_1]] - `contains` [EXTRACTED]
-- [[compare_prices()]] - `references` [INFERRED]
-- [[compare_sources()]] - `references` [INFERRED]
-- [[compare_verify_offer()]] - `references` [INFERRED]
+- [[Phase 1 — Scope]] - `contains` [EXTRACTED]
+- [[Phase 2 — Recon]] - `contains` [EXTRACTED]
+- [[Phase 3 — Choose directions]] - `contains` [EXTRACTED]
+- [[Phase 4 — Build the picker harness]] - `contains` [EXTRACTED]
+- [[Phase 5 — Verify and hand off]] - `contains` [EXTRACTED]
+- [[Phase 6 — Promote on selection]] - `contains` [EXTRACTED]
+- [[Prototyping Variants]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/Cross-Marketplace_Price_Comparison
+#graphify/document #graphify/EXTRACTED #community/Prototyping_Variants

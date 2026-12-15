@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/netlab-price-feed.ts"
+source_file: "apps/analysis/src/application/narration-stats.ts"
 type: "code"
-community: "netlab-price-feed.ts"
-location: "L346"
+community: "narration-stats.ts"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/netlab-price-feedts
+  - community/narration-statsts
 ---
 
 # .constructor()
 
 ## Connections
-- [[NetlabPriceFeedAdapter]] - `method` [EXTRACTED]
+- [[NarrationStatsRecorder]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/netlab-price-feedts
+#graphify/code #graphify/EXTRACTED #community/narration-statsts

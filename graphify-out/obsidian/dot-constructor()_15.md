@@ -1,18 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/card-verifiers.ts"
+source_file: "apps/identity/src/infrastructure/memory-auth-store.ts"
 type: "code"
-community: "card-verifiers.ts"
-location: "L50"
+community: "memory-auth-store.ts"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/card-verifiersts
+  - community/memory-auth-storets
 ---
 
 # .constructor()
 
 ## Connections
-- [[MarketplaceToolCaller]] - `references` [EXTRACTED]
-- [[OzonCardVerifier]] - `method` [EXTRACTED]
+- [[MemoryAuthStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/EXTRACTED #community/memory-auth-storets

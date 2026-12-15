@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/aliexpress-connector/SKILL.md"
 type: "document"
-community: "aliexpress_selfcheck"
+community: "AliExpress connector"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - community/AliExpress_connector
 ---
 
 # How failures come back
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[AliExpress connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/EXTRACTED #community/AliExpress_connector

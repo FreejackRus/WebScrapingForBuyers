@@ -1,20 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_provenance.py"
 type: "code"
-community: "cmd_doctor"
-location: "L13"
+community: "test_check_provenance_gate.py"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cmd_doctor
+  - community/test_check_provenance_gatepy
 ---
 
 # main()
 
 ## Connections
-- [[Run the server, or the installdoctor CLI when a subcommand is given.…]] - `rationale_for` [EXTRACTED]
-- [[main()_4]] - `calls` [EXTRACTED]
-- [[marketplace_connector__main__.py]] - `contains` [EXTRACTED]
-- [[run_server()]] - `calls` [INFERRED]
+- [[check()_1]] - `calls` [EXTRACTED]
+- [[check_provenance.py]] - `contains` [EXTRACTED]
+- [[pins()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cmd_doctor
+#graphify/code #graphify/EXTRACTED #community/test_check_provenance_gatepy

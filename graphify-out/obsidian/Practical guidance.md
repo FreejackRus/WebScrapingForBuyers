@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "aliexpress_selfcheck"
+community: "Anti-bot reality, source by source"
 location: "L542"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/aliexpress_selfcheck
+  - community/Anti-bot_reality_source_by_source
 ---
 
 # Practical guidance
@@ -16,4 +16,4 @@ tags:
 - [[compare_prices()]] - `references` [INFERRED]
 - [[success()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/aliexpress_selfcheck
+#graphify/document #graphify/INFERRED #community/Anti-bot_reality_source_by_source

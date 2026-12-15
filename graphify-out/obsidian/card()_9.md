@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_decision_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_card_verification_records.py"
 type: "code"
-community: "test_card_verification_records.py"
-location: "L25"
+community: "detmir_connector/server.py"
+location: "L57"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_card_verification_recordspy
+  - graphify/EXTRACTED
+  - community/detmir_connector/serverpy
 ---
 
 # card()
 
 ## Connections
-- [[test_decision_inspect_accepts_canonical_detmir_url()]] - `indirect_call` [INFERRED]
-- [[test_decision_inspect_rejects_stray_digits_in_wildberries_input()]] - `indirect_call` [INFERRED]
+- [[DetmirCardResponse]] - `calls` [EXTRACTED]
+- [[test_detmir_fixture_product_is_unwrapped_for_price_and_identity()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

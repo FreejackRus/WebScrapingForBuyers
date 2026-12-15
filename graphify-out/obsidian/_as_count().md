@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Coerce a ratingreview count, tolerating 24 086 отзывов-style text. Parity…]] - `rationale_for` [EXTRACTED]
-- [[Fixed_20]] - `references` [INFERRED]
+- [[Fixed_18]] - `references` [INFERRED]
 - [[_search_ozon()]] - `calls` [EXTRACTED]
 - [[compare_connectorserver.py]] - `contains` [EXTRACTED]
 - [[Ключевые изменения выпуска]] - `references` [INFERRED]

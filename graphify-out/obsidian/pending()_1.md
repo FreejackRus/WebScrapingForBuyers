@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_browser_handoff.py"
 type: "code"
-community: "test_snapshot_and_resume_cannot_overlap"
+community: "mcp-core/tests/test_browser_handoff.py"
 location: "L192"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_snapshot_and_resume_cannot_overlap
+  - community/mcp-core/tests/test_browser_handoffpy
 ---
 
 # pending()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[test_caller_cancellation_cleans_worker_and_owned_page()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_snapshot_and_resume_cannot_overlap
+#graphify/code #graphify/EXTRACTED #community/mcp-core/tests/test_browser_handoffpy

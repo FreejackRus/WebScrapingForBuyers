@@ -1,18 +1,18 @@
 ---
 source_file: "apps/search/src/domain/offer-grouping.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "marketplace-relevance.ts"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/marketplace-relevancets
 ---
 
 # offerModelKey()
 
 ## Connections
-- [[compact()_1]] - `calls` [EXTRACTED]
+- [[compact()_2]] - `calls` [EXTRACTED]
 - [[matchedWildcardArticle()]] - `calls` [EXTRACTED]
 - [[normaliseArticleText()]] - `calls` [EXTRACTED]
 - [[offer-grouping.test.ts]] - `imports` [EXTRACTED]
@@ -20,4 +20,4 @@ tags:
 - [[wildcardArticleOf()]] - `calls` [EXTRACTED]
 - [[withGrouping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/marketplace-relevancets

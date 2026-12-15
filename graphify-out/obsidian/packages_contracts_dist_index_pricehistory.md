@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "useSearchStore"
+community: "citilink-agent.mjs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/citilink-agentmjs
 ---
 
 # packages_contracts_dist_index_pricehistory
@@ -14,4 +14,4 @@ tags:
 - [[price-history-store.ts]] - `imports` [EXTRACTED]
 - [[searchapiindex.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/useSearchStore
+#graphify/concept #graphify/EXTRACTED #community/citilink-agentmjs

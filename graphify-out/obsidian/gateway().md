@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[buildGatewayApp()]] - `calls` [EXTRACTED]
-- [[listen()]] - `calls` [EXTRACTED]
+- [[listen()_1]] - `calls` [EXTRACTED]
 - [[resilience.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/resiliencetestts

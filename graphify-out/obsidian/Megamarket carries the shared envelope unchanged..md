@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/models_output.py"
 type: "rationale"
-community: "megamarket_connector/server.py"
+community: "log_event"
 location: "L10"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/log_event
 ---
 
 # Megamarket carries the shared envelope unchanged.
 
 ## Connections
-- [[MetaOut_11]] - `rationale_for` [EXTRACTED]
+- [[MetaOut_9]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/log_event

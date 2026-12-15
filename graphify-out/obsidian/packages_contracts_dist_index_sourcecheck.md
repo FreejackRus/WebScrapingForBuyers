@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "SourceAdapter"
+community: "search/src/app.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # packages_contracts_dist_index_sourcecheck
@@ -14,4 +14,4 @@ tags:
 - [[source-monitor.test.ts]] - `imports` [EXTRACTED]
 - [[source-monitor.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SourceAdapter
+#graphify/concept #graphify/EXTRACTED #community/search/src/appts

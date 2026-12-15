@@ -12,7 +12,7 @@ tags:
 # DnsSearchResponse
 
 ## Connections
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_16]] - `inherits` [EXTRACTED]
 - [[dns_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[dns_connectorserver.py]] - `imports` [EXTRACTED]
 - [[dns_search()]] - `uses` [INFERRED]

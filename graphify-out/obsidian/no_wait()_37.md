@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[scenario()_68]] - `indirect_call` [INFERRED]
 - [[scenario()_91]] - `indirect_call` [INFERRED]
-- [[scenario()_90]] - `indirect_call` [INFERRED]
-- [[scenario()_89]] - `indirect_call` [INFERRED]
+- [[scenario()_87]] - `indirect_call` [INFERRED]
+- [[scenario()_86]] - `indirect_call` [INFERRED]
 - [[test_wb_search_storefront_uses_captured_v18_products()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_wb_search_storefront_uses_captured_v18_products

@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "log_event"
+community: "citilink_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/log_event
+  - community/citilink_connector/serverpy
 ---
 
 # tool
 
 ## Connections
-- [[ozon_card()]] - `references` [EXTRACTED]
-- [[ozon_reviews()]] - `references` [EXTRACTED]
-- [[ozon_search()]] - `references` [EXTRACTED]
+- [[citilink_card()]] - `references` [EXTRACTED]
+- [[citilink_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/log_event
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

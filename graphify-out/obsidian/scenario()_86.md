@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py"
 type: "code"
-community: "test_ozon_search_reports_actionable_cdp_block"
-location: "L420"
+community: "test_wb_search_storefront_uses_captured_v18_products"
+location: "L86"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/test_ozon_search_reports_actionable_cdp_block
+  - graphify/INFERRED
+  - community/test_wb_search_storefront_uses_captured_v18_products
 ---
 
 # scenario()
 
 ## Connections
-- [[blocked_fetch()]] - `indirect_call` [INFERRED]
-- [[test_ozon_search_reports_actionable_cdp_block()]] - `contains` [EXTRACTED]
+- [[fake_storefront()]] - `indirect_call` [INFERRED]
+- [[no_wait()_37]] - `indirect_call` [INFERRED]
+- [[test_wb_search_storefront_uses_captured_v18_products()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_ozon_search_reports_actionable_cdp_block
+#graphify/code #graphify/INFERRED #community/test_wb_search_storefront_uses_captured_v18_products

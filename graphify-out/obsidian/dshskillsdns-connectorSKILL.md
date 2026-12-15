@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/dns-connector/SKILL.md"
 type: "document"
-community: "dns_selfcheck"
+community: "DNS-Shop Connector"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/dns_selfcheck
+  - community/DNS-Shop_Connector
 ---
 
 # dsh/skills/dns-connector/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[DNS-Shop Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/dns_selfcheck
+#graphify/document #graphify/EXTRACTED #community/DNS-Shop_Connector

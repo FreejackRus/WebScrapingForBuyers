@@ -1,19 +1,18 @@
 ---
-source_file: "apps/gateway/src/resilience.test.ts"
+source_file: "apps/gateway/src/watchlist.test.ts"
 type: "code"
-community: "resilience.test.ts"
-location: "L15"
+community: "watchlist-checker.ts"
+location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/resiliencetestts
+  - community/watchlist-checkerts
 ---
 
 # listen()
 
 ## Connections
-- [[gateway()]] - `calls` [EXTRACTED]
 - [[listen()]] - `calls` [EXTRACTED]
-- [[resilience.test.ts]] - `contains` [EXTRACTED]
+- [[watchlist.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/resiliencetestts
+#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts

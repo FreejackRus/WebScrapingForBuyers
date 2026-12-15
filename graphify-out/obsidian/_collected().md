@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Ask pytest how many tests the documented selection collects.]] - `rationale_for` [EXTRACTED]
 - [[check_test_count.py]] - `contains` [EXTRACTED]
-- [[main()_22]] - `calls` [EXTRACTED]
+- [[main()_17]] - `calls` [EXTRACTED]
 - [[test_partial_collection_with_errors_is_not_a_valid_count()]] - `calls` [EXTRACTED]
 - [[test_successful_collection_returns_selected_count()]] - `calls` [EXTRACTED]
 

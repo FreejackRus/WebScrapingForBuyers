@@ -1,18 +1,20 @@
 ---
-source_file: "apps/search/src/application/disabled-sources.test.ts"
+source_file: "apps/search/src/application/search-service.test.ts"
 type: "code"
-community: "search-service.ts"
-location: "L12"
+community: "packages_contracts_dist_index"
+location: "L360"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/search-servicets
+  - community/packages_contracts_dist_index
 ---
 
 # setup()
 
 ## Connections
 - [[SearchService]] - `calls` [EXTRACTED]
-- [[applicationdisabled-sources.test.ts]] - `contains` [EXTRACTED]
+- [[offer()_5]] - `calls` [EXTRACTED]
+- [[search-service.test.ts]] - `contains` [EXTRACTED]
+- [[source()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/search-servicets
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

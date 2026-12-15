@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "cian_connector/settings.py"
+community: "citilink_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cian_connector/settingspy
+  - community/citilink_connector/settingspy
 ---
 
 # BaseSettings
 
 ## Connections
-- [[CianSettings]] - `inherits` [EXTRACTED]
+- [[CitilinkSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cian_connector/settingspy
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/settingspy

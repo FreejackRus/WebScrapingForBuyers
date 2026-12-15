@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.1.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "citilink_card"
-location: "L25"
+community: "[1.5.0] — 2026-08-16"
+location: "L914"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/150__2026-08-16
 ---
 
 # Changed
 
 ## Connections
-- [[v2.1.0]] - `contains` [EXTRACTED]
+- [[1.5.0 — 2026-08-16]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/citilink_card
+#graphify/document #graphify/EXTRACTED #community/150__2026-08-16

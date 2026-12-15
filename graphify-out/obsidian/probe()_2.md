@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check.py"
 type: "code"
-community: "StdioProbe"
-location: "L27"
+community: "e2e_stdio_check.py"
+location: "L87"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioProbe
+  - community/e2e_stdio_checkpy
 ---
 
 # probe()
 
 ## Connections
-- [[StdioProbe]] - `calls` [EXTRACTED]
-- [[_probe()]] - `calls` [EXTRACTED]
-- [[e2e_stdio_check_docker.py]] - `contains` [EXTRACTED]
-- [[main()_26]] - `calls` [EXTRACTED]
+- [[e2e_stdio_check.py]] - `contains` [EXTRACTED]
+- [[main()_19]] - `calls` [EXTRACTED]
+- [[test_probe_checks_running_version()]] - `calls` [EXTRACTED]
+- [[validate_sources()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioProbe
+#graphify/code #graphify/EXTRACTED #community/e2e_stdio_checkpy

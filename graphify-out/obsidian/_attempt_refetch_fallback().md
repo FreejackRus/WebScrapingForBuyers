@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py"
 type: "code"
-community: "citilink_card"
+community: "wb_connector/server.py"
 location: "L1902"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/wb_connector/serverpy
 ---
 
 # _attempt_refetch_fallback()
@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[_polite_wait()]] - `calls` [EXTRACTED]
 - [[_search_via_storefront()]] - `contains` [EXTRACTED]
-- [[open_page()]] - `calls` [EXTRACTED]
+- [[open_page()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

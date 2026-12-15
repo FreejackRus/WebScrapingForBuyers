@@ -17,8 +17,8 @@ tags:
 - [[__init__()_3]] - `contains` [EXTRACTED]
 - [[initialize()]] - `contains` [EXTRACTED]
 - [[list_tools()]] - `contains` [EXTRACTED]
-- [[parametrize_30]] - `references` [EXTRACTED]
-- [[probe()_4]] - `calls` [EXTRACTED]
+- [[parametrize_26]] - `references` [EXTRACTED]
+- [[probe()_2]] - `calls` [EXTRACTED]
 - [[stdio()]] - `indirect_call` [INFERRED]
 - [[test_e2e_stdio_check.py]] - `contains` [EXTRACTED]
 

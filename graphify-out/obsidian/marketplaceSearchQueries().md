@@ -2,7 +2,7 @@
 source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
 community: "mcp-marketplace-adapter.ts"
-location: "L686"
+location: "L696"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[dot-collect()]] - `calls` [EXTRACTED]
+- [[dot-search()_12]] - `calls` [EXTRACTED]
 - [[dot-search()_6]] - `calls` [EXTRACTED]
-- [[dot-search()_7]] - `calls` [EXTRACTED]
 - [[2026-10-28 — источники после запуска; «—» в запросах к площадкам]] - `references` [INFERRED]
 - [[citilink-agent-adapter.ts]] - `imports` [EXTRACTED]
 - [[collapseWs()_1]] - `calls` [EXTRACTED]

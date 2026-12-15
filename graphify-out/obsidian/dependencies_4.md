@@ -1,29 +1,18 @@
 ---
-source_file: "apps/analysis/package.json"
+source_file: "mcp-servers/ru-marketplace-mcp/package.json"
 type: "code"
-community: "dependencies"
-location: "L13"
+community: "ru-marketplace-mcp/package.json"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dependencies
+  - community/ru-marketplace-mcp/packagejson
 ---
 
 # dependencies
 
 ## Connections
-- [[@deepseek-aicordis_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-agent_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-agent-loop_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-llm_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-session_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-session-projection_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-system-prompt_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-tool-executor-native_1]] - `contains` [EXTRACTED]
-- [[@deepseek-aidsh-tools_1]] - `contains` [EXTRACTED]
-- [[@peremenacontracts_7]] - `contains` [EXTRACTED]
-- [[@peremenaservice-kit_7]] - `contains` [EXTRACTED]
-- [[analysispackage.json]] - `contains` [EXTRACTED]
-- [[fastify_7]] - `contains` [EXTRACTED]
+- [[jsdom]] - `contains` [EXTRACTED]
+- [[ru-marketplace-mcppackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dependencies
+#graphify/code #graphify/EXTRACTED #community/ru-marketplace-mcp/packagejson

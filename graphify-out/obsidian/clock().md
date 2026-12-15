@@ -16,7 +16,7 @@ tags:
 - [[Controllable monotonic clock for the cache module.]] - `rationale_for` [EXTRACTED]
 - [[__init__()_2]] - `contains` [EXTRACTED]
 - [[advance()]] - `contains` [EXTRACTED]
-- [[fixture_6]] - `references` [EXTRACTED]
+- [[fixture_7]] - `references` [EXTRACTED]
 - [[test_cache.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Clock

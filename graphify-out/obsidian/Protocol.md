@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "transport/__init__.py"
+community: "get_text_budgeted"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transport/__init__py
+  - community/get_text_budgeted
 ---
 
 # Protocol
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[PoliteGate]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/get_text_budgeted

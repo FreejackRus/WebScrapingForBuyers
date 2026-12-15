@@ -48,6 +48,7 @@ tags:
 - [[SearchSourcesResponse]] - `contains` [EXTRACTED]
 - [[SessionUser]] - `contains` [EXTRACTED]
 - [[SourceCheck]] - `contains` [EXTRACTED]
+- [[SourceCheckOutcome]] - `contains` [EXTRACTED]
 - [[SourceHealth]] - `contains` [EXTRACTED]
 - [[SourceHealthReport]] - `contains` [EXTRACTED]
 - [[SourceState]] - `contains` [EXTRACTED]

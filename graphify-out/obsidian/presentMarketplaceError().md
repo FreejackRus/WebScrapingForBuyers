@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-collect()]] - `calls` [EXTRACTED]
-- [[dot-search()_8]] - `calls` [EXTRACTED]
+- [[dot-search()_7]] - `calls` [EXTRACTED]
 - [[isAntibotTransportError()]] - `calls` [EXTRACTED]
 - [[isAvitoPowError()]] - `calls` [EXTRACTED]
 - [[isMegamarketWafError()]] - `calls` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # _is_empty()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[merge_card_collections()]] - `calls` [EXTRACTED]
 - [[ssr.py]] - `contains` [EXTRACTED]
 

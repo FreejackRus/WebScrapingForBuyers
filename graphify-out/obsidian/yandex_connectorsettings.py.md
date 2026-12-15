@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/settings.py"
 type: "code"
-community: "functools"
+community: "yandex_connector/settings.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/yandex_connector/settingspy
 ---
 
 # yandex_connector/settings.py
@@ -22,4 +22,4 @@ tags:
 - [[yandex-connectorteststest_settings_secrets.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/yandex_connector/settingspy

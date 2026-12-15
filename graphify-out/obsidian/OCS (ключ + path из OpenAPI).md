@@ -1,12 +1,12 @@
 ---
 source_file: "docs/DISTRIBUTORS.md"
 type: "document"
-community: "SourceAdapter"
+community: "Как получить доступ"
 location: "L67"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/Как_получить_доступ
 ---
 
 # OCS (ключ + path из OpenAPI)
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Как получить доступ]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/SourceAdapter
+#graphify/document #graphify/EXTRACTED #community/Как_получить_доступ

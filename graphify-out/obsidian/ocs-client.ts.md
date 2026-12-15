@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/ocs-client.ts"
 type: "code"
-community: "b2b-distributor-adapter.ts"
+community: "storefront-distributor-adapter.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/b2b-distributor-adapterts
+  - community/storefront-distributor-adapterts
 ---
 
 # ocs-client.ts
@@ -16,14 +16,14 @@ tags:
 - [[OCS_API_URL_TEST]] - `contains` [EXTRACTED]
 - [[OcsConfig]] - `contains` [EXTRACTED]
 - [[OcsProduct]] - `contains` [EXTRACTED]
-- [[asArray()_1]] - `contains` [EXTRACTED]
+- [[asArray()]] - `contains` [EXTRACTED]
 - [[b2b-distributor-adapter.test.ts]] - `imports_from` [EXTRACTED]
 - [[b2b-distributor-adapter.ts]] - `imports_from` [EXTRACTED]
-- [[baseOf()_1]] - `contains` [EXTRACTED]
+- [[baseOf()]] - `contains` [EXTRACTED]
 - [[buildSearchUrl()]] - `contains` [EXTRACTED]
 - [[deepFindArray()]] - `contains` [EXTRACTED]
-- [[matchKind()_1]] - `contains` [EXTRACTED]
-- [[nested()_1]] - `contains` [EXTRACTED]
+- [[matchKind()]] - `contains` [EXTRACTED]
+- [[nested()]] - `contains` [EXTRACTED]
 - [[num()]] - `contains` [EXTRACTED]
 - [[ocsConfigFromEnv()]] - `contains` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
@@ -35,4 +35,4 @@ tags:
 - [[searchOcs()]] - `contains` [EXTRACTED]
 - [[str()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/b2b-distributor-adapterts
+#graphify/code #graphify/EXTRACTED #community/storefront-distributor-adapterts

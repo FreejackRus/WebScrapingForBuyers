@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/widgets/analysis/copilot/ui/index.tsx"
 type: "code"
-community: "useSearchStore"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/useUserStore
 ---
 
 # copilot/ui/index.tsx
@@ -26,4 +26,4 @@ tags:
 - [[useSearchStore]] - `imports` [EXTRACTED]
 - [[useUserStore]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useSearchStore
+#graphify/code #graphify/EXTRACTED #community/useUserStore

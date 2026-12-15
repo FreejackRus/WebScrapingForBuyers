@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/package.json"
 type: "concept"
-community: "packages_contracts_dist_index"
+community: "product-from-query.ts"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/product-from-queryts
 ---
 
 # exceljs
@@ -16,4 +16,4 @@ tags:
 - [[export-service.ts]] - `imports_from` [EXTRACTED]
 - [[searchpackage.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/concept #graphify/EXTRACTED #community/product-from-queryts

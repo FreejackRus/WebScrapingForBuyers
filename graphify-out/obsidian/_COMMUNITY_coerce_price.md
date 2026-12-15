@@ -1,13 +1,13 @@
 ---
 type: community
-cohesion: 0.09
-members: 32
+cohesion: 0.10
+members: 31
 ---
 
 # coerce_price
 
-**Cohesion:** 0.09 - loosely connected
-**Members:** 32 nodes
+**Cohesion:** 0.10 - loosely connected
+**Members:** 31 nodes
 
 ## Members
 - [[A dead listing rendered as 0 must not win a cheapest comparison.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_resilience.py
@@ -20,9 +20,7 @@ members: 32
 - [[Fixed_1]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Marketplaces print the discount badge as -500 ₽ next to the real price. The…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_resilience.py
 - [[What this codebase cares about]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
-- [[1.3.0 — 2026-07-30]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[1.4.1 — 2026-08-08]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
-- [[_parsed()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[`isinstance(True, int)` is True in Python; a flag must not become a count.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_resilience.py
 - [[`json.loads` accepts NaN and Infinity by default, so both arrive from the wire,…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_resilience.py
 - [[coerce_int()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/resilience.py
@@ -41,6 +39,7 @@ members: 32
 - [[Добавлено_1]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Добавлено_2]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Исправлено]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Исправлено_1]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Что важно в этой кодовой базе]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 
 ## Live Query (requires Dataview plugin)
@@ -54,29 +53,30 @@ SORT file.name ASC
 - 12 edges to [[_COMMUNITY_test_resilience.py]]
 - 10 edges to [[_COMMUNITY_test_resilience_properties.py]]
 - 7 edges to [[_COMMUNITY_resilience.py]]
+- 4 edges to [[_COMMUNITY_Changelog]]
 - 3 edges to [[_COMMUNITY_Architecture]]
 - 3 edges to [[_COMMUNITY_Adding a marketplace]]
 - 3 edges to [[_COMMUNITY_Fixed]]
-- 3 edges to [[_COMMUNITY_Changelog]]
-- 2 edges to [[_COMMUNITY_prices_from_tile]]
 - 2 edges to [[_COMMUNITY_TransportDownError]]
 - 2 edges to [[_COMMUNITY_RELEASE NOTES — v1.4.1 (2026-08-08)]]
+- 2 edges to [[_COMMUNITY_prices_from_tile]]
 - 2 edges to [[_COMMUNITY_v1.3.0 — MPStats и разбор аудита]]
 - 2 edges to [[_COMMUNITY_get_text_budgeted]]
-- 2 edges to [[_COMMUNITY_log_event]]
 - 2 edges to [[_COMMUNITY_success]]
-- 2 edges to [[_COMMUNITY_compare_prices]]
+- 2 edges to [[_COMMUNITY_marketplace_sources]]
+- 2 edges to [[_COMMUNITY_log_event]]
 - 1 edge to [[_COMMUNITY_procurement-dialogue.ts]]
 - 1 edge to [[_COMMUNITY_PULL_REQUEST_TEMPLATE]]
+- 1 edge to [[_COMMUNITY_Pacer]]
 - 1 edge to [[_COMMUNITY_test_search_parser_live.py]]
-- 1 edge to [[_COMMUNITY_dom.py]]
+- 1 edge to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
 - 1 edge to [[_COMMUNITY_Contributing]]
 - 1 edge to [[_COMMUNITY_Участие в проекте]]
 
 ## Top bridge nodes
-- [[coerce_price()]] - degree 37, connects to 13 communities
-- [[coerce_int()]] - degree 23, connects to 6 communities
+- [[coerce_price()]] - degree 37, connects to 12 communities
+- [[coerce_int()]] - degree 23, connects to 5 communities
 - [[Added]] - degree 6, connects to 4 communities
-- [[Добавлено_1]] - degree 6, connects to 3 communities
-- [[Context]] - degree 5, connects to 3 communities
+- [[Добавлено_1]] - degree 6, connects to 4 communities
+- [[Исправлено]] - degree 6, connects to 3 communities

@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/src/application/narration-stats.ts"
+source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
-community: "narration-stats.ts"
-location: "L9"
+community: "mcp-marketplace-adapter.ts"
+location: "L251"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/narration-statsts
+  - community/mcp-marketplace-adapterts
 ---
 
 # .constructor()
 
 ## Connections
-- [[NarrationStatsRecorder]] - `method` [EXTRACTED]
+- [[MarketplaceMcpClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/narration-statsts
+#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts

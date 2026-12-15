@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/compare-prices/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
 type: "document"
-community: "Cross-Marketplace Price Comparison"
+community: "Detsky Mir Connector"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cross-Marketplace_Price_Comparison
+  - community/Detsky_Mir_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[Cross-Marketplace Price Comparison_1]] - `contains` [EXTRACTED]
+- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cross-Marketplace_Price_Comparison
+#graphify/document #graphify/EXTRACTED #community/Detsky_Mir_Connector

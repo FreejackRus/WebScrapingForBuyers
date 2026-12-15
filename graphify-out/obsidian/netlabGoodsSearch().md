@@ -12,10 +12,10 @@ tags:
 # netlabGoodsSearch()
 
 ## Connections
-- [[asArray()]] - `calls` [EXTRACTED]
-- [[baseOf()]] - `calls` [EXTRACTED]
+- [[asArray()_1]] - `calls` [EXTRACTED]
+- [[baseOf()_1]] - `calls` [EXTRACTED]
 - [[fetchJson()]] - `calls` [EXTRACTED]
-- [[nested()]] - `calls` [EXTRACTED]
+- [[nested()_1]] - `calls` [EXTRACTED]
 - [[netlab-client.ts]] - `contains` [EXTRACTED]
 - [[parseGoods()]] - `indirect_call` [INFERRED]
 - [[searchNetlab()]] - `calls` [EXTRACTED]

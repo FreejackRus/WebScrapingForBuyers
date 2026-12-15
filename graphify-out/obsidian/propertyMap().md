@@ -12,8 +12,8 @@ tags:
 # propertyMap()
 
 ## Connections
-- [[asArray()]] - `calls` [EXTRACTED]
-- [[nested()]] - `calls` [EXTRACTED]
+- [[asArray()_1]] - `calls` [EXTRACTED]
+- [[nested()_1]] - `calls` [EXTRACTED]
 - [[netlab-client.ts]] - `contains` [EXTRACTED]
 - [[parseGoods()]] - `calls` [EXTRACTED]
 

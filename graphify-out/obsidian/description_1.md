@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "mcp-servers/ru-marketplace-mcp/server.json"
 type: "code"
-community: "aliexpress_connector/server.py"
+community: "server.json"
+location: "L4"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/serverjson
 ---
 
 # description
 
 ## Connections
-- [[aliexpress_card()]] - `references` [EXTRACTED]
-- [[aliexpress_search()]] - `references` [EXTRACTED]
+- [[server.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/serverjson

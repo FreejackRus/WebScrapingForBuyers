@@ -1,13 +1,13 @@
 ---
 type: community
-cohesion: 0.20
-members: 10
+cohesion: 0.22
+members: 9
 ---
 
 # test_distribution_contract.py
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.22 - loosely connected
+**Members:** 9 nodes
 
 ## Members
 - [[Keep standalone-install documentation aligned with package metadata.]] - rationale - mcp-servers/ru-marketplace-mcp/scripts/test_distribution_contract.py
@@ -19,7 +19,6 @@ members: 10
 - [[test_deployment_documents_supported_install_commands()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_distribution_contract.py
 - [[test_distribution_contract.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_distribution_contract.py
 - [[test_entrypoint_examples_launch_their_declared_console_script()]] - code - mcp-servers/ru-marketplace-mcp/scripts/test_distribution_contract.py
-- [[tomllib]] - concept
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,19 +28,12 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_test_dependency_parity.py]]
-- 1 edge to [[_COMMUNITY_ozon-connectorteststest_server.py]]
-- 1 edge to [[_COMMUNITY_compare-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_test_dependency_parity.py]]
 - 1 edge to [[_COMMUNITY_check_no_print.py]]
 - 1 edge to [[_COMMUNITY_json]]
-- 1 edge to [[_COMMUNITY_pathlib]]
 - 1 edge to [[_COMMUNITY_e2e_stdio_check.py]]
-- 1 edge to [[_COMMUNITY_test_helpers.py]]
-- 1 edge to [[_COMMUNITY_detmir-connectorteststest_server.py]]
-- 1 edge to [[_COMMUNITY_test_skills_parity.py]]
-- 1 edge to [[_COMMUNITY_yandex-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_pathlib]]
 
 ## Top bridge nodes
-- [[tomllib]] - degree 9, connects to 8 communities
-- [[test_distribution_contract.py]] - degree 11, connects to 2 communities
+- [[test_distribution_contract.py]] - degree 11, connects to 3 communities
 - [[ast]] - degree 3, connects to 2 communities

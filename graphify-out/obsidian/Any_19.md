@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_output_schema.py"
+community: "log_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_output_schemapy
+  - community/log_event
 ---
 
 # Any
 
 ## Connections
-- [[compact_output_schema()]] - `references` [EXTRACTED]
+- [[log_event()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_output_schemapy
+#graphify/code #graphify/EXTRACTED #community/log_event

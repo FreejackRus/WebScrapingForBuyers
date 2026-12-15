@@ -1,13 +1,13 @@
 ---
 type: community
-cohesion: 0.20
-members: 10
+cohesion: 0.18
+members: 11
 ---
 
 # Model routing protocol (v1, 2026-09-13)
 
-**Cohesion:** 0.20 - loosely connected
-**Members:** 10 nodes
+**Cohesion:** 0.18 - loosely connected
+**Members:** 11 nodes
 
 ## Members
 - [[1. Что оценивается]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
@@ -16,6 +16,7 @@ members: 10
 - [[3. Повторности]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
 - [[4. Формат обмена с оркестратором]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
 - [[5. Метрики — не схлопывать в одну оценку]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
+- [[6. Как интерпретировать расхождения]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
 - [[7. Ограничения раннера]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
 - [[8. Датированные прогоны]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
 - [[MODEL_ROUTING_PROTOCOL]] - document - mcp-servers/ru-marketplace-mcp/work/evals/MODEL_ROUTING_PROTOCOL.md
@@ -29,7 +30,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_compare_prices]]
+- 2 edges to [[_COMMUNITY_marketplace_sources]]
 
 ## Top bridge nodes
-- [[Model routing protocol (v1, 2026-09-13)]] - degree 9, connects to 1 community
+- [[6. Как интерпретировать расхождения]] - degree 3, connects to 1 community

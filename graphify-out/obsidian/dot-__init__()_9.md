@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
 type: "code"
-community: "citilink_card"
-location: "L489"
+community: "_FakeResponse"
+location: "L523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/_FakeResponse
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_10]] - `calls` [EXTRACTED]
-- [[NavBlocked]] - `method` [EXTRACTED]
+- [[_FakeOzonItem]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/_FakeResponse

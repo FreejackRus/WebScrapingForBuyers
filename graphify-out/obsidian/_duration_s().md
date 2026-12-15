@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/browser_handoff.py"
 type: "code"
-community: "browser_handoff.py"
+community: "handoff_diagnostics"
 location: "L76"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser_handoffpy
+  - community/handoff_diagnostics
 ---
 
 # _duration_s()
@@ -18,4 +18,4 @@ tags:
 - [[handoff_diagnostics()]] - `calls` [EXTRACTED]
 - [[read_with_handoff()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser_handoffpy
+#graphify/code #graphify/EXTRACTED #community/handoff_diagnostics

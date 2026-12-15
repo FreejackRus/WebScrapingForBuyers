@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/dns-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/taobao-connector/SKILL.md"
 type: "document"
-community: "dns_selfcheck"
-location: "L17"
+community: "Taobao Connector"
+location: "L18"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/dns_selfcheck
+  - community/Taobao_Connector
 ---
 
 # Tools available
 
 ## Connections
-- [[DNS-Shop Connector]] - `contains` [EXTRACTED]
-- [[dns_selfcheck()]] - `references` [INFERRED]
+- [[Taobao Connector_1]] - `contains` [EXTRACTED]
+- [[taobao_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/dns_selfcheck
+#graphify/document #graphify/EXTRACTED #community/Taobao_Connector

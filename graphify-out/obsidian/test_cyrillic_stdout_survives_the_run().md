@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[The regression cp1251 decoding used to kill jsdom tests on Windows.]] - `rationale_for` [EXTRACTED]
-- [[_extract()_11]] - `calls` [EXTRACTED]
+- [[_extract()_9]] - `calls` [EXTRACTED]
 - [[test_domtest_utf8.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pytest

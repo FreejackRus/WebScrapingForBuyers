@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/marketplace/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/aliexpress-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L65"
+community: "AliExpress connector"
+location: "L84"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/AliExpress_connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Unified Marketplace Server_1]] - `contains` [EXTRACTED]
+- [[AliExpress connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/AliExpress_connector

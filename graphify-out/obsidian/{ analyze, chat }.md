@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/store/context.test.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L2"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # { analyze, chat }
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[storecontext.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

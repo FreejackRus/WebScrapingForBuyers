@@ -1,22 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/__main__.py"
 type: "code"
-community: "test_stdio_probe.py"
-location: "L79"
+community: "dns_connector/__main__.py"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_stdio_probepy
+  - community/dns_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[e2e_stdio_check_docker.py]] - `contains` [EXTRACTED]
-- [[probe()_2]] - `calls` [EXTRACTED]
-- [[test_docker_probe_rejects_call_errors()]] - `calls` [EXTRACTED]
-- [[test_docker_probe_rejects_wrong_or_missing_versions()]] - `calls` [EXTRACTED]
-- [[test_docker_probe_requires_expected_version_before_starting()]] - `calls` [EXTRACTED]
-- [[test_docker_timeout_attempts_container_removal()]] - `calls` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._6]] - `rationale_for` [EXTRACTED]
+- [[dns_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/test_stdio_probepy
+#graphify/code #graphify/EXTRACTED #community/dns_connector/__main__py

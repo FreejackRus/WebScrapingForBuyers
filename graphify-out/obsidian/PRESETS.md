@@ -2,7 +2,7 @@
 source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
 community: "compare-models.ts"
-location: "L30"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED

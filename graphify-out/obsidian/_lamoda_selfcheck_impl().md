@@ -18,6 +18,6 @@ tags:
 - [[_graphql_card()]] - `calls` [EXTRACTED]
 - [[lamoda_connectorserver.py]] - `contains` [EXTRACTED]
 - [[lamoda_selfcheck()]] - `calls` [EXTRACTED]
-- [[missing_required_families()_2]] - `calls` [EXTRACTED]
+- [[missing_required_families()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy

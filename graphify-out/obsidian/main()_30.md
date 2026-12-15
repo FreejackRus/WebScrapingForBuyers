@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/_win_job_runner.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/__main__.py"
 type: "code"
-community: "_win_job_runner.py"
-location: "L55"
+community: "taobao_connector/__main__.py"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_win_job_runnerpy
+  - community/taobao_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[_ExtendedLimits]] - `calls` [EXTRACTED]
-- [[_win_job_runner.py]] - `contains` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._10]] - `rationale_for` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
+- [[taobao_connector__main__.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_win_job_runnerpy
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/__main__py

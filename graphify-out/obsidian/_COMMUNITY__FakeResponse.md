@@ -10,8 +10,8 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-__init__()_5]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
-- [[dot-__init__()_6]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
+- [[dot-__init__()_7]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
+- [[dot-__init__()_8]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
 - [[dot-close()]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
 - [[dot-close()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py
 - [[dot-get()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py

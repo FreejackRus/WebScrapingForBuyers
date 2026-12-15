@@ -42,12 +42,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_transport__init__.py]]
 - 2 edges to [[_COMMUNITY_TransportDownError]]
+- 2 edges to [[_COMMUNITY_transport__init__.py]]
 - 1 edge to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
+- 1 edge to [[_COMMUNITY_types]]
+- 1 edge to [[_COMMUNITY_test_handoff_liveness_consistency.py]]
 
 ## Top bridge nodes
-- [[test_handoff_reporting.py]] - degree 20, connects to 5 communities
+- [[test_handoff_reporting.py]] - degree 20, connects to 6 communities
 - [[test_an_unknown_handle_stays_opaque_but_an_expired_one_explains()]] - degree 5, connects to 1 community

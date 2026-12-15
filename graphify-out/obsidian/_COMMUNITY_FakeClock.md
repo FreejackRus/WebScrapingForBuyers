@@ -10,7 +10,7 @@ members: 6
 **Members:** 6 nodes
 
 ## Members
-- [[dot-__call__()_2]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
+- [[dot-__call__()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
 - [[dot-__init__()_19]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
 - [[dot-advance()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py
 - [[dot-sleep()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_pacing.py

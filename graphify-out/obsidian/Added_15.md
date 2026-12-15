@@ -1,19 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "compare_prices"
-location: "L756"
+community: "Fixed"
+location: "L1073"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/compare_prices
+  - graphify/EXTRACTED
+  - community/Fixed
 ---
 
 # Added
 
 ## Connections
-- [[1.7.0 — 2026-09-09]] - `contains` [EXTRACTED]
-- [[compare_prices()]] - `references` [INFERRED]
-- [[marketplace_sources()]] - `references` [INFERRED]
+- [[1.4.0 — 2026-08-08]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/EXTRACTED #community/Fixed

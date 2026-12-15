@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/tests/test_server.py"
 type: "code"
-community: "test_selfcheck_runs_the_shape_canary_past_hidden_challenge_text"
+community: "taobao-connector/tests/test_server.py"
 location: "L565"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_selfcheck_runs_the_shape_canary_past_hidden_challenge_text
+  - community/taobao-connector/tests/test_serverpy
 ---
 
 # test_selfcheck_runs_the_shape_canary_past_hidden_challenge_text()
@@ -16,4 +16,4 @@ tags:
 - [[_patch_render()]] - `calls` [EXTRACTED]
 - [[taobao-connectorteststest_server.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_selfcheck_runs_the_shape_canary_past_hidden_challenge_text
+#graphify/code #graphify/EXTRACTED #community/taobao-connector/tests/test_serverpy

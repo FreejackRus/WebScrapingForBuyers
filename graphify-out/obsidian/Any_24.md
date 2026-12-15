@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "resolve_image_delivery"
+community: "prices_from_tile"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/resolve_image_delivery
+  - community/prices_from_tile
 ---
 
 # Any
 
 ## Connections
-- [[dot-as_dict()_1]] - `references` [EXTRACTED]
+- [[prices_from_tile()]] - `references` [EXTRACTED]
+- [[title_from_tile()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/resolve_image_delivery
+#graphify/code #graphify/EXTRACTED #community/prices_from_tile

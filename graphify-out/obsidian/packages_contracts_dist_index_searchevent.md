@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "useSearchStore"
+community: "useUserStore"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/useUserStore
 ---
 
 # packages_contracts_dist_index_searchevent
@@ -15,4 +15,4 @@ tags:
 - [[searchapiindex.ts]] - `imports` [EXTRACTED]
 - [[searchstoreindex.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/useSearchStore
+#graphify/concept #graphify/EXTRACTED #community/useUserStore

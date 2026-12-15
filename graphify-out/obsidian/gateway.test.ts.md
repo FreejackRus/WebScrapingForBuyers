@@ -12,7 +12,7 @@ tags:
 # gateway.test.ts
 
 ## Connections
-- [[apps_7]] - `contains` [EXTRACTED]
+- [[apps_8]] - `contains` [EXTRACTED]
 - [[buildGatewayApp()]] - `imports` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[present.ts]] - `imports_from` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "json"
+community: "chrome_cdp.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/json
+  - community/chrome_cdppy
 ---
 
 # urllib_parse
@@ -28,4 +28,4 @@ tags:
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/json
+#graphify/concept #graphify/EXTRACTED #community/chrome_cdppy

@@ -12,7 +12,7 @@ tags:
 # _is_punish()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[The x5sec challenge page is a transport verdict, not data.]] - `rationale_for` [EXTRACTED]
 - [[_aliexpress_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[_cdp_card()]] - `calls` [EXTRACTED]

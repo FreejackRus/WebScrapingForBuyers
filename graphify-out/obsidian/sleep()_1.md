@@ -1,19 +1,18 @@
 ---
-source_file: "apps/gateway/src/watchlist-checker.ts"
+source_file: "scripts/eval-search.mjs"
 type: "code"
-community: "watchlist-checker.ts"
-location: "L15"
+community: "eval-search.mjs"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/eval-searchmjs
 ---
 
 # sleep()
 
 ## Connections
-- [[runWatchSearch()]] - `calls` [EXTRACTED]
-- [[startWatchlistScheduler()]] - `calls` [EXTRACTED]
-- [[watchlist-checker.ts]] - `contains` [EXTRACTED]
+- [[eval-search.mjs]] - `contains` [EXTRACTED]
+- [[run()_6]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/eval-searchmjs

@@ -1,18 +1,19 @@
 ---
-source_file: "apps/search/src/application/quality-eval.ts"
+source_file: "apps/gateway/src/watchlist.ts"
 type: "code"
-community: "quality-eval.ts"
-location: "L201"
+community: "WatchlistStore"
+location: "L117"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/quality-evalts
+  - community/WatchlistStore
 ---
 
 # .load()
 
 ## Connections
-- [[dot-constructor()_5]] - `calls` [EXTRACTED]
-- [[QualityEvaluator]] - `method` [EXTRACTED]
+- [[dot-constructor()_6]] - `calls` [EXTRACTED]
+- [[WatchlistStore]] - `method` [EXTRACTED]
+- [[isWatchItem()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/quality-evalts
+#graphify/code #graphify/EXTRACTED #community/WatchlistStore

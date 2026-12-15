@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "wb-connector/tests/test_parser_live.py"
+community: "chrome_cdp.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/wb-connector/tests/test_parser_livepy
+  - community/chrome_cdppy
 ---
 
 # math
@@ -23,4 +23,4 @@ tags:
 - [[wb-connectorteststest_parser_live.py]] - `imports` [EXTRACTED]
 - [[wb_connectorserver.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/wb-connector/tests/test_parser_livepy
+#graphify/concept #graphify/EXTRACTED #community/chrome_cdppy

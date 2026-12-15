@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "aliexpress_connector/server.py"
+community: "detmir_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/detmir_connector/serverpy
 ---
 
 # tool
 
 ## Connections
-- [[aliexpress_card()]] - `references` [EXTRACTED]
-- [[aliexpress_search()]] - `references` [EXTRACTED]
+- [[detmir_card()]] - `references` [EXTRACTED]
+- [[detmir_categories()]] - `references` [EXTRACTED]
+- [[detmir_category()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

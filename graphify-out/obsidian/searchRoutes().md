@@ -2,7 +2,7 @@
 source_file: "apps/search/src/http/routes.ts"
 type: "code"
 community: "product-from-query.ts"
-location: "L25"
+location: "L33"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -17,6 +17,7 @@ tags:
 - [[exportSearch()]] - `calls` [EXTRACTED]
 - [[fetchUnderstanding()]] - `calls` [EXTRACTED]
 - [[findProduct()]] - `calls` [EXTRACTED]
+- [[isDirectLookup()]] - `calls` [EXTRACTED]
 - [[isExplicitlyNonIt()]] - `calls` [EXTRACTED]
 - [[isProductPayload()]] - `calls` [EXTRACTED]
 - [[isSourceDisabled()]] - `indirect_call` [INFERRED]

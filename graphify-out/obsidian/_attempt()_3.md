@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "code"
-community: "_fetch_search"
-location: "L241"
+community: "log_event"
+location: "L153"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fetch_search
+  - community/log_event
 ---
 
 # _attempt()
 
 ## Connections
-- [[_cdp_page_config()]] - `contains` [EXTRACTED]
-- [[open_page()]] - `calls` [EXTRACTED]
+- [[_cdp_post_json()]] - `contains` [EXTRACTED]
+- [[_polite_wait()_7]] - `calls` [EXTRACTED]
+- [[open_page()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fetch_search
+#graphify/code #graphify/EXTRACTED #community/log_event

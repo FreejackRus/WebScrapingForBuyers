@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/procurement-rank.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # AVAILABILITY
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[procurement-rank.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

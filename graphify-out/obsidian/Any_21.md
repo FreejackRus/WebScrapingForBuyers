@@ -1,22 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "megamarket_connector/server.py"
+community: "PageLike"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/PageLike
 ---
 
 # Any
 
 ## Connections
-- [[_cdp_post_json()_1]] - `references` [EXTRACTED]
-- [[_is_ip_block()]] - `references` [EXTRACTED]
-- [[_parse_items()]] - `references` [EXTRACTED]
-- [[_post()]] - `references` [EXTRACTED]
-- [[_resolve_search_params()]] - `references` [EXTRACTED]
-- [[_scoped()]] - `references` [EXTRACTED]
-- [[_search_body()]] - `references` [EXTRACTED]
+- [[dot-evaluate()_2]] - `references` [EXTRACTED]
+- [[dot-evaluate()_1]] - `references` [EXTRACTED]
+- [[_handoff_jpeg()]] - `references` [EXTRACTED]
+- [[capture_owned_viewport()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/PageLike

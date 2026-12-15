@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py"
 type: "code"
-community: "json"
+community: "citilink_connector/server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/citilink_connector/serverpy
 ---
 
 # citilink_connector/server.py
@@ -17,14 +17,14 @@ tags:
 - [[CitilinkSearchItemOut]] - `imports` [EXTRACTED]
 - [[CitilinkSearchResponse]] - `imports` [EXTRACTED]
 - [[CitilinkSelfcheckResponse]] - `imports` [EXTRACTED]
-- [[MetaOut_7]] - `imports` [EXTRACTED]
+- [[MetaOut_3]] - `imports` [EXTRACTED]
 - [[_cdp_render()]] - `contains` [EXTRACTED]
 - [[_citilink_selfcheck_impl()]] - `contains` [EXTRACTED]
 - [[_extract_product_id()]] - `contains` [EXTRACTED]
 - [[_https_image_url()_1]] - `contains` [EXTRACTED]
 - [[_is_qrator_wall()]] - `contains` [EXTRACTED]
 - [[_polite_wait()_3]] - `contains` [EXTRACTED]
-- [[_search_item_from_tile()_1]] - `contains` [EXTRACTED]
+- [[_search_item_from_tile()]] - `contains` [EXTRACTED]
 - [[asyncio]] - `imports` [EXTRACTED]
 - [[cache.py]] - `imports_from` [EXTRACTED]
 - [[chrome_cdp.py]] - `imports_from` [EXTRACTED]
@@ -39,7 +39,7 @@ tags:
 - [[errors.py]] - `imports_from` [EXTRACTED]
 - [[fastmcp_3]] - `imports_from` [EXTRACTED]
 - [[fastmcp_server_middleware_error_handling]] - `imports_from` [EXTRACTED]
-- [[get_settings()_3]] - `imports` [EXTRACTED]
+- [[get_settings()_10]] - `imports` [EXTRACTED]
 - [[json_1]] - `imports` [EXTRACTED]
 - [[logging.py]] - `imports_from` [EXTRACTED]
 - [[mcp_core__init__.py]] - `imports_from` [EXTRACTED]
@@ -52,4 +52,4 @@ tags:
 - [[typing]] - `imports_from` [EXTRACTED]
 - [[urllib_parse]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

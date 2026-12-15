@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_chrome_cdp_raw_lifecycle.py"
 type: "code"
 community: "transport/__init__.py"
-location: "L91"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED

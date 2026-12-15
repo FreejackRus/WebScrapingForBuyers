@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py"
 type: "rationale"
-community: "_relevance_warnings"
+community: "compare_prices"
 location: "L313"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/_relevance_warnings
+  - community/compare_prices
 ---
 
 # Flag a cheapest offer that probably answers a different question. Deliberately…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_relevance_warnings()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/_relevance_warnings
+#graphify/rationale #graphify/EXTRACTED #community/compare_prices

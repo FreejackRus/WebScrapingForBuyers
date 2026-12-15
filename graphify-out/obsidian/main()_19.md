@@ -1,19 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check.py"
 type: "code"
-community: "run_server"
-location: "L21"
+community: "e2e_stdio_check.py"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/e2e_stdio_checkpy
 ---
 
 # main()
 
 ## Connections
-- [[Run the server on the transport selected by the environment (stdio default)._12]] - `rationale_for` [EXTRACTED]
-- [[run_server()]] - `calls` [INFERRED]
-- [[yandex_connector__main__.py]] - `contains` [EXTRACTED]
+- [[e2e_stdio_check.py]] - `contains` [EXTRACTED]
+- [[probe()_2]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/e2e_stdio_checkpy

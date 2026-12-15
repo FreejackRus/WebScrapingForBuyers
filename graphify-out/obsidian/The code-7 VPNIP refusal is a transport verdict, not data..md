@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "rationale"
-community: "megamarket_connector/server.py"
+community: "log_event"
 location: "L198"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/log_event
 ---
 
 # The code-7 VPN/IP refusal is a transport verdict, not data.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_is_ip_block()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/log_event

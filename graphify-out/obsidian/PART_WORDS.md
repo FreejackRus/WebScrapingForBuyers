@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/consumable-parts.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "offer-assessment.ts"
 location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offer-assessmentts
 ---
 
 # PART_WORDS
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[consumable-parts.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

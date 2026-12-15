@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/__main__.py"
 type: "rationale"
-community: "run_server"
+community: "lamoda_connector/__main__.py"
 location: "L14"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/run_server
+  - community/lamoda_connector/__main__py
 ---
 
 # Run the server on the transport selected by the environment (stdio default).
 
 ## Connections
-- [[main()_14]] - `rationale_for` [EXTRACTED]
+- [[main()_27]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/run_server
+#graphify/rationale #graphify/EXTRACTED #community/lamoda_connector/__main__py

@@ -1,61 +1,61 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py"
 type: "code"
-community: "compare_prices"
+community: "marketplace_sources"
 location: "L1295"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/compare_prices
+  - community/marketplace_sources
 ---
 
 # compare_sources()
 
 ## Connections
 - [[6. Как интерпретировать расхождения]] - `references` [INFERRED]
-- [[Added_11]] - `references` [INFERRED]
-- [[Any_12]] - `references` [EXTRACTED]
+- [[Added_9]] - `references` [INFERRED]
+- [[Any_11]] - `references` [EXTRACTED]
 - [[Cross-marketplace — `compare_`]] - `references` [INFERRED]
-- [[DSH activation]] - `references` [INFERRED]
-- [[DSH activation_1]] - `references` [INFERRED]
-- [[DSH activation_2]] - `references` [INFERRED]
-- [[DSH activation_3]] - `references` [INFERRED]
-- [[DSH activation_4]] - `references` [INFERRED]
-- [[DSH activation_5]] - `references` [INFERRED]
+- [[DSH activation_20]] - `references` [INFERRED]
 - [[DSH activation_6]] - `references` [INFERRED]
+- [[DSH activation_18]] - `references` [INFERRED]
+- [[DSH activation_25]] - `references` [INFERRED]
+- [[DSH activation_1]] - `references` [INFERRED]
+- [[DSH activation_4]] - `references` [INFERRED]
 - [[DSH activation_7]] - `references` [INFERRED]
 - [[DSH activation_8]] - `references` [INFERRED]
+- [[DSH activation_5]] - `references` [INFERRED]
 - [[DSH activation_9]] - `references` [INFERRED]
 - [[DSH activation_10]] - `references` [INFERRED]
+- [[DSH activation]] - `references` [INFERRED]
+- [[DSH activation_3]] - `references` [INFERRED]
+- [[DSH activation_21]] - `references` [INFERRED]
 - [[DSH activation_11]] - `references` [INFERRED]
+- [[DSH activation_16]] - `references` [INFERRED]
+- [[DSH activation_19]] - `references` [INFERRED]
+- [[DSH activation_2]] - `references` [INFERRED]
+- [[DSH activation_24]] - `references` [INFERRED]
+- [[DSH activation_23]] - `references` [INFERRED]
 - [[DSH activation_12]] - `references` [INFERRED]
+- [[DSH activation_17]] - `references` [INFERRED]
 - [[DSH activation_13]] - `references` [INFERRED]
 - [[DSH activation_14]] - `references` [INFERRED]
 - [[DSH activation_15]] - `references` [INFERRED]
-- [[DSH activation_16]] - `references` [INFERRED]
-- [[DSH activation_17]] - `references` [INFERRED]
-- [[DSH activation_18]] - `references` [INFERRED]
-- [[DSH activation_19]] - `references` [INFERRED]
-- [[DSH activation_20]] - `references` [INFERRED]
-- [[DSH activation_21]] - `references` [INFERRED]
 - [[DSH activation_22]] - `references` [INFERRED]
-- [[DSH activation_23]] - `references` [INFERRED]
-- [[DSH activation_24]] - `references` [INFERRED]
-- [[DSH activation_25]] - `references` [INFERRED]
 - [[Install (three steps)]] - `references` [INFERRED]
 - [[Report which marketplaces this installation can actually query. Call this first…]] - `rationale_for` [EXTRACTED]
+- [[Tools_3]] - `references` [INFERRED]
 - [[Tools_4]] - `references` [INFERRED]
-- [[Tools_6]] - `references` [INFERRED]
 - [[Unified Marketplace Server]] - `references` [INFERRED]
 - [[Unified Marketplace Server_1]] - `references` [INFERRED]
-- [[Workflow]] - `references` [INFERRED]
-- [[Workflow_1]] - `references` [INFERRED]
+- [[Workflow_2]] - `references` [INFERRED]
+- [[Workflow_3]] - `references` [INFERRED]
 - [[compare_connectorserver.py]] - `contains` [EXTRACTED]
 - [[log_event()]] - `calls` [EXTRACTED]
-- [[main()_29]] - `calls` [EXTRACTED]
+- [[main()_11]] - `calls` [EXTRACTED]
 - [[selected()]] - `calls` [EXTRACTED]
-- [[tool_9]] - `references` [EXTRACTED]
+- [[tool_6]] - `references` [EXTRACTED]
 - [[Наблюдения автора-оценщика (для мульти-прогона)]] - `references` [INFERRED]
 - [[Сравнение цен — `compare_`]] - `references` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/compare_prices
+#graphify/code #graphify/INFERRED #community/marketplace_sources

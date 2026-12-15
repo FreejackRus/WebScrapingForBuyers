@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "dns_card"
+community: "lamoda_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/lamoda_connector/serverpy
 ---
 
 # tool
 
 ## Connections
-- [[dns_card()]] - `references` [EXTRACTED]
-- [[dns_search()]] - `references` [EXTRACTED]
+- [[lamoda_card()]] - `references` [EXTRACTED]
+- [[lamoda_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns_card
+#graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy

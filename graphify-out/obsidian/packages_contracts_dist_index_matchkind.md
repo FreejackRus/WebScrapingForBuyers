@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "SourceAdapter"
+community: "storefront-distributor-adapter.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/storefront-distributor-adapterts
 ---
 
 # packages_contracts_dist_index_matchkind
@@ -21,4 +21,4 @@ tags:
 - [[ocs-client.ts]] - `imports` [EXTRACTED]
 - [[storefront-distributor-adapter.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SourceAdapter
+#graphify/concept #graphify/EXTRACTED #community/storefront-distributor-adapterts

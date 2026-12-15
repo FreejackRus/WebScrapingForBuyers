@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/examples/rating_breakdown.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/__main__.py"
 type: "code"
-community: "yandex_card"
-location: "L19"
+community: "citilink_connector/__main__.py"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/citilink_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[rating_breakdown.py]] - `contains` [EXTRACTED]
-- [[yandex_card()]] - `calls` [EXTRACTED]
-- [[yandex_search()]] - `calls` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._4]] - `rationale_for` [EXTRACTED]
+- [[citilink_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/yandex_card
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/__main__py

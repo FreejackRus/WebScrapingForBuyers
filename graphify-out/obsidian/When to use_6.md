@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "yandex_card"
-location: "L15"
+community: "Ozon Connector"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/Ozon_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[Yandex Market Connector_1]] - `contains` [EXTRACTED]
+- [[Ozon Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/EXTRACTED #community/Ozon_Connector

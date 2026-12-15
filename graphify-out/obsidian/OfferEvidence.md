@@ -12,7 +12,7 @@ tags:
 # OfferEvidence
 
 ## Connections
-- [[BaseModel_16]] - `inherits` [EXTRACTED]
+- [[BaseModel_14]] - `inherits` [EXTRACTED]
 - [[MarketOffer]] - `uses` [INFERRED]
 - [[Provenance for a time-varying marketplace offer.]] - `rationale_for` [EXTRACTED]
 - [[WP1 — Evidence model]] - `references` [INFERRED]

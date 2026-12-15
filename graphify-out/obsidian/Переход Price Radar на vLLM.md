@@ -14,7 +14,6 @@ tags:
 ## Connections
 - [[vllm-migration]] - `contains` [EXTRACTED]
 - [[Контур]] - `contains` [EXTRACTED]
-- [[Порядок выпуска]] - `contains` [EXTRACTED]
 - [[Проверки]] - `contains` [EXTRACTED]
 - [[Фактический выпуск 2026-10-12]] - `contains` [EXTRACTED]
 

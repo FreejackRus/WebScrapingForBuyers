@@ -12,7 +12,7 @@ tags:
 # ConnectorError
 
 ## Connections
-- [[dot-__init__()_30]] - `method` [EXTRACTED]
+- [[dot-__init__()_29]] - `method` [EXTRACTED]
 - [[dot-to_dict()_1]] - `method` [EXTRACTED]
 - [[AuthMissingError]] - `inherits` [EXTRACTED]
 - [[BadRequestError]] - `inherits` [EXTRACTED]

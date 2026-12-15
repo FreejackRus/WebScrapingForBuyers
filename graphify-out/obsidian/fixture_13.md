@@ -11,6 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[browser()_1]] - `references` [EXTRACTED]
+- [[browser()_2]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/taobao

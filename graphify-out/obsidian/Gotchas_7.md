@@ -1,19 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "detmir_categories"
-location: "L67"
+community: "Ozon Connector"
+location: "L43"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/detmir_categories
+  - graphify/EXTRACTED
+  - community/Ozon_Connector
 ---
 
 # Gotchas
 
 ## Connections
-- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
-- [[alias()]] - `references` [INFERRED]
-- [[detmir_categories()]] - `references` [INFERRED]
+- [[Ozon Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/Ozon_Connector

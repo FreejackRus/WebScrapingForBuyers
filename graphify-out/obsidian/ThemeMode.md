@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/shared/lib/theme.ts"
 type: "code"
-community: "useUserStore"
+community: "shared/lib/index.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/shared/lib/indexts
 ---
 
 # ThemeMode
@@ -15,4 +15,4 @@ tags:
 - [[sharedlibindex.ts]] - `re_exports` [EXTRACTED]
 - [[theme.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/shared/lib/indexts

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Coerce a marketplace price into a float, or ``None`` when there isn't one.…]] - `rationale_for` [EXTRACTED]
-- [[Fixed_20]] - `references` [INFERRED]
+- [[Fixed_18]] - `references` [INFERRED]
 - [[_search_ozon()]] - `calls` [EXTRACTED]
 - [[compare_connectorserver.py]] - `contains` [EXTRACTED]
 - [[Ключевые изменения выпуска]] - `references` [INFERRED]

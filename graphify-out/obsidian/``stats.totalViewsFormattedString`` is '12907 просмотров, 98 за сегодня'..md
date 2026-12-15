@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "rationale"
-community: "Any"
+community: "cian_connector/server.py"
 location: "L542"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/Any
+  - community/cian_connector/serverpy
 ---
 
 # ``stats.totalViewsFormattedString`` is '12907 просмотров, 98 за сегодня'.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_views()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/Any
+#graphify/rationale #graphify/EXTRACTED #community/cian_connector/serverpy

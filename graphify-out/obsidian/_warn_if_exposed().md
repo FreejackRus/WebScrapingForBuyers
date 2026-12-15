@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py"
 type: "code"
-community: "run_server"
+community: "log_event"
 location: "L269"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/log_event
 ---
 
 # _warn_if_exposed()
@@ -18,4 +18,4 @@ tags:
 - [[run_server()]] - `calls` [EXTRACTED]
 - [[runtime.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/log_event

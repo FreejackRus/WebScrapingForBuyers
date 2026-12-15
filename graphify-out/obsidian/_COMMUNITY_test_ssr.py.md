@@ -62,9 +62,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_zone_snippets_ignore_tiles_that_are_not_offers]]
 - 1 edge to [[_COMMUNITY_test_search_rounds_float32_ratings]]
 - 1 edge to [[_COMMUNITY_test_search_reports_both_prices_separately]]
-- 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
+- 1 edge to [[_COMMUNITY_test_search_offer_integrity.py]]
 
 ## Top bridge nodes
 - [[test_ssr.py]] - degree 51, connects to 33 communities

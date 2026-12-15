@@ -14,15 +14,15 @@ tags:
 ## Connections
 - [[2. Choose one server for your task]] - `references` [INFERRED]
 - [[Any_10]] - `references` [EXTRACTED]
-- [[Field_6]] - `references` [EXTRACTED]
+- [[Field_4]] - `references` [EXTRACTED]
 - [[Inspect one shortlisted offer, optionally including its reviews. This is…]] - `rationale_for` [EXTRACTED]
 - [[Middle profile and native vision]] - `references` [INFERRED]
 - [[_call_card_tool()]] - `calls` [EXTRACTED]
 - [[decision_server.py]] - `contains` [EXTRACTED]
-- [[default_3]] - `references` [EXTRACTED]
-- [[description_8]] - `references` [EXTRACTED]
-- [[max_length_5]] - `references` [EXTRACTED]
-- [[min_length_5]] - `references` [EXTRACTED]
-- [[tool_6]] - `references` [EXTRACTED]
+- [[default_2]] - `references` [EXTRACTED]
+- [[description_6]] - `references` [EXTRACTED]
+- [[max_length_4]] - `references` [EXTRACTED]
+- [[min_length_4]] - `references` [EXTRACTED]
+- [[tool_4]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/decision_inspect

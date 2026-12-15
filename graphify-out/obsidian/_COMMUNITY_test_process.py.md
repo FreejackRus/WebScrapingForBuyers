@@ -10,7 +10,7 @@ members: 28
 **Members:** 28 nodes
 
 ## Members
-- [[dot-__init__()_39]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py
+- [[dot-__init__()_40]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py
 - [[dot-kill()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py
 - [[dot-poll()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py
 - [[dot-wait()_4]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py

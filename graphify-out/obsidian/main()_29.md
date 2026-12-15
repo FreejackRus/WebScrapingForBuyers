@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/examples/price_check.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/__main__.py"
 type: "code"
-community: "compare_prices"
-location: "L19"
+community: "ozon_connector/__main__.py"
+location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare_prices
+  - community/ozon_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[compare_prices()]] - `calls` [EXTRACTED]
-- [[compare_sources()]] - `calls` [EXTRACTED]
-- [[price_check.py]] - `contains` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._9]] - `rationale_for` [EXTRACTED]
+- [[ozon_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/compare_prices
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/__main__py

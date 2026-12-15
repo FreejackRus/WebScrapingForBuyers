@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py"
 type: "code"
-community: "json"
+community: "citilink_connector/server.py"
 location: "L515"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/citilink_connector/serverpy
 ---
 
 # _citilink_selfcheck_impl()
@@ -17,4 +17,4 @@ tags:
 - [[citilink_connectorserver.py]] - `contains` [EXTRACTED]
 - [[citilink_selfcheck()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

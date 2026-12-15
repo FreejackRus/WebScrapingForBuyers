@@ -10,7 +10,7 @@ members: 2
 **Members:** 2 nodes
 
 ## Members
-- [[parametrize_29]] - code
+- [[parametrize_25]] - code
 - [[test_card_rejects_input_without_a_sku()]] - code - mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/tests/test_server.py
 
 ## Live Query (requires Dataview plugin)

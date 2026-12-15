@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "code"
-community: "megamarket_connector/server.py"
+community: "log_event"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/log_event
 ---
 
 # _resolve_address_id()
@@ -20,4 +20,4 @@ tags:
 - [[megamarket_connectorserver.py]] - `contains` [EXTRACTED]
 - [[megamarket_search()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/log_event

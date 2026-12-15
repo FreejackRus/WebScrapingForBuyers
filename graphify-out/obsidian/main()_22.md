@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_test_count.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/__main__.py"
 type: "code"
-community: "pathlib"
-location: "L70"
+community: "avito_connector/__main__.py"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pathlib
+  - community/avito_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[_collected()]] - `calls` [EXTRACTED]
-- [[check_test_count.py]] - `contains` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._2]] - `rationale_for` [EXTRACTED]
+- [[avito_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/pathlib
+#graphify/code #graphify/EXTRACTED #community/avito_connector/__main__py

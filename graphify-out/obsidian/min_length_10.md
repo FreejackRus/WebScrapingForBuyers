@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "raise_tool_error"
+community: "log_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/log_event
 ---
 
 # min_length
 
 ## Connections
-- [[lamoda_card()]] - `references` [EXTRACTED]
-- [[lamoda_search()]] - `references` [EXTRACTED]
+- [[megamarket_card()]] - `references` [EXTRACTED]
+- [[megamarket_search()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/log_event

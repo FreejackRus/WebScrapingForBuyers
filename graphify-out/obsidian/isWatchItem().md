@@ -12,7 +12,7 @@ tags:
 # isWatchItem()
 
 ## Connections
-- [[dot-load()_1]] - `indirect_call` [INFERRED]
+- [[dot-load()]] - `indirect_call` [INFERRED]
 - [[watchlist.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/WatchlistStore

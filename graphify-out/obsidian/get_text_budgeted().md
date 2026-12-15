@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-response()]] - `indirect_call` [INFERRED]
 - [[Added]] - `references` [INFERRED]
-- [[AsyncClient_2]] - `references` [EXTRACTED]
-- [[Changed_2]] - `references` [INFERRED]
+- [[AsyncClient_3]] - `references` [EXTRACTED]
+- [[Changed_8]] - `references` [INFERRED]
 - [[GET ``url`` under a hard wall-clock budget, returning ``(status, text, err)``.…]] - `rationale_for` [EXTRACTED]
 - [[PoliteGate]] - `references` [EXTRACTED]
 - [[_budgeted_get_text()]] - `calls` [INFERRED]

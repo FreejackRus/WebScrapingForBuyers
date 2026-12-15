@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "packages_contracts_dist_index"
+community: "offers/ui/index.tsx"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offers/ui/indextsx
 ---
 
 # packages_contracts_dist_index_offeravailabilitystatus
@@ -17,12 +17,12 @@ tags:
 - [[offer-carduiindex.tsx]] - `imports` [EXTRACTED]
 - [[offerlibindex.ts]] - `imports` [EXTRACTED]
 - [[offersuiindex.tsx]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
 - [[price-history.ts]] - `imports` [EXTRACTED]
 - [[procurement-dialogue.ts]] - `imports` [EXTRACTED]
 - [[procurement-rank.ts]] - `imports` [EXTRACTED]
 - [[search-service.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 - [[watch-compare.ts]] - `imports` [EXTRACTED]
 - [[workspaceuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/concept #graphify/EXTRACTED #community/offers/ui/indextsx

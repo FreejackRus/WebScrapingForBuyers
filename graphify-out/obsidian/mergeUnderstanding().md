@@ -15,7 +15,7 @@ tags:
 - [[2026-10-12 — ИИ-функции v0.0.2 понимание запроса, разбор «требует уточнения», обоснование закупки]] - `references` [INFERRED]
 - [[brandsIn()]] - `calls` [EXTRACTED]
 - [[canonicalBrand()]] - `calls` [EXTRACTED]
-- [[compact()_2]] - `calls` [EXTRACTED]
+- [[compact()_1]] - `calls` [EXTRACTED]
 - [[inferCategory()]] - `calls` [EXTRACTED]
 - [[query-understanding.test.ts]] - `imports` [EXTRACTED]
 - [[query-understanding.ts]] - `contains` [EXTRACTED]

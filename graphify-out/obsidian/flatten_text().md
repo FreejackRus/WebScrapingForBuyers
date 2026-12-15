@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[2.1 avito `location` объектом — подтверждён, исправлен, проверен на живом ответе]] - `references` [INFERRED]
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[Reduce a value upstream ships as EITHER a string OR an object to text. Audit…]] - `rationale_for` [EXTRACTED]
 - [[dom.py]] - `imports` [EXTRACTED]
 - [[flatten_text()]] - `calls` [EXTRACTED]

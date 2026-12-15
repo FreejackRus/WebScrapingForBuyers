@@ -12,7 +12,7 @@ tags:
 # TransportDownError
 
 ## Connections
-- [[dot-__init__()_35]] - `method` [EXTRACTED]
+- [[dot-__init__()_34]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[HandoffBusyError]] - `inherits` [EXTRACTED]
 - [[S1 — MPStats error redaction bypass (confirmed)]] - `references` [INFERRED]
@@ -21,8 +21,8 @@ tags:
 - [[_blocked_error()_2]] - `uses` [INFERRED]
 - [[_cdp_card()]] - `uses` [INFERRED]
 - [[_cdp_render()]] - `uses` [INFERRED]
-- [[_cdp_render()_1]] - `uses` [INFERRED]
 - [[_cdp_render()_2]] - `uses` [INFERRED]
+- [[_cdp_render()_1]] - `uses` [INFERRED]
 - [[_cdp_render_search()_1]] - `uses` [INFERRED]
 - [[_challenge_error()]] - `uses` [INFERRED]
 - [[_fetch_first_json()]] - `uses` [INFERRED]
@@ -79,12 +79,12 @@ tags:
 - [[megamarket_selfcheck()]] - `uses` [INFERRED]
 - [[ozon_card()]] - `uses` [INFERRED]
 - [[ozon_reviews()]] - `uses` [INFERRED]
-- [[ozon_search()]] - `uses` [INFERRED]
+- [[ozon_search()_2]] - `uses` [INFERRED]
 - [[ozon_selfcheck()]] - `uses` [INFERRED]
 - [[read()]] - `calls` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]
 - [[taobao_card()]] - `uses` [INFERRED]
-- [[taobao_search()]] - `uses` [INFERRED]
+- [[taobao_search()_1]] - `uses` [INFERRED]
 - [[taobao_selfcheck()]] - `uses` [INFERRED]
 - [[test_blocked_and_not_found_are_distinct_taxonomy_codes()]] - `uses` [INFERRED]
 - [[test_selfcheck_is_inconclusive_when_transport_fails()]] - `uses` [INFERRED]
@@ -96,8 +96,8 @@ tags:
 - [[wb_questions()]] - `uses` [INFERRED]
 - [[wb_reviews()]] - `uses` [INFERRED]
 - [[wb_root_info()]] - `uses` [INFERRED]
-- [[wb_search()_1]] - `uses` [INFERRED]
+- [[wb_search()]] - `uses` [INFERRED]
 - [[yandex_card()]] - `uses` [INFERRED]
-- [[Исправлено_18]] - `references` [INFERRED]
+- [[Исправлено]] - `references` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/TransportDownError

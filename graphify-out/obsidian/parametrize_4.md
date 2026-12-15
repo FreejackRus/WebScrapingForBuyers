@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "cian-connector/tests/test_server.py"
+community: "test_card_verification_records.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cian-connector/tests/test_serverpy
+  - community/test_card_verification_recordspy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_extract_offer_id()]] - `references` [EXTRACTED]
-- [[test_price_unit_derivation()]] - `references` [EXTRACTED]
-- [[test_search_rejects_a_malformed_region()]] - `references` [EXTRACTED]
-- [[test_search_rejects_unknown_room_codes()]] - `references` [EXTRACTED]
+- [[test_ambiguous_or_wrong_record_never_verifies_price()]] - `references` [EXTRACTED]
+- [[test_invalid_observed_price_stays_unknown()]] - `references` [EXTRACTED]
+- [[test_numeric_card_identifier_does_not_pick_unrelated_digits()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cian-connector/tests/test_serverpy
+#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy

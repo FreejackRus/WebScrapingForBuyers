@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[dot-__init__()_2]] - `references` [EXTRACTED]
 - [[dot-_mirror_rouble_price_into_native()]] - `method` [EXTRACTED]
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
-- [[Changed_1]] - `references` [INFERRED]
+- [[BaseModel_9]] - `inherits` [EXTRACTED]
+- [[Changed_9]] - `references` [INFERRED]
 - [[OfferBatch]] - `uses` [INFERRED]
 - [[OfferEvidence]] - `uses` [INFERRED]
 - [[One offer, normalised across marketplaces so prices are comparable.]] - `rationale_for` [EXTRACTED]
@@ -37,7 +37,7 @@ tags:
 - [[compare_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[compare_connectorserver.py]] - `imports` [EXTRACTED]
 - [[compare_prices()]] - `uses` [INFERRED]
-- [[offer()_5]] - `uses` [INFERRED]
+- [[offer()_4]] - `uses` [INFERRED]
 - [[test_a_display_unit_is_flagged()]] - `uses` [INFERRED]
 - [[test_a_foreign_currency_offer_cannot_be_smuggled_into_the_ranking()]] - `uses` [INFERRED]
 - [[test_a_genuine_cheapest_is_left_alone()]] - `uses` [INFERRED]
@@ -53,6 +53,6 @@ tags:
 - [[test_offers_without_an_id_are_never_merged()]] - `uses` [INFERRED]
 - [[test_searching_for_the_accessory_itself_is_not_flagged()]] - `uses` [INFERRED]
 - [[test_the_outlier_check_needs_three_offers_to_have_a_median()]] - `uses` [INFERRED]
-- [[Изменено_6]] - `references` [INFERRED]
+- [[Изменено_9]] - `references` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/MarketOffer

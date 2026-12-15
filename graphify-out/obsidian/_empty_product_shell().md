@@ -12,7 +12,7 @@ tags:
 # _empty_product_shell()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[True when the page is a product frame carrying no product at all. Live-verified…]] - `rationale_for` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_first_dict()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "concept"
-community: "useUserStore"
+community: "react"
 location: "L16"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # react
@@ -38,4 +38,4 @@ tags:
 - [[webpackage.json]] - `imports` [EXTRACTED]
 - [[widgetsusersettingsuiindex.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/useUserStore
+#graphify/concept #graphify/EXTRACTED #community/react

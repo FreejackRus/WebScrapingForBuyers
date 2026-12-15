@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/shared/lib/index.ts"
 type: "code"
-community: "workspace/ui/index.tsx"
+community: "shared/lib/index.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workspace/ui/indextsx
+  - community/shared/lib/indexts
 ---
 
 # money
@@ -22,4 +22,4 @@ tags:
 - [[sharedlibindex.ts]] - `contains` [EXTRACTED]
 - [[watchlistuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workspace/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/shared/lib/indexts

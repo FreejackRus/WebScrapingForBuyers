@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "detmir_categories"
-location: "L16"
+community: "success"
+location: "L20"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/success
 ---
 
 # When to use
 
 ## Connections
-- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
+- [[Ozon Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/success

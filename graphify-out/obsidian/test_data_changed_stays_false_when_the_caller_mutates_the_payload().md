@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_review_regressions.py"
 type: "code"
-community: "transport/__init__.py"
+community: "test_review_regressions.py"
 location: "L59"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transport/__init__py
+  - community/test_review_regressionspy
 ---
 
 # test_data_changed_stays_false_when_the_caller_mutates_the_payload()
@@ -15,4 +15,4 @@ tags:
 - [[call()]] - `calls` [EXTRACTED]
 - [[test_review_regressions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/test_review_regressionspy

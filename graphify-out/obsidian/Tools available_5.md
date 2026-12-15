@@ -1,19 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/megamarket-connector/SKILL.md"
 type: "document"
-community: "ozon_connector/server.py"
-location: "L25"
+community: "DNS-Shop Connector"
+location: "L19"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/ozon_connector/serverpy
+  - graphify/EXTRACTED
+  - community/DNS-Shop_Connector
 ---
 
 # Tools available
 
 ## Connections
-- [[Ozon Connector]] - `contains` [EXTRACTED]
-- [[ozon_selfcheck()]] - `references` [INFERRED]
-- [[success()]] - `references` [INFERRED]
+- [[Megamarket Connector]] - `contains` [EXTRACTED]
+- [[megamarket_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/ozon_connector/serverpy
+#graphify/document #graphify/EXTRACTED #community/DNS-Shop_Connector

@@ -1,19 +1,19 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py"
 type: "code"
-community: "test_wb_search_storefront_uses_captured_v18_products"
-location: "L86"
+community: "test_wb_search_storefront_does_not_fall_back_to_search_goods"
+location: "L114"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/test_wb_search_storefront_uses_captured_v18_products
+  - community/test_wb_search_storefront_does_not_fall_back_to_search_goods
 ---
 
 # scenario()
 
 ## Connections
-- [[fake_storefront()]] - `indirect_call` [INFERRED]
-- [[no_wait()_37]] - `indirect_call` [INFERRED]
-- [[test_wb_search_storefront_uses_captured_v18_products()]] - `contains` [EXTRACTED]
+- [[failing_storefront()]] - `indirect_call` [INFERRED]
+- [[legacy()]] - `indirect_call` [INFERRED]
+- [[test_wb_search_storefront_does_not_fall_back_to_search_goods()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_wb_search_storefront_uses_captured_v18_products
+#graphify/code #graphify/INFERRED #community/test_wb_search_storefront_does_not_fall_back_to_search_goods

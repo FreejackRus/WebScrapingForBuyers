@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Entry point for the AliExpress MCP server. Exposed as the ``aliexpress-mcp``…]] - `rationale_for` [EXTRACTED]
-- [[main()_7]] - `contains` [EXTRACTED]
+- [[main()_18]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/run_server

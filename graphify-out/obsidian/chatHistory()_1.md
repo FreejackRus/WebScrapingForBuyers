@@ -1,19 +1,19 @@
 ---
-source_file: "apps/web/src/entities/analysis/store/index.ts"
+source_file: "apps/gateway/src/app.ts"
 type: "code"
-community: "analysis/store/index.ts"
-location: "L37"
+community: "gateway/src/app.ts"
+location: "L381"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/gateway/src/appts
 ---
 
 # chatHistory()
 
 ## Connections
-- [[analysisstorehistory.test.ts]] - `imports` [EXTRACTED]
-- [[analysisstoreindex.ts]] - `contains` [EXTRACTED]
-- [[useAnalysisStore]] - `calls` [EXTRACTED]
+- [[chat-history.test.ts]] - `imports` [EXTRACTED]
+- [[gatewaysrcapp.ts]] - `contains` [EXTRACTED]
+- [[userPrompt()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/gateway/src/appts

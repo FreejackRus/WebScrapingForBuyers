@@ -1,18 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
 type: "code"
-community: "test_storefront_search.py"
-location: "L140"
+community: "_patch_tier1"
+location: "L858"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_storefront_searchpy
+  - community/_patch_tier1
 ---
 
 # scenario()
 
 ## Connections
-- [[empty_storefront()]] - `indirect_call` [INFERRED]
-- [[test_wb_search_storefront_empty_products_is_no_results()]] - `contains` [EXTRACTED]
+- [[_patch_tier1()]] - `calls` [EXTRACTED]
+- [[always_blocked()]] - `indirect_call` [INFERRED]
+- [[ok_cdp()]] - `indirect_call` [INFERRED]
+- [[test_fetch_composer_caches_a_successful_cdp_body()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_storefront_searchpy
+#graphify/code #graphify/EXTRACTED #community/_patch_tier1

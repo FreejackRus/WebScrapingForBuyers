@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "aliexpress_selfcheck"
-location: "L311"
+community: "English version"
+location: "L782"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - community/English_version
 ---
 
 # Ozon — `ozon_*`
 
 ## Connections
-- [[Инструменты]] - `contains` [EXTRACTED]
+- [[The tools]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/EXTRACTED #community/English_version

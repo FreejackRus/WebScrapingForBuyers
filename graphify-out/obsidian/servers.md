@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/server.json"
+source_file: "apps/gateway/src/watchlist.test.ts"
 type: "code"
-community: "server.json"
-location: "L16"
+community: "watchlist-checker.ts"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverjson
+  - community/watchlist-checkerts
 ---
 
 # servers
 
 ## Connections
-- [[io.modelcontextprotocol.registrypublisher-provided]] - `contains` [EXTRACTED]
+- [[watchlist.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverjson
+#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts

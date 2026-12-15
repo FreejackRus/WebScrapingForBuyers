@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "aliexpress_connector/server.py"
+community: "wb_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/wb_connector/settingspy
 ---
 
 # BaseSettings
 
 ## Connections
-- [[AliSettings]] - `inherits` [EXTRACTED]
+- [[WBSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/wb_connector/settingspy

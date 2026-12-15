@@ -16,7 +16,7 @@ tags:
 - [[ProbeError]] - `uses` [INFERRED]
 - [[Start ``uv run --directory root script`` and collect toolslist.]] - `rationale_for` [EXTRACTED]
 - [[StdioProbe]] - `calls` [EXTRACTED]
-- [[main()_2]] - `calls` [EXTRACTED]
+- [[main()_1]] - `calls` [EXTRACTED]
 - [[mcp_wire.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp_wirepy

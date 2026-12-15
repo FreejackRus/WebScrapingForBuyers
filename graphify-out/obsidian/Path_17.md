@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "lamoda-connector/tests/test_shape_reference.py"
+community: "test_skills_parity.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lamoda-connector/tests/test_shape_referencepy
+  - community/test_skills_paritypy
 ---
 
 # Path
 
 ## Connections
-- [[_extract()_12]] - `references` [EXTRACTED]
+- [[_frontmatter()]] - `references` [EXTRACTED]
+- [[_skill_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lamoda-connector/tests/test_shape_referencepy
+#graphify/code #graphify/EXTRACTED #community/test_skills_paritypy

@@ -33,7 +33,7 @@ members: 62
 - [[fixture_4]] - code
 - [[no_wait()_20]] - code - mcp-servers/ru-marketplace-mcp/packages/cian-connector/tests/test_server.py
 - [[no_wait()_21]] - code - mcp-servers/ru-marketplace-mcp/packages/cian-connector/tests/test_server.py
-- [[parametrize_4]] - code
+- [[parametrize_3]] - code
 - [[test_a_block_page_is_never_cached()]] - code - mcp-servers/ru-marketplace-mcp/packages/cian-connector/tests/test_server.py
 - [[test_card_maps_a_removed_offer_to_not_found()]] - code - mcp-servers/ru-marketplace-mcp/packages/cian-connector/tests/test_server.py
 - [[test_card_maps_a_waf_block_to_transport_down()]] - code - mcp-servers/ru-marketplace-mcp/packages/cian-connector/tests/test_server.py
@@ -81,13 +81,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_cian-connectorteststest_shape_reference.py]]
+- 2 edges to [[_COMMUNITY_pathlib]]
+- 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_test_public_contract_snapshot.py]]
-- 1 edge to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_pathlib]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
 
 ## Top bridge nodes
-- [[cian-connectorteststest_server.py]] - degree 51, connects to 5 communities
+- [[cian-connectorteststest_server.py]] - degree 51, connects to 4 communities
 - [[cian_connector__init__.py]] - degree 3, connects to 1 community

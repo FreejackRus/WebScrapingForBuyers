@@ -58,8 +58,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_dom.py]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
+- 1 edge to [[_COMMUNITY_citilink-connectorteststest_card_extractor_dom.py]]
+- 1 edge to [[_COMMUNITY_json]]
 
 ## Top bridge nodes
 - [[citilink-connectorteststest_server.py]] - degree 27, connects to 3 communities

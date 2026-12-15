@@ -1,18 +1,20 @@
 ---
 source_file: ""
 type: "code"
-community: "aliexpress_connector/server.py"
+community: "detmir_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/detmir_connector/serverpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[AliCardResponse]] - `inherits` [EXTRACTED]
-- [[AliSearchItemOut]] - `inherits` [EXTRACTED]
-- [[AliSearchResponse]] - `inherits` [EXTRACTED]
+- [[DetmirCardResponse]] - `inherits` [EXTRACTED]
+- [[DetmirCategoriesResponse]] - `inherits` [EXTRACTED]
+- [[DetmirCategory]] - `inherits` [EXTRACTED]
+- [[DetmirListResponse]] - `inherits` [EXTRACTED]
+- [[DetmirProduct]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

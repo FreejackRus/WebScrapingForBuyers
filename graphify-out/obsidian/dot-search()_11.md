@@ -1,19 +1,18 @@
 ---
-source_file: "apps/search/src/domain/source-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/blocked-source-cooldown-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L5"
+community: "packages_contracts_dist_index"
+location: "L22"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/SourceAdapter
+  - graphify/EXTRACTED
+  - community/packages_contracts_dist_index
 ---
 
 # .search()
 
 ## Connections
-- [[dot-search()_12]] - `calls` [INFERRED]
-- [[SourceAdapter]] - `method` [EXTRACTED]
-- [[probe()_3]] - `calls` [INFERRED]
+- [[dot-search()_10]] - `calls` [INFERRED]
+- [[BlockedSourceCooldownAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

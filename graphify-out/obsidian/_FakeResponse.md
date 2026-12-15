@@ -12,7 +12,7 @@ tags:
 # _FakeResponse
 
 ## Connections
-- [[dot-__init__()_5]] - `method` [EXTRACTED]
+- [[dot-__init__()_7]] - `method` [EXTRACTED]
 - [[dot-close()]] - `method` [EXTRACTED]
 - [[dot-get()_1]] - `calls` [EXTRACTED]
 - [[dot-iter_content()]] - `method` [EXTRACTED]

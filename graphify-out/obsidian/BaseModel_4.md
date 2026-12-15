@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ozon_connector/server.py"
+community: "ozon_connector/models_output.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/ozon_connector/models_outputpy
 ---
 
 # BaseModel
@@ -18,4 +18,4 @@ tags:
 - [[OzonSearchResponse]] - `inherits` [EXTRACTED]
 - [[OzonSellerOut]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/models_outputpy

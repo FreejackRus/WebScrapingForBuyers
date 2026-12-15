@@ -1,18 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "ProductIdentity"
+community: "json"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ProductIdentity
+  - community/json
 ---
 
 # BaseModel
 
 ## Connections
-- [[IdentityMatch]] - `inherits` [EXTRACTED]
-- [[OfferEvidence]] - `inherits` [EXTRACTED]
-- [[ProductIdentity]] - `inherits` [EXTRACTED]
+- [[DnsCardResponse]] - `inherits` [EXTRACTED]
+- [[DnsSearchItemOut]] - `inherits` [EXTRACTED]
+- [[DnsSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ProductIdentity
+#graphify/code #graphify/EXTRACTED #community/json

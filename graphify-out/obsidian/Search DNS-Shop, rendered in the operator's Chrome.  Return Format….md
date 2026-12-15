@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "rationale"
-community: "dns_card"
+community: "json"
 location: "L380"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/json
 ---
 
 # Search DNS-Shop, rendered in the operator's Chrome. ## Return Format…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dns_search()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/dns_card
+#graphify/rationale #graphify/EXTRACTED #community/json

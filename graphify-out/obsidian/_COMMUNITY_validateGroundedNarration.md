@@ -24,14 +24,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 2 edges to [[_COMMUNITY_grounded-narration.ts]]
 - 2 edges to [[_COMMUNITY_analyze.ts]]
 - 2 edges to [[_COMMUNITY_2. Выбранные приёмы (по убыванию пользы)]]
 - 2 edges to [[_COMMUNITY_Итерации]]
-- 1 edge to [[_COMMUNITY_SourceAdapter]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 1 edge to [[_COMMUNITY_marketplace-relevance.ts]]
 - 1 edge to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index]]
 - 1 edge to [[_COMMUNITY_search-service.ts]]
 
 ## Top bridge nodes

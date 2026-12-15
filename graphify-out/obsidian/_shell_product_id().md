@@ -12,7 +12,7 @@ tags:
 # _shell_product_id()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[The productId echoed by pageParams on a product frame, if present.]] - `rationale_for` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_first_dict()]] - `calls` [EXTRACTED]

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/server.py"
 type: "code"
-community: "yandex_card"
+community: "pydantic"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/pydantic
 ---
 
 # _guard_parse_status()
@@ -18,6 +18,6 @@ tags:
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 - [[yandex_card()]] - `calls` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `contains` [EXTRACTED]
-- [[yandex_search()]] - `calls` [EXTRACTED]
+- [[yandex_search()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/yandex_card
+#graphify/code #graphify/EXTRACTED #community/pydantic

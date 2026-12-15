@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "run_server"
+community: "BearerAuthMiddleware"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/BearerAuthMiddleware
 ---
 
 # Middleware
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[BearerAuthMiddleware]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/BearerAuthMiddleware

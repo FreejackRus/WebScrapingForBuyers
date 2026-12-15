@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/store/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L50"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # useAnalysisStore
@@ -18,7 +18,7 @@ tags:
 - [[UserSettings()]] - `calls` [EXTRACTED]
 - [[analysisstoreindex.ts]] - `contains` [EXTRACTED]
 - [[chatuiindex.tsx]] - `imports` [EXTRACTED]
-- [[chatHistory()_1]] - `calls` [EXTRACTED]
+- [[chatHistory()]] - `calls` [EXTRACTED]
 - [[copilotuiindex.tsx]] - `imports` [EXTRACTED]
 - [[entitiesanalysisindex.ts]] - `re_exports` [EXTRACTED]
 - [[logoutindex.ts]] - `imports` [EXTRACTED]
@@ -30,4 +30,4 @@ tags:
 - [[useRequestAnalysis()]] - `calls` [EXTRACTED]
 - [[widgetsusersettingsuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

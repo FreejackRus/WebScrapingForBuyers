@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/origin-intent.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "offer-assessment.ts"
 location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offer-assessmentts
 ---
 
 # hasWord()
@@ -15,4 +15,4 @@ tags:
 - [[offerOrigin]] - `calls` [EXTRACTED]
 - [[origin-intent.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

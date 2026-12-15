@@ -1,18 +1,18 @@
 ---
 source_file: "apps/identity/src/http/login-limiter.ts"
 type: "code"
-community: "LoginLimiter"
+community: "identity/src/app.ts"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LoginLimiter
+  - community/identity/src/appts
 ---
 
 # LoginLimiter
 
 ## Connections
-- [[dot-constructor()_6]] - `method` [EXTRACTED]
+- [[dot-constructor()_4]] - `method` [EXTRACTED]
 - [[dot-recordFailure()]] - `method` [EXTRACTED]
 - [[dot-reset()]] - `method` [EXTRACTED]
 - [[dot-retryAfterSeconds()]] - `method` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[identityRoutes()]] - `calls` [EXTRACTED]
 - [[login-limiter.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LoginLimiter
+#graphify/code #graphify/EXTRACTED #community/identity/src/appts

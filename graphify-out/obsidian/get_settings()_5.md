@@ -1,8 +1,8 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/settings.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/settings.py"
 type: "code"
 community: "functools"
-location: "L29"
+location: "L56"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,8 +12,8 @@ tags:
 # get_settings()
 
 ## Connections
-- [[DnsSettings]] - `calls` [EXTRACTED]
-- [[dns_connectorserver.py]] - `imports` [EXTRACTED]
-- [[dns_connectorsettings.py]] - `contains` [EXTRACTED]
+- [[CianSettings]] - `calls` [EXTRACTED]
+- [[cian_connectorserver.py]] - `imports` [EXTRACTED]
+- [[cian_connectorsettings.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/functools

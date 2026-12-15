@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[RELEASE_NOTES_v1.4.0]] - `contains` [EXTRACTED]
 - [[Бюджет живых запросов]] - `contains` [EXTRACTED]
-- [[Гейт выпуска_2]] - `contains` [EXTRACTED]
+- [[Гейт выпуска_3]] - `contains` [EXTRACTED]
 - [[Известные ограничения выпуска_1]] - `contains` [EXTRACTED]
 - [[Ключевые изменения выпуска]] - `contains` [EXTRACTED]
 - [[Не проверено живо (честно)_1]] - `contains` [EXTRACTED]

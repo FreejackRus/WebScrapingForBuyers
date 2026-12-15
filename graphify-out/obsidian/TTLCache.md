@@ -12,7 +12,7 @@ tags:
 # TTLCache
 
 ## Connections
-- [[dot-__init__()_25]] - `method` [EXTRACTED]
+- [[dot-__init__()_24]] - `method` [EXTRACTED]
 - [[dot-__len__()]] - `method` [EXTRACTED]
 - [[dot-clear()_1]] - `method` [EXTRACTED]
 - [[dot-enabled()]] - `method` [EXTRACTED]
@@ -23,9 +23,9 @@ tags:
 - [[dot-set()_1]] - `method` [EXTRACTED]
 - [[dot-ttl_s()]] - `method` [EXTRACTED]
 - [[Bounded LRU cache whose entries expire after ``ttl_s`` seconds. ``ttl_s = 0``…]] - `rationale_for` [EXTRACTED]
-- [[browser()_1]] - `uses` [INFERRED]
+- [[browser()_2]] - `uses` [INFERRED]
 - [[cache.py]] - `contains` [EXTRACTED]
-- [[scenario()_80]] - `calls` [EXTRACTED]
+- [[scenario()_79]] - `calls` [EXTRACTED]
 - [[test_cache_can_be_disabled_by_ttl_zero()]] - `uses` [INFERRED]
 - [[test_challenge_recovery_bypasses_failed_payload_cache()]] - `uses` [INFERRED]
 - [[test_challenge_recovery_reads_browser_again_and_caches_only_success()]] - `uses` [INFERRED]

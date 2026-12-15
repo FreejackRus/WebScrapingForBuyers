@@ -13,8 +13,8 @@ tags:
 
 ## Connections
 - [[MonkeyPatch]] - `references` [EXTRACTED]
-- [[main()_26]] - `calls` [EXTRACTED]
-- [[parametrize_18]] - `references` [EXTRACTED]
+- [[main()_9]] - `calls` [EXTRACTED]
+- [[parametrize_14]] - `references` [EXTRACTED]
 - [[replace_command()]] - `calls` [EXTRACTED]
 - [[test_stdio_probe.py]] - `contains` [EXTRACTED]
 

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/CDP_SETUP.md"
 type: "document"
-community: "goto"
+community: "Authenticated transport: driving your own Chrome"
 location: "L142"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/goto
+  - community/Authenticated_transport_driving_your_own_Chrome
 ---
 
 # How it behaves at runtime
@@ -16,4 +16,4 @@ tags:
 - [[NavBlocked]] - `references` [INFERRED]
 - [[goto()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/goto
+#graphify/document #graphify/INFERRED #community/Authenticated_transport_driving_your_own_Chrome

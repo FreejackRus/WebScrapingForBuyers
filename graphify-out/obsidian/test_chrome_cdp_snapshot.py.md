@@ -15,7 +15,7 @@ tags:
 - [[Viewport capture validation and bounded CDP lifetime, without a browser.]] - `rationale_for` [EXTRACTED]
 - [[asyncio]] - `imports` [EXTRACTED]
 - [[base64]] - `imports` [EXTRACTED]
-- [[capture()_20]] - `contains` [EXTRACTED]
+- [[capture()_18]] - `contains` [EXTRACTED]
 - [[jpeg()]] - `contains` [EXTRACTED]
 - [[json_1]] - `imports` [EXTRACTED]
 - [[metrics()_1]] - `contains` [EXTRACTED]

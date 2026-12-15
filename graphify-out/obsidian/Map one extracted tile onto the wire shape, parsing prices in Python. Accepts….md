@@ -12,6 +12,6 @@ tags:
 # Map one extracted tile onto the wire shape, parsing prices in Python. Accepts…
 
 ## Connections
-- [[_search_item_from_tile()]] - `rationale_for` [EXTRACTED]
+- [[_search_item_from_tile()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/taobao_connector/serverpy

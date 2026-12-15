@@ -12,7 +12,7 @@ members: 16
 ## Members
 - [[$schema]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[_meta]] - code - mcp-servers/ru-marketplace-mcp/server.json
-- [[description_3]] - code - mcp-servers/ru-marketplace-mcp/server.json
+- [[description_1]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[install]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[io.modelcontextprotocol.registrypublisher-provided]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[name_2]] - code - mcp-servers/ru-marketplace-mcp/server.json
@@ -20,7 +20,7 @@ members: 16
 - [[packages]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[repository]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[server.json]] - code - mcp-servers/ru-marketplace-mcp/server.json
-- [[servers]] - code - mcp-servers/ru-marketplace-mcp/server.json
+- [[servers_1]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[source]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[title]] - code - mcp-servers/ru-marketplace-mcp/server.json
 - [[url]] - code - mcp-servers/ru-marketplace-mcp/server.json

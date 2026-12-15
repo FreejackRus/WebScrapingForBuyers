@@ -13,9 +13,9 @@ members: 8
 - [[RELEASE NOTES — v1.5.0 (2026-08-16)]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
 - [[RELEASE_NOTES_v1.5.0]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
 - [[Гейт выпуска]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
-- [[Добавлено_16]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
-- [[Изменено_10]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
-- [[Исправлено_16]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
+- [[Добавлено_14]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
+- [[Изменено_8]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
+- [[Исправлено_14]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
 - [[Осталось непроверенным после v1.5.0]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
 - [[Что вошло в релиз]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.5.0.md
 

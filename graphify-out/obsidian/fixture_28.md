@@ -11,6 +11,6 @@ tags:
 # fixture
 
 ## Connections
-- [[capture()_20]] - `references` [EXTRACTED]
+- [[capture()_18]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_chrome_cdp_snapshotpy

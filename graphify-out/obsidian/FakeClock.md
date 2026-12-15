@@ -12,7 +12,7 @@ tags:
 # FakeClock
 
 ## Connections
-- [[dot-__call__()_2]] - `method` [EXTRACTED]
+- [[dot-__call__()_1]] - `method` [EXTRACTED]
 - [[dot-__init__()_19]] - `method` [EXTRACTED]
 - [[dot-advance()_1]] - `method` [EXTRACTED]
 - [[dot-sleep()]] - `method` [EXTRACTED]

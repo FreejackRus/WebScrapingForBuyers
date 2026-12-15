@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-collect()_1]] - `calls` [EXTRACTED]
-- [[dot-search()_8]] - `calls` [EXTRACTED]
+- [[dot-search()_7]] - `calls` [EXTRACTED]
 - [[isItOfferForProduct()]] - `calls` [EXTRACTED]
 - [[it-scope.test.ts]] - `imports` [EXTRACTED]
 - [[it-scope.ts]] - `contains` [EXTRACTED]

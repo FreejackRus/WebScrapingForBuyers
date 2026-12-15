@@ -1,13 +1,13 @@
 ---
 type: community
 cohesion: 0.09
-members: 26
+members: 25
 ---
 
 # test_cdp_budget.py
 
 **Cohesion:** 0.09 - loosely connected
-**Members:** 26 nodes
+**Members:** 25 nodes
 
 ## Members
 - [[dot-__init__()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/cdp_budget.py
@@ -27,7 +27,6 @@ members: 26
 - [[test_a_long_lived_page_does_not_hold_the_host_slot()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[test_a_refusing_host_fails_fast_instead_of_queueing()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[test_bad_environment_values_fall_back_to_defaults()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
-- [[test_budget_snapshot_helper_reads_the_process_budget()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[test_cdp_budget.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[test_cooldown_gives_the_host_another_chance()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[test_diagnostics_need_no_navigation()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py

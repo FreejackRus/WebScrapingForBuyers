@@ -12,7 +12,7 @@ tags:
 # WildberriesHttpAdapter
 
 ## Connections
-- [[dot-search()_7]] - `method` [EXTRACTED]
+- [[dot-search()_6]] - `method` [EXTRACTED]
 - [[SourceAdapter]] - `implements` [EXTRACTED]
 - [[createHttpMarketplaceSources()]] - `calls` [EXTRACTED]
 - [[http-marketplace-adapter.test.ts]] - `imports` [EXTRACTED]

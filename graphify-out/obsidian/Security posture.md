@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/DEPLOYMENT.md"
 type: "document"
-community: "ru-marketplace-mcp"
+community: "Configuration"
 location: "L128"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ru-marketplace-mcp
+  - community/Configuration
 ---
 
 # Security posture
 
 ## Connections
-- [[Deployment_1]] - `contains` [EXTRACTED]
+- [[Deployment]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp
+#graphify/document #graphify/EXTRACTED #community/Configuration

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/search/api/index.ts"
 type: "code"
-community: "useSearchStore"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useSearchStore
+  - community/useUserStore
 ---
 
 # search/api/index.ts
@@ -26,4 +26,4 @@ tags:
 - [[searchApi]] - `contains` [EXTRACTED]
 - [[sharedapiindex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useSearchStore
+#graphify/code #graphify/EXTRACTED #community/useUserStore

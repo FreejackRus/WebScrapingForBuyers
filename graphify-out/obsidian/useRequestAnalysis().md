@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/features/analysis/request/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # useRequestAnalysis()
@@ -15,4 +15,4 @@ tags:
 - [[requestindex.ts]] - `contains` [EXTRACTED]
 - [[useAnalysisStore]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

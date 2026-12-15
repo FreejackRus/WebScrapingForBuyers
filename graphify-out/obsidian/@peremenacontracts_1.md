@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/package.json"
-type: "code"
-community: "gateway/package.json"
-location: "L14"
+source_file: "apps/analysis/package.json"
+type: "concept"
+community: "deepseek-harness-narrator.ts"
+location: "L23"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/gateway/packagejson
+  - community/deepseek-harness-narratorts
 ---
 
 # @peremena/contracts
 
 ## Connections
-- [[dependencies]] - `contains` [EXTRACTED]
+- [[analysispackage.json]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gateway/packagejson
+#graphify/concept #graphify/EXTRACTED #community/deepseek-harness-narratorts

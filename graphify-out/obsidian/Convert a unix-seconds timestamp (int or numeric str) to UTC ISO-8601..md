@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/server.py"
 type: "rationale"
-community: "ozon_connector/server.py"
+community: "process.py"
 location: "L777"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/processpy
 ---
 
 # Convert a unix-seconds timestamp (int or numeric str) to UTC ISO-8601.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_ts_to_iso()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/processpy

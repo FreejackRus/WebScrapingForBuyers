@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
 type: "code"
-community: "avito_connector/server.py"
+community: "_FakeResponse"
 location: "L851"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/avito_connector/serverpy
+  - community/_FakeResponse
 ---
 
 # test_avito_adapter_maps_classified_fields()
@@ -16,4 +16,4 @@ tags:
 - [[avito_search()]] - `contains` [EXTRACTED]
 - [[compare-connectorteststest_server.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/_FakeResponse

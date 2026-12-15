@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/settings/index.ts"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # AppView
@@ -19,4 +19,4 @@ tags:
 - [[compositionsettingsindex.ts]] - `contains` [EXTRACTED]
 - [[topbaruiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

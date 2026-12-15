@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "json"
+community: "ImageDelivery"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/ImageDelivery
 ---
 
 # Any
 
 ## Connections
-- [[_cdp_render()_1]] - `references` [EXTRACTED]
-- [[_is_qrator_wall()_1]] - `references` [EXTRACTED]
-- [[_search_item_from_tile()_2]] - `references` [EXTRACTED]
+- [[dot-as_dict()_1]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/ImageDelivery

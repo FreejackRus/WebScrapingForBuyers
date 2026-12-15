@@ -12,9 +12,9 @@ tags:
 # _anti_bot_challenge()
 
 ## Connections
-- [[Any_20]] - `references` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
 - [[Return whether an empty rendered page is an anti-bot challenge. ``__BLOCKED__``…]] - `rationale_for` [EXTRACTED]
-- [[_attempt()_4]] - `calls` [EXTRACTED]
+- [[_attempt()_2]] - `calls` [EXTRACTED]
 - [[_cdp_render_search()_1]] - `calls` [EXTRACTED]
 - [[_lamoda_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[lamoda_connectorserver.py]] - `contains` [EXTRACTED]

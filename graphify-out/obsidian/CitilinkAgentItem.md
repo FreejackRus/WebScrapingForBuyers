@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/citilink-agent-adapter.ts"
 type: "code"
-community: "mcp-marketplace-adapter.ts"
+community: "packages_contracts_dist_index"
 location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-marketplace-adapterts
+  - community/packages_contracts_dist_index
 ---
 
 # CitilinkAgentItem
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[citilink-agent-adapter.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

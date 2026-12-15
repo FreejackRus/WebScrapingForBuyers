@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/features/user/logout/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # logout/index.ts
@@ -21,4 +21,4 @@ tags:
 - [[useSearchStore]] - `imports` [EXTRACTED]
 - [[useUserStore]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

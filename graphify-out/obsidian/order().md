@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/procurement-rank.test.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "wb_connector/server.py"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/wb_connector/serverpy
 ---
 
 # order()
@@ -17,4 +17,4 @@ tags:
 - [[assignProcurementRanks()]] - `calls` [EXTRACTED]
 - [[procurement-rank.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

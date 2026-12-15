@@ -1,22 +1,22 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/tests/test_card_out_of_stock_dom.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/tests/test_shape_reference.py"
 type: "code"
-community: "dom.py"
-location: "L31"
+community: "aliexpress-connector/tests/test_parser_live.py"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dompy
+  - community/aliexpress-connector/tests/test_parser_livepy
 ---
 
 # _extract()
 
 ## Connections
 - [[JsdomUnavailable]] - `uses` [INFERRED]
+- [[Path_15]] - `references` [EXTRACTED]
+- [[aliexpress-connectorteststest_shape_reference.py]] - `contains` [EXTRACTED]
 - [[run_extractor()]] - `calls` [EXTRACTED]
-- [[test_a_recommendation_price_is_never_the_products()]] - `calls` [EXTRACTED]
-- [[test_card_out_of_stock_dom.py]] - `contains` [EXTRACTED]
-- [[test_out_of_stock_card_reports_no_price()]] - `calls` [EXTRACTED]
-- [[test_out_of_stock_is_read_from_the_page_text()]] - `calls` [EXTRACTED]
+- [[test_card_extractor_shape_matches_golden()]] - `calls` [EXTRACTED]
+- [[test_search_extractor_shape_matches_golden()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dompy
+#graphify/code #graphify/EXTRACTED #community/aliexpress-connector/tests/test_parser_livepy

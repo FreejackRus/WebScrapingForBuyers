@@ -1,12 +1,12 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/citilink-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "citilink_selfcheck"
+community: "Citilink Connector"
 location: "L57"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/citilink_selfcheck
+  - community/Citilink_Connector
 ---
 
 # Numbers in a tile that are not the price
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Citilink Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/citilink_selfcheck
+#graphify/document #graphify/EXTRACTED #community/Citilink_Connector

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-clear()]] - `method` [EXTRACTED]
-- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-constructor()_5]] - `method` [EXTRACTED]
 - [[dot-get()]] - `method` [EXTRACTED]
 - [[dot-set()]] - `method` [EXTRACTED]
 - [[buildGatewayApp()]] - `calls` [EXTRACTED]

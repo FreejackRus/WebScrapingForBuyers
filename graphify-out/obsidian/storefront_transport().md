@@ -12,7 +12,7 @@ tags:
 # storefront_transport()
 
 ## Connections
-- [[fixture_11]] - `references` [EXTRACTED]
+- [[fixture_21]] - `references` [EXTRACTED]
 - [[get_settings()]] - `calls` [EXTRACTED]
 - [[test_storefront_search.py]] - `contains` [EXTRACTED]
 

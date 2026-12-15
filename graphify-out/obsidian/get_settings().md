@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/settings.py"
 type: "code"
-community: "wb_connector/server.py"
+community: "wb_connector/settings.py"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wb_connector/serverpy
+  - community/wb_connector/settingspy
 ---
 
 # get_settings()
@@ -21,4 +21,4 @@ tags:
 - [[wb_connectorsettings.py]] - `contains` [EXTRACTED]
 - [[wb_selfcheck()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/wb_connector/settingspy

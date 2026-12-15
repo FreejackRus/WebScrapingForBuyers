@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L74"
+community: "Cian Connector"
+location: "L138"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Cian_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Citilink Connector_1]] - `contains` [EXTRACTED]
+- [[Cian Connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Cian_Connector

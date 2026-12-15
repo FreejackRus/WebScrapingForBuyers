@@ -14,7 +14,7 @@ members: 7
 - [[Перед открытием pull request]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 - [[Подготовка]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 - [[Сообщения о сломанном эндпоинте]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
-- [[Тесты]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
+- [[Тесты_1]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 - [[Участие в проекте]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 - [[Что в область проекта входит, а что нет]] - document - mcp-servers/ru-marketplace-mcp/CONTRIBUTING.md
 

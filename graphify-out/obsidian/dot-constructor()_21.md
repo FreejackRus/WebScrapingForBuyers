@@ -1,18 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/blocked-source-cooldown-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/demo-source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L13"
+community: "Как получить доступ"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/Как_получить_доступ
 ---
 
 # .constructor()
 
 ## Connections
-- [[BlockedSourceCooldownAdapter]] - `method` [EXTRACTED]
-- [[SourceAdapter]] - `references` [EXTRACTED]
+- [[DemoSourceAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/Как_получить_доступ

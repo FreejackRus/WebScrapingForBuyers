@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "watchlist-checker.ts"
+community: "citilink-agent.mjs"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/citilink-agentmjs
 ---
 
 # ref_node_os
@@ -17,4 +17,4 @@ tags:
 - [[source-monitor.test.ts]] - `imports_from` [EXTRACTED]
 - [[watchlist.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/concept #graphify/EXTRACTED #community/citilink-agentmjs

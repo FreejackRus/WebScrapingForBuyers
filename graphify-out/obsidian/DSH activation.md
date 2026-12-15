@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/aliexpress-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L84"
+community: "Wildberries Connector"
+location: "L152"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Wildberries_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[AliExpress connector]] - `contains` [EXTRACTED]
+- [[Wildberries Connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Wildberries_Connector

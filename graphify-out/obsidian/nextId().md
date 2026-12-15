@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/store/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # nextId()
@@ -15,4 +15,4 @@ tags:
 - [[analysisstoreindex.ts]] - `contains` [EXTRACTED]
 - [[useAnalysisStore]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

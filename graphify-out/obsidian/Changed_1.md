@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
 community: "Changelog"
-location: "L1814"
+location: "L872"
 tags:
   - graphify/document
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # Changed
 
 ## Connections
-- [[MarketOffer]] - `references` [INFERRED]
-- [[1.2.0 — 2026-07-28 (English)]] - `contains` [EXTRACTED]
+- [[1.5.1 — 2026-08-16]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Changelog

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py"
 type: "code"
-community: "json"
+community: "citilink_connector/server.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/citilink_connector/serverpy
 ---
 
 # citilink_connector/models_output.py
@@ -17,10 +17,10 @@ tags:
 - [[CitilinkSearchResponse]] - `contains` [EXTRACTED]
 - [[CitilinkSelfcheckCheckOut]] - `contains` [EXTRACTED]
 - [[CitilinkSelfcheckResponse]] - `contains` [EXTRACTED]
-- [[MetaOut_7]] - `contains` [EXTRACTED]
+- [[MetaOut_3]] - `contains` [EXTRACTED]
 - [[Pydantic output models for the Citilink MCP connector.]] - `rationale_for` [EXTRACTED]
 - [[citilink_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[models.py]] - `imports_from` [EXTRACTED]
 - [[pydantic]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

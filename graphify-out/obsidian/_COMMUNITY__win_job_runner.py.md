@@ -16,7 +16,7 @@ members: 7
 - [[_IoCounters]] - code - mcp-servers/ru-marketplace-mcp/scripts/_win_job_runner.py
 - [[_win_job_runner.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/_win_job_runner.py
 - [[ctypes]] - concept
-- [[main()_30]] - code - mcp-servers/ru-marketplace-mcp/scripts/_win_job_runner.py
+- [[main()_12]] - code - mcp-servers/ru-marketplace-mcp/scripts/_win_job_runner.py
 
 ## Live Query (requires Dataview plugin)
 

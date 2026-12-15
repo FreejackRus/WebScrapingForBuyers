@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/application/source-monitor.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L70"
+community: "search/src/app.ts"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # .report()
@@ -16,4 +16,4 @@ tags:
 - [[sourceAlerts()]] - `calls` [EXTRACTED]
 - [[summarizeSource()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

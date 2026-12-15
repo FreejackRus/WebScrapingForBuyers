@@ -1,12 +1,12 @@
 ---
 source_file: "apps/identity/src/http/login-limiter.ts"
 type: "code"
-community: "LoginLimiter"
+community: "identity/src/app.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LoginLimiter
+  - community/identity/src/appts
 ---
 
 # login-limiter.ts
@@ -19,4 +19,4 @@ tags:
 - [[identitysrchttproutes.ts]] - `imports_from` [EXTRACTED]
 - [[normalize()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LoginLimiter
+#graphify/code #graphify/EXTRACTED #community/identity/src/appts

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/package.json"
 type: "concept"
-community: "analysis/package.json"
+community: "deepseek-harness-narrator.ts"
 location: "L28"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/analysis/packagejson
+  - community/deepseek-harness-narratorts
 ---
 
 # @types/node
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[analysispackage.json]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/analysis/packagejson
+#graphify/concept #graphify/EXTRACTED #community/deepseek-harness-narratorts

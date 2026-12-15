@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "aliexpress_selfcheck"
+community: "ru-marketplace-mcp"
 location: "L422"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - community/ru-marketplace-mcp
 ---
 
 # Сравнение цен — `compare_*`
@@ -15,4 +15,4 @@ tags:
 - [[compare_sources()]] - `references` [INFERRED]
 - [[Инструменты]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp

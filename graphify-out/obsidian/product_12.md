@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/src/watchlist.test.ts"
+source_file: "apps/web/src/widgets/search/offers/ui/search-notices.test.tsx"
 type: "code"
-community: "watchlist-checker.ts"
-location: "L13"
+community: "packages_contracts_dist_index"
+location: "L14"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/packages_contracts_dist_index
 ---
 
 # product
 
 ## Connections
-- [[watchlist.test.ts]] - `contains` [EXTRACTED]
+- [[search-notices.test.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

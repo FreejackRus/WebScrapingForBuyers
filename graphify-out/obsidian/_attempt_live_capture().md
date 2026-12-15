@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/server.py"
 type: "code"
-community: "citilink_card"
+community: "chrome_cdp.py"
 location: "L1820"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/chrome_cdppy
 ---
 
 # _attempt_live_capture()
@@ -19,4 +19,4 @@ tags:
 - [[get_context()]] - `calls` [EXTRACTED]
 - [[navigation_budget()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/chrome_cdppy

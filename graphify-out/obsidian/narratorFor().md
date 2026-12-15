@@ -2,7 +2,7 @@
 source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
 community: "compare-models.ts"
-location: "L37"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # narratorFor()
 
 ## Connections
-- [[OllamaAnalysisNarrator]] - `calls` [EXTRACTED]
+- [[VllmAnalysisNarrator]] - `calls` [EXTRACTED]
 - [[compare-models.ts]] - `contains` [EXTRACTED]
 - [[evaluate()_1]] - `calls` [EXTRACTED]
 

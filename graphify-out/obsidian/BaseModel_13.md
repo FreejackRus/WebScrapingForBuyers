@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "lamoda_connector/server.py"
+community: "log_event"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lamoda_connector/serverpy
+  - community/log_event
 ---
 
 # BaseModel
 
 ## Connections
-- [[LamodaCardResponse]] - `inherits` [EXTRACTED]
-- [[LamodaSearchItemOut]] - `inherits` [EXTRACTED]
-- [[LamodaSearchResponse]] - `inherits` [EXTRACTED]
-- [[LamodaSizeOut]] - `inherits` [EXTRACTED]
+- [[MegamarketCardResponse]] - `inherits` [EXTRACTED]
+- [[MegamarketSearchItemOut]] - `inherits` [EXTRACTED]
+- [[MegamarketSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/log_event

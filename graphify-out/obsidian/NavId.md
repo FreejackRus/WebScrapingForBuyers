@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/layer/MobileNav.tsx"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # NavId
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[MobileNav.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

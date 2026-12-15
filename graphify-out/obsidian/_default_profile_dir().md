@@ -12,7 +12,7 @@ tags:
 # _default_profile_dir()
 
 ## Connections
-- [[Path_15]] - `references` [EXTRACTED]
+- [[Path_13]] - `references` [EXTRACTED]
 - [[Platform-appropriate location for the dedicated scraping profile.]] - `rationale_for` [EXTRACTED]
 - [[chrome_cdp.py]] - `contains` [EXTRACTED]
 

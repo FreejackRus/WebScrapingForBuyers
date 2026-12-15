@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "compare_verify_offer"
+community: "compare_prices"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare_verify_offer
+  - community/compare_prices
 ---
 
 # pattern
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[compare_browser_snapshot()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compare_verify_offer
+#graphify/code #graphify/EXTRACTED #community/compare_prices

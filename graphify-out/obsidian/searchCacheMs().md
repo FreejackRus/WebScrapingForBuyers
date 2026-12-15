@@ -2,7 +2,7 @@
 source_file: "apps/search/src/application/search-service.ts"
 type: "code"
 community: "validateGroundedNarration"
-location: "L68"
+location: "L69"
 tags:
   - graphify/code
   - graphify/EXTRACTED

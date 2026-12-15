@@ -1,12 +1,12 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_handoff_liveness_consistency.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_review_regressions.py"
 type: "code"
-community: "transport/__init__.py"
-location: "L30"
+community: "test_review_regressions.py"
+location: "L24"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/transport/__init__py
+  - community/test_review_regressionspy
 ---
 
 # open_page()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[browser()_3]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/transport/__init__py
+#graphify/code #graphify/INFERRED #community/test_review_regressionspy

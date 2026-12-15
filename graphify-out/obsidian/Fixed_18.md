@@ -1,20 +1,27 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.2.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "compare_prices"
-location: "L51"
+community: "Fixed"
+location: "L1060"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Fixed
 ---
 
 # Fixed
 
 ## Connections
-- [[compare_prices()]] - `references` [INFERRED]
-- [[marketplace_sources()]] - `references` [INFERRED]
-- [[taobao_selfcheck()]] - `references` [INFERRED]
-- [[v2.2.0]] - `contains` [EXTRACTED]
+- [[1.4.0 — 2026-08-08]] - `contains` [EXTRACTED]
+- [[_as_count()]] - `references` [INFERRED]
+- [[_as_price()]] - `references` [INFERRED]
+- [[_kopeck_to_rub()]] - `references` [INFERRED]
+- [[_posted_at()]] - `references` [INFERRED]
+- [[_to_int()]] - `references` [INFERRED]
+- [[_to_number()]] - `references` [INFERRED]
+- [[coerce_price()]] - `references` [INFERRED]
+- [[coerce_rating()]] - `references` [INFERRED]
+- [[parse_retry_after()]] - `references` [INFERRED]
+- [[wb_card()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Fixed

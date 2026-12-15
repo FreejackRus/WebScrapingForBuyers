@@ -12,7 +12,7 @@ tags:
 # noteWbRateLimited()
 
 ## Connections
-- [[dot-search()_7]] - `calls` [EXTRACTED]
+- [[dot-search()_6]] - `calls` [EXTRACTED]
 - [[http-marketplace-adapter.test.ts]] - `imports` [EXTRACTED]
 - [[http-marketplace-adapter.ts]] - `imports` [EXTRACTED]
 - [[mcp-marketplace-adapter.ts]] - `imports` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # test_number_coercion()
 
 ## Connections
-- [[parametrize_32]] - `references` [EXTRACTED]
+- [[parametrize_28]] - `references` [EXTRACTED]
 - [[test_ssr.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_number_coercion

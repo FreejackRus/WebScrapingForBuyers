@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Guard the UTF-8 decoding between Python and Node in the DOM harness. On a…]] - `rationale_for` [EXTRACTED]
-- [[_extract()_11]] - `contains` [EXTRACTED]
+- [[_extract()_9]] - `contains` [EXTRACTED]
 - [[domtest.py]] - `imports_from` [EXTRACTED]
 - [[pathlib]] - `imports_from` [EXTRACTED]
 - [[pytest]] - `imports` [EXTRACTED]

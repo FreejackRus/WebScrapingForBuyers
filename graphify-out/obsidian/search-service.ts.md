@@ -18,6 +18,7 @@ tags:
 - [[DEFAULT_SOURCE_TIMEOUT_MS]] - `contains` [EXTRACTED]
 - [[Listener]] - `contains` [EXTRACTED]
 - [[PriceHistoryStore]] - `imports` [EXTRACTED]
+- [[SOURCE_TIMEOUT_LIMIT_MS]] - `contains` [EXTRACTED]
 - [[SearchRetention]] - `contains` [EXTRACTED]
 - [[SearchService]] - `contains` [EXTRACTED]
 - [[SourceAdapter]] - `imports` [EXTRACTED]

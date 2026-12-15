@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "Pacer"
+community: "ProductIdentity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Pacer
+  - community/ProductIdentity
 ---
 
 # parametrize
 
 ## Connections
-- [[test_a_nonsense_gap_does_not_crash_construction()]] - `references` [EXTRACTED]
+- [[test_gtin_rejects_malformed_values()]] - `references` [EXTRACTED]
+- [[test_non_latin_variant_conflicts_are_not_erased()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Pacer
+#graphify/code #graphify/EXTRACTED #community/ProductIdentity

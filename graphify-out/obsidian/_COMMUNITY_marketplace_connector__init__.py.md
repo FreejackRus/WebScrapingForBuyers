@@ -30,9 +30,9 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_test_main.py]]
+- 1 edge to [[_COMMUNITY_marketplace-connectorteststest_server.py]]
 - 1 edge to [[_COMMUNITY_test_cli.py]]
 - 1 edge to [[_COMMUNITY_test_public_contract_snapshot.py]]
-- 1 edge to [[_COMMUNITY_marketplace-connectorteststest_server.py]]
 
 ## Top bridge nodes
 - [[marketplace_connector__init__.py]] - degree 7, connects to 4 communities

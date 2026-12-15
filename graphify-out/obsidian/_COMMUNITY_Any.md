@@ -10,7 +10,7 @@ members: 21
 **Members:** 21 nodes
 
 ## Members
-- [[Any_26]] - code
+- [[Any_25]] - code
 - [[Coerce to a positive finite float, or None. Never 0 as a stand-in for missing,…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/ssr.py
 - [[One named price out of ``baobabPayload.additionalPrices``. The SERP snippet…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/ssr.py
 - [[Parse a search results page into products plus result metadata. Two prices are…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/ssr.py
@@ -43,11 +43,11 @@ SORT file.name ASC
 - 34 edges to [[_COMMUNITY_ssr.py]]
 - 5 edges to [[_COMMUNITY_merge_card_collections]]
 - 2 edges to [[_COMMUNITY_zone_snippets]]
-- 1 edge to [[_COMMUNITY_yandex_card]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 - 1 edge to [[_COMMUNITY_Fixed]]
 
 ## Top bridge nodes
-- [[Any_26]] - degree 26, connects to 3 communities
+- [[Any_25]] - degree 26, connects to 3 communities
 - [[parse_search()]] - degree 19, connects to 3 communities
 - [[parse_zone_items()]] - degree 12, connects to 2 communities
 - [[_to_number()]] - degree 12, connects to 2 communities

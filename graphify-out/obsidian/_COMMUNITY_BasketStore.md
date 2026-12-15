@@ -12,7 +12,7 @@ members: 12
 ## Members
 - [[dot-add()_1]] - code - apps/gateway/src/basket-store.ts
 - [[dot-clear()_3]] - code - apps/gateway/src/basket-store.ts
-- [[dot-constructor()_26]] - code - apps/gateway/src/basket-store.ts
+- [[dot-constructor()_25]] - code - apps/gateway/src/basket-store.ts
 - [[dot-drain()_3]] - code - apps/gateway/src/basket-store.ts
 - [[dot-flush()_3]] - code - apps/gateway/src/basket-store.ts
 - [[dot-list()_2]] - code - apps/gateway/src/basket-store.ts
@@ -31,10 +31,9 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_gatewaysrcapp.ts]]
+- 4 edges to [[_COMMUNITY_gatewaysrcapp.ts]]
 - 2 edges to [[_COMMUNITY_basket-routes.test.ts]]
-- 2 edges to [[_COMMUNITY_basket-store.ts]]
 
 ## Top bridge nodes
-- [[BasketStore]] - degree 16, connects to 3 communities
+- [[BasketStore]] - degree 16, connects to 2 communities
 - [[dot-load()_6]] - degree 3, connects to 1 community

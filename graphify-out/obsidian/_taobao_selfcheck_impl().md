@@ -15,9 +15,9 @@ tags:
 - [[NavBlocked]] - `uses` [INFERRED]
 - [[TaobaoSelfcheckResponse]] - `calls` [EXTRACTED]
 - [[_anti_bot_challenge()]] - `calls` [EXTRACTED]
-- [[_cdp_render()_2]] - `calls` [EXTRACTED]
+- [[_cdp_render()_1]] - `calls` [EXTRACTED]
 - [[_login_wall_markers()]] - `calls` [EXTRACTED]
-- [[missing_required_families()_1]] - `calls` [EXTRACTED]
+- [[missing_required_families()_2]] - `calls` [EXTRACTED]
 - [[taobao_connectorserver.py]] - `contains` [EXTRACTED]
 - [[taobao_selfcheck()]] - `calls` [EXTRACTED]
 

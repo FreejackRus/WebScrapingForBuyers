@@ -1,26 +1,24 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/src/infrastructure/structured-narrator.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L554"
+community: "structured-narrator.ts"
+location: "L458"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # .filterRelevance()
 
 ## Connections
-- [[dot-chatJson()_1]] - `calls` [EXTRACTED]
 - [[NarrationError]] - `calls` [EXTRACTED]
-- [[OllamaAnalysisNarrator]] - `method` [EXTRACTED]
 - [[RelevanceFilterInput]] - `references` [EXTRACTED]
 - [[RelevanceFilterResult]] - `references` [EXTRACTED]
+- [[StructuredNarrator]] - `method` [EXTRACTED]
 - [[clip()]] - `calls` [EXTRACTED]
 - [[narrationNeedsRussianRetry()]] - `calls` [EXTRACTED]
 - [[object()]] - `calls` [EXTRACTED]
 - [[parseWarnings()]] - `calls` [EXTRACTED]
-- [[recording()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

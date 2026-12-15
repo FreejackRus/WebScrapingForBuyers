@@ -19,7 +19,7 @@ members: 11
 - [[_root_version()]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
 - [[_scan()]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
 - [[check_versions.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
-- [[main()_25]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
+- [[main()_7]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
 - [[sweep()]] - code - mcp-servers/ru-marketplace-mcp/scripts/check_versions.py
 
 ## Live Query (requires Dataview plugin)

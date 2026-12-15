@@ -1,20 +1,22 @@
 ---
 type: community
-cohesion: 0.10
-members: 37
+cohesion: 0.09
+members: 39
 ---
 
 # netlab-price-feed.ts
 
-**Cohesion:** 0.10 - loosely connected
-**Members:** 37 nodes
+**Cohesion:** 0.09 - loosely connected
+**Members:** 39 nodes
 
 ## Members
-- [[dot-articlesFor()]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
-- [[dot-constructor()_9]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
-- [[dot-load()_2]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
+- [[dot-articlesFor()]] - code - apps/search/src/domain/source-adapter.ts
+- [[dot-articlesFor()_1]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
+- [[dot-constructor()_7]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
+- [[dot-load()_1]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
 - [[dot-push()]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
 - [[dot-search()_4]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
+- [[2026-10-12 — v0.0.3 артикулы из прайса, группировка, проверка карточек дистрибуторов, характеристики]] - document - docs/PROJECT_CONTEXT.md
 - [[ENTITIES_2]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
 - [[NETLAB_PRICE_COLUMNS]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
 - [[NETLAB_PRICE_LABEL]] - code - apps/search/src/infrastructure/sources/netlab-price-feed.ts
@@ -56,19 +58,22 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 8 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 7 edges to [[_COMMUNITY_b2b-distributor-adapter.ts]]
-- 6 edges to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 5 edges to [[_COMMUNITY_offer-assessment.ts]]
 - 5 edges to [[_COMMUNITY_product-from-query.ts]]
-- 4 edges to [[_COMMUNITY_SourceAdapter]]
 - 3 edges to [[_COMMUNITY_marketplace-relevance.ts]]
 - 3 edges to [[_COMMUNITY_search-service.ts]]
 - 3 edges to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
-- 3 edges to [[_COMMUNITY_packages_contracts_dist_index]]
-- 1 edge to [[_COMMUNITY_watchlist-checker.ts]]
+- 2 edges to [[_COMMUNITY_storefront-distributor-adapter.ts]]
+- 1 edge to [[_COMMUNITY_card-verifiers.ts]]
+- 1 edge to [[_COMMUNITY_wb_connectorserver.py]]
+- 1 edge to [[_COMMUNITY_offersuiindex.tsx]]
+- 1 edge to [[_COMMUNITY_Итерации]]
 
 ## Top bridge nodes
-- [[netlab-price-feed.ts]] - degree 47, connects to 9 communities
+- [[netlab-price-feed.ts]] - degree 47, connects to 8 communities
+- [[2026-10-12 — v0.0.3 артикулы из прайса, группировка, проверка карточек дистрибуторов, характеристики]] - degree 7, connects to 5 communities
 - [[netlab-price-feed.test.ts]] - degree 18, connects to 3 communities
 - [[NetlabPriceFeedAdapter]] - degree 10, connects to 2 communities
 - [[toNetlabOffer()]] - degree 8, connects to 1 community
-- [[isNetlabCandidate()]] - degree 7, connects to 1 community

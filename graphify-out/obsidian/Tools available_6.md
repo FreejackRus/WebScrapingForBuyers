@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/megamarket-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/avito-connector/SKILL.md"
 type: "document"
-community: "Megamarket Connector"
+community: "marketplace_sources"
 location: "L19"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Megamarket_Connector
+  - community/marketplace_sources
 ---
 
 # Tools available
 
 ## Connections
-- [[Megamarket Connector_1]] - `contains` [EXTRACTED]
-- [[megamarket_selfcheck()]] - `references` [INFERRED]
+- [[Avito Connector]] - `contains` [EXTRACTED]
+- [[avito_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Megamarket_Connector
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

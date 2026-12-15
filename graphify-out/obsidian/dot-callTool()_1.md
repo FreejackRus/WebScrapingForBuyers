@@ -1,21 +1,20 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
-community: "card-verifiers.ts"
-location: "L257"
+community: "mcp-marketplace-adapter.ts"
+location: "L243"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/card-verifiersts
+  - graphify/INFERRED
+  - community/mcp-marketplace-adapterts
 ---
 
 # .callTool()
 
 ## Connections
-- [[dot-connect()]] - `calls` [EXTRACTED]
-- [[dot-invoke()]] - `calls` [EXTRACTED]
-- [[dot-reset()_2]] - `calls` [EXTRACTED]
-- [[MarketplaceMcpClient]] - `method` [EXTRACTED]
-- [[isMcpSessionLostError()]] - `calls` [EXTRACTED]
+- [[dot-fetch()_1]] - `calls` [INFERRED]
+- [[dot-fetchCitilinkCards()]] - `calls` [INFERRED]
+- [[dot-fetchMappedOffers()]] - `calls` [INFERRED]
+- [[MarketplaceToolCaller]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/INFERRED #community/mcp-marketplace-adapterts

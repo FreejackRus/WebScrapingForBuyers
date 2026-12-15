@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "workspace/ui/index.tsx"
+community: "offers/ui/index.tsx"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/workspace/ui/indextsx
+  - community/offers/ui/indextsx
 ---
 
 # packages_contracts_dist_index_iscurrentcomparableoffer
@@ -14,4 +14,4 @@ tags:
 - [[offersuiindex.tsx]] - `imports` [EXTRACTED]
 - [[workspaceuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/workspace/ui/indextsx
+#graphify/concept #graphify/EXTRACTED #community/offers/ui/indextsx

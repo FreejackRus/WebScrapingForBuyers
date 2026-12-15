@@ -1,15 +1,16 @@
 ---
 type: community
-cohesion: 0.33
-members: 6
+cohesion: 0.29
+members: 7
 ---
 
 # Headed Chrome + VNC (прогрев антибота)
 
-**Cohesion:** 0.33 - loosely connected
-**Members:** 6 nodes
+**Cohesion:** 0.29 - loosely connected
+**Members:** 7 nodes
 
 ## Members
+- [[CHROME_VNC]] - document - docs/CHROME_VNC.md
 - [[Headed Chrome + VNC (прогрев антибота)]] - document - docs/CHROME_VNC.md
 - [[На самом сервере (Ubuntu 24.04)]] - document - docs/CHROME_VNC.md
 - [[Порты]] - document - docs/CHROME_VNC.md
@@ -29,4 +30,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes
-- [[Headed Chrome + VNC (прогрев антибота)]] - degree 7, connects to 2 communities
+- [[Headed Chrome + VNC (прогрев антибота)]] - degree 7, connects to 1 community
+- [[CHROME_VNC]] - degree 2, connects to 1 community

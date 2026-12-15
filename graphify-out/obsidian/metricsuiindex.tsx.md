@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/widgets/search/metrics/ui/index.tsx"
 type: "code"
-community: "workspace/ui/index.tsx"
+community: "shared/lib/index.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/workspace/ui/indextsx
+  - community/shared/lib/indexts
 ---
 
 # metrics/ui/index.tsx
@@ -18,4 +18,4 @@ tags:
 - [[money]] - `imports` [EXTRACTED]
 - [[sharedlibindex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/workspace/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/shared/lib/indexts

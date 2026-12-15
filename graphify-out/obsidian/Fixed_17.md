@@ -1,24 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
+source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.3.0.md"
 type: "document"
-community: "compare_prices"
-location: "L1831"
+community: "v1.3.0 — MPStats и разбор аудита"
+location: "L155"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/v130__MPStats_и_разбор_аудита
 ---
 
 # Fixed
 
 ## Connections
-- [[Pacer]] - `references` [INFERRED]
-- [[1.2.0 — 2026-07-28 (English)]] - `contains` [EXTRACTED]
-- [[citilink_card()]] - `references` [INFERRED]
-- [[compare_prices()]] - `references` [INFERRED]
-- [[dns_card()]] - `references` [INFERRED]
-- [[marketplace_sources()]] - `references` [INFERRED]
-- [[result()]] - `references` [INFERRED]
-- [[shape_signature()]] - `references` [INFERRED]
+- [[classify_http_error()]] - `references` [INFERRED]
+- [[coerce_price()]] - `references` [INFERRED]
+- [[v1.3.0 — MPStats, and an audit's worth of fixes (English)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/v130__MPStats_и_разбор_аудита

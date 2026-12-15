@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py"
 type: "code"
-community: "raise_tool_error"
+community: "TransportDownError"
 location: "L1093"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/TransportDownError
 ---
 
 # _numeric_card_id()
@@ -18,4 +18,4 @@ tags:
 - [[compare_connectorserver.py]] - `contains` [EXTRACTED]
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/TransportDownError

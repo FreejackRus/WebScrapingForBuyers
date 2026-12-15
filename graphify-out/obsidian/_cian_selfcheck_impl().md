@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "code"
-community: "_cian_selfcheck_impl"
+community: "cian_connector/server.py"
 location: "L978"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_cian_selfcheck_impl
+  - community/cian_connector/serverpy
 ---
 
 # _cian_selfcheck_impl()
@@ -19,9 +19,9 @@ tags:
 - [[_fetch_search()]] - `calls` [EXTRACTED]
 - [[_probe()_1]] - `contains` [EXTRACTED]
 - [[_record()]] - `contains` [EXTRACTED]
-- [[_search_smoke()]] - `indirect_call` [INFERRED]
+- [[_search_smoke()_1]] - `indirect_call` [INFERRED]
 - [[_validate_region()]] - `calls` [EXTRACTED]
 - [[cian_connectorserver.py]] - `contains` [EXTRACTED]
 - [[cian_selfcheck()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_cian_selfcheck_impl
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

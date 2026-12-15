@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "packages_contracts_dist_index_product"
+community: "packages_contracts_dist_index"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/packages_contracts_dist_index
 ---
 
 # packages_contracts_dist_index_product
@@ -56,6 +56,7 @@ tags:
 - [[search-service.test.ts]] - `imports` [EXTRACTED]
 - [[search-service.ts]] - `imports` [EXTRACTED]
 - [[searchapiindex.ts]] - `imports` [EXTRACTED]
+- [[searchsrchttproutes.ts]] - `imports` [EXTRACTED]
 - [[searchstoreindex.ts]] - `imports` [EXTRACTED]
 - [[share-linkindex.ts]] - `imports` [EXTRACTED]
 - [[source-adapter.ts]] - `imports` [EXTRACTED]
@@ -66,4 +67,4 @@ tags:
 - [[watchlistapiindex.ts]] - `imports` [EXTRACTED]
 - [[wildcard-article.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index

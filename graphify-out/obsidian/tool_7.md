@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "cian_search"
+community: "marketplace_sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cian_search
+  - community/marketplace_sources
 ---
 
 # tool
 
 ## Connections
-- [[cian_card()]] - `references` [EXTRACTED]
-- [[cian_search()]] - `references` [EXTRACTED]
+- [[marketplace_sources()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cian_search
+#graphify/code #graphify/EXTRACTED #community/marketplace_sources

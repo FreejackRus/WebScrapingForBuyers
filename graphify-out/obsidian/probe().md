@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/tests/test_parser_live.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py"
 type: "code"
-community: "aliexpress-connector/tests/test_parser_live.py"
-location: "L125"
+community: "detmir_connector/server.py"
+location: "L689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress-connector/tests/test_parser_livepy
+  - community/detmir_connector/serverpy
 ---
 
 # probe()
 
 ## Connections
-- [[test_live_cdp_reads_a_real_grid_and_card()]] - `contains` [EXTRACTED]
+- [[DetmirSelfcheckEntry]] - `calls` [EXTRACTED]
+- [[detmir_selfcheck()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress-connector/tests/test_parser_livepy
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

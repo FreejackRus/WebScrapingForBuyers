@@ -17,7 +17,7 @@ tags:
 - [[wb_questions()]] - `references` [EXTRACTED]
 - [[wb_reviews()]] - `references` [EXTRACTED]
 - [[wb_root_info()]] - `references` [EXTRACTED]
-- [[wb_search()_1]] - `references` [EXTRACTED]
+- [[wb_search()]] - `references` [EXTRACTED]
 - [[wb_seller()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

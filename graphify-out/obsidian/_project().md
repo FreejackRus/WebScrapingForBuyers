@@ -12,7 +12,7 @@ tags:
 # _project()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
+- [[Any_29]] - `references` [EXTRACTED]
 - [[The contract a client can rely on per tool, argument and response shape.]] - `rationale_for` [EXTRACTED]
 - [[_live_contract()]] - `calls` [EXTRACTED]
 - [[_strip_prose()]] - `calls` [EXTRACTED]

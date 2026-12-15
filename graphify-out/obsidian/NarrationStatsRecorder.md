@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-accepted()]] - `method` [EXTRACTED]
-- [[dot-constructor()_10]] - `method` [EXTRACTED]
+- [[dot-constructor()_9]] - `method` [EXTRACTED]
 - [[dot-rejected()]] - `method` [EXTRACTED]
 - [[dot-snapshot()_1]] - `method` [EXTRACTED]
 - [[dot-warningsDropped()]] - `method` [EXTRACTED]

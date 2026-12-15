@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/procurement-rank.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L34"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # compare()
@@ -18,4 +18,4 @@ tags:
 - [[procurement-rank.ts]] - `contains` [EXTRACTED]
 - [[Только нужные площадки `MARKETPLACE_SOURCES`]] - `references` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/packages_contracts_dist_index
+#graphify/code #graphify/INFERRED #community/search-servicets

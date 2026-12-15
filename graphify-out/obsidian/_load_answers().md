@@ -12,8 +12,8 @@ tags:
 # _load_answers()
 
 ## Connections
-- [[Any_28]] - `references` [EXTRACTED]
-- [[main()_36]] - `calls` [EXTRACTED]
+- [[Any_27]] - `references` [EXTRACTED]
+- [[main()_33]] - `calls` [EXTRACTED]
 - [[model_routing_eval.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/model_routing_evalpy

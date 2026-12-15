@@ -12,7 +12,7 @@ tags:
 # _additional_price()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[One named price out of ``baobabPayload.additionalPrices``. The SERP snippet…]] - `rationale_for` [EXTRACTED]
 - [[_as_list()_1]] - `calls` [EXTRACTED]
 - [[_to_number()]] - `calls` [EXTRACTED]

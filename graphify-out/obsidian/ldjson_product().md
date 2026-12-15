@@ -12,7 +12,7 @@ tags:
 # ldjson_product()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_iter_ldjson()]] - `calls` [EXTRACTED]
 - [[parse_card()]] - `calls` [EXTRACTED]

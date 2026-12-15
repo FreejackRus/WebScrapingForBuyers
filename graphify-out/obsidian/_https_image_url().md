@@ -12,7 +12,7 @@ tags:
 # _https_image_url()
 
 ## Connections
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[Keep only a real https photo URL; lazy placeholders are data URIs.]] - `rationale_for` [EXTRACTED]
 - [[_item_from_payload()]] - `calls` [EXTRACTED]
 - [[aliexpress_connectorserver.py]] - `contains` [EXTRACTED]

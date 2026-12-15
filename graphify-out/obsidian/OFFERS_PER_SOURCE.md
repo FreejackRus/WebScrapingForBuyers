@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/source-adapter.ts"
 type: "code"
-community: "mcp-marketplace-adapter.ts"
-location: "L33"
+community: "packages_contracts_dist_index"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-marketplace-adapterts
+  - community/packages_contracts_dist_index
 ---
 
 # OFFERS_PER_SOURCE
@@ -18,4 +18,4 @@ tags:
 - [[netlab-client.ts]] - `imports` [EXTRACTED]
 - [[source-adapter.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

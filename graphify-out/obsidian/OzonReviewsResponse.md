@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/models_output.py"
 type: "code"
-community: "ozon_connector/server.py"
+community: "ozon_connector/models_output.py"
 location: "L65"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/ozon_connector/models_outputpy
 ---
 
 # OzonReviewsResponse
@@ -18,4 +18,4 @@ tags:
 - [[ozon_connectorserver.py]] - `imports` [EXTRACTED]
 - [[ozon_reviews()]] - `uses` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/models_outputpy

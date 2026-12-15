@@ -1,19 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "YandexProduct"
+community: "compare_connector/models_output.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/YandexProduct
+  - community/compare_connector/models_outputpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[YandexCardResponse]] - `inherits` [EXTRACTED]
-- [[YandexProduct]] - `inherits` [EXTRACTED]
-- [[YandexReview]] - `inherits` [EXTRACTED]
-- [[YandexSearchResponse]] - `inherits` [EXTRACTED]
+- [[CompareResponse]] - `inherits` [EXTRACTED]
+- [[MarketOffer]] - `inherits` [EXTRACTED]
+- [[SourceOutcome]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/YandexProduct
+#graphify/code #graphify/EXTRACTED #community/compare_connector/models_outputpy

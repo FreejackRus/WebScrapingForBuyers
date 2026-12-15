@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/server.py"
 type: "rationale"
-community: "taobao_connector/server.py"
-location: "L113"
+community: "lamoda_connector/server.py"
+location: "L126"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/taobao_connector/serverpy
+  - community/lamoda_connector/serverpy
 ---
 
 # Space this source's requests out, and back off if it refused us. Reads…
 
 ## Connections
-- [[_polite_wait()_7]] - `rationale_for` [EXTRACTED]
+- [[_polite_wait()_6]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/taobao_connector/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/lamoda_connector/serverpy

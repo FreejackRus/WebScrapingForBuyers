@@ -13,7 +13,7 @@ members: 10
 - [[Expose Chrome DevTools on 0.0.0.0 and rewrite advertised websocket hosts.]] - rationale - deploy/chrome/cdp-proxy.py
 - [[cdp-proxy.py]] - code - deploy/chrome/cdp-proxy.py
 - [[handle_client()]] - code - deploy/chrome/cdp-proxy.py
-- [[main()_27]] - code - deploy/chrome/cdp-proxy.py
+- [[main()_10]] - code - deploy/chrome/cdp-proxy.py
 - [[pipe()]] - code - deploy/chrome/cdp-proxy.py
 - [[read_headers()]] - code - deploy/chrome/cdp-proxy.py
 - [[rewrite_payload()]] - code - deploy/chrome/cdp-proxy.py

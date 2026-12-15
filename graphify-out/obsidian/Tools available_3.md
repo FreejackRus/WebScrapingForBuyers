@@ -1,17 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/aliexpress-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "aliexpress_selfcheck"
-location: "L16"
+community: "success"
+location: "L25"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - graphify/INFERRED
+  - community/success
 ---
 
 # Tools available
 
 ## Connections
-- [[AliExpress connector_1]] - `contains` [EXTRACTED]
+- [[Ozon Connector]] - `contains` [EXTRACTED]
+- [[ozon_selfcheck()]] - `references` [INFERRED]
+- [[success()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/INFERRED #community/success

@@ -54,8 +54,8 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_dns-connectorteststest_card_extractor_dom.py]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
+- 1 edge to [[_COMMUNITY_dns-connectorteststest_search_extractor_dom.py]]
+- 1 edge to [[_COMMUNITY_json]]
 
 ## Top bridge nodes
 - [[dns-connectorteststest_server.py]] - degree 25, connects to 3 communities

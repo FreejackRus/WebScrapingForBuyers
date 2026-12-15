@@ -2,19 +2,20 @@
 source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
 community: "mcp-marketplace-adapter.ts"
-location: "L243"
+location: "L257"
 tags:
   - graphify/code
-  - graphify/INFERRED
+  - graphify/EXTRACTED
   - community/mcp-marketplace-adapterts
 ---
 
 # .callTool()
 
 ## Connections
-- [[dot-fetch()_1]] - `calls` [INFERRED]
-- [[dot-fetchCitilinkCards()]] - `calls` [INFERRED]
-- [[dot-fetchMappedOffers()]] - `calls` [INFERRED]
-- [[MarketplaceToolCaller]] - `method` [EXTRACTED]
+- [[dot-connect()]] - `calls` [EXTRACTED]
+- [[dot-invoke()]] - `calls` [EXTRACTED]
+- [[dot-reset()_2]] - `calls` [EXTRACTED]
+- [[MarketplaceMcpClient]] - `method` [EXTRACTED]
+- [[isMcpSessionLostError()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/mcp-marketplace-adapterts
+#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts

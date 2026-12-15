@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/basket-store.ts"
 type: "code"
-community: "basket-store.ts"
+community: "gateway/src/app.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/basket-storets
+  - community/gateway/src/appts
 ---
 
 # basket-store.ts
@@ -31,4 +31,4 @@ tags:
 - [[ref_node_path]] - `imports_from` [EXTRACTED]
 - [[str()_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/basket-storets
+#graphify/code #graphify/EXTRACTED #community/gateway/src/appts

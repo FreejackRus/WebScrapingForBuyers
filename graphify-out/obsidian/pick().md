@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "code"
-community: "megamarket_connector/server.py"
+community: "log_event"
 location: "L564"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/log_event
 ---
 
 # pick()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_parse_items()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/log_event

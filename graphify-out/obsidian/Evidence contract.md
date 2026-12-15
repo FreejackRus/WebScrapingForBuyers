@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/work/evals/visual-evidence-contract.md"
 type: "document"
-community: "goto"
+community: "HandoffBusyError"
 location: "L8"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/goto
+  - community/HandoffBusyError
 ---
 
 # Evidence contract
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Optional native-vision evidence]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/goto
+#graphify/document #graphify/EXTRACTED #community/HandoffBusyError

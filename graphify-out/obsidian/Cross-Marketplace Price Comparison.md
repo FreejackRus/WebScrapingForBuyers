@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[Gotchas_4]] - `contains` [EXTRACTED]
 - [[Reading the result correctly]] - `contains` [EXTRACTED]
-- [[Tools_4]] - `contains` [EXTRACTED]
-- [[Trust boundary_2]] - `contains` [EXTRACTED]
-- [[When NOT to use]] - `contains` [EXTRACTED]
-- [[When to use_1]] - `contains` [EXTRACTED]
-- [[Workflow]] - `contains` [EXTRACTED]
+- [[Tools_3]] - `contains` [EXTRACTED]
+- [[Trust boundary_4]] - `contains` [EXTRACTED]
+- [[When NOT to use_2]] - `contains` [EXTRACTED]
+- [[When to use_3]] - `contains` [EXTRACTED]
+- [[Workflow_2]] - `contains` [EXTRACTED]
 - [[dshskillscompare-pricesSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Cross-Marketplace_Price_Comparison

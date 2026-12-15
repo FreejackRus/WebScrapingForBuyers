@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/avito-connector/SKILL.md"
 type: "document"
-community: "raise_tool_error"
+community: "marketplace_sources"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/marketplace_sources
 ---
 
 # dsh/skills/avito-connector/SKILL.md
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Avito Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/raise_tool_error
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

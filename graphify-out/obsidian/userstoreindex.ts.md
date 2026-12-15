@@ -20,6 +20,6 @@ tags:
 - [[useUserStore]] - `contains` [EXTRACTED]
 - [[userapiindex.ts]] - `imports_from` [EXTRACTED]
 - [[userApi]] - `imports` [EXTRACTED]
-- [[zustand_1]] - `imports_from` [EXTRACTED]
+- [[zustand]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/useUserStore

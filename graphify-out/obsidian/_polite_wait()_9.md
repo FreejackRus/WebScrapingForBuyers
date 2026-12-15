@@ -1,20 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "code"
-community: "megamarket_connector/server.py"
-location: "L126"
+community: "json"
+location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/json
 ---
 
 # _polite_wait()
 
 ## Connections
 - [[Space this source's requests out, and back off if it refused us. Reads…_8]] - `rationale_for` [EXTRACTED]
-- [[_attempt()_5]] - `calls` [EXTRACTED]
-- [[_final_catalog_url()]] - `calls` [EXTRACTED]
-- [[megamarket_connectorserver.py]] - `contains` [EXTRACTED]
+- [[_cdp_render()_2]] - `calls` [EXTRACTED]
+- [[dns_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/json

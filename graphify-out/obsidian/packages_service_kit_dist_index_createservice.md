@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "gateway/src/app.ts"
+community: "identity/src/app.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/gateway/src/appts
+  - community/identity/src/appts
 ---
 
 # packages_service_kit_dist_index_createservice
@@ -16,4 +16,4 @@ tags:
 - [[identitysrcapp.ts]] - `imports` [EXTRACTED]
 - [[searchsrcapp.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gateway/src/appts
+#graphify/concept #graphify/EXTRACTED #community/identity/src/appts

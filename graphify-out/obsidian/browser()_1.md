@@ -1,24 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_handoff_liveness_consistency.py"
 type: "code"
-community: "taobao"
-location: "L20"
+community: "test_handoff_liveness_consistency.py"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/taobao
+  - graphify/EXTRACTED
+  - community/test_handoff_liveness_consistencypy
 ---
 
 # browser()
 
 ## Connections
-- [[TTLCache]] - `uses` [INFERRED]
-- [[compare-connectorteststest_browser_handoff.py]] - `contains` [EXTRACTED]
-- [[current_url()]] - `indirect_call` [INFERRED]
-- [[evaluate()_3]] - `contains` [EXTRACTED]
-- [[fixture_13]] - `references` [EXTRACTED]
-- [[open_page()_1]] - `indirect_call` [INFERRED]
-- [[reveal()]] - `indirect_call` [INFERRED]
-- [[taobao()]] - `indirect_call` [INFERRED]
+- [[fixture_6]] - `references` [EXTRACTED]
+- [[open_page()]] - `indirect_call` [INFERRED]
+- [[test_handoff_liveness_consistency.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/taobao
+#graphify/code #graphify/EXTRACTED #community/test_handoff_liveness_consistencypy

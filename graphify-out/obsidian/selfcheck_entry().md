@@ -12,7 +12,7 @@ tags:
 # selfcheck_entry()
 
 ## Connections
-- [[Any_2]] - `references` [EXTRACTED]
+- [[Any_1]] - `references` [EXTRACTED]
 - [[Build one normalized selfcheck sub-check entry. state must be 'healthy' …]] - `rationale_for` [EXTRACTED]
 - [[resilience.py]] - `contains` [EXTRACTED]
 - [[selfcheck_result()]] - `calls` [EXTRACTED]

@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/avito-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
 type: "document"
-community: "raise_tool_error"
-location: "L13"
+community: "Cian Connector"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/Cian_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[Avito Connector]] - `contains` [EXTRACTED]
+- [[Cian Connector]] - `contains` [EXTRACTED]
+- [[compare_prices()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/raise_tool_error
+#graphify/document #graphify/EXTRACTED #community/Cian_Connector

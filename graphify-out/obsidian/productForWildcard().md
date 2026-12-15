@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/wildcard-article.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "product-from-query.ts"
 location: "L88"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/product-from-queryts
 ---
 
 # productForWildcard()
@@ -19,4 +19,4 @@ tags:
 - [[wildcard-article.test.ts]] - `calls` [EXTRACTED]
 - [[wildcard-article.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/product-from-queryts

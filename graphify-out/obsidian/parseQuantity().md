@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/basket-store.ts"
 type: "code"
-community: "basket-store.ts"
+community: "gateway/src/app.ts"
 location: "L38"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/basket-storets
+  - community/gateway/src/appts
 ---
 
 # parseQuantity()
@@ -17,4 +17,4 @@ tags:
 - [[gatewaysrcapp.ts]] - `imports` [EXTRACTED]
 - [[isBasketItem()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/basket-storets
+#graphify/code #graphify/EXTRACTED #community/gateway/src/appts

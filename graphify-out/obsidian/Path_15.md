@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "chrome_cdp.py"
+community: "aliexpress-connector/tests/test_parser_live.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/chrome_cdppy
+  - community/aliexpress-connector/tests/test_parser_livepy
 ---
 
 # Path
 
 ## Connections
-- [[_default_profile_dir()]] - `references` [EXTRACTED]
+- [[_extract()_10]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/chrome_cdppy
+#graphify/code #graphify/EXTRACTED #community/aliexpress-connector/tests/test_parser_livepy

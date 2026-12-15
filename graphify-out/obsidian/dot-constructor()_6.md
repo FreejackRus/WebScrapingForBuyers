@@ -1,17 +1,18 @@
 ---
-source_file: "apps/identity/src/http/login-limiter.ts"
+source_file: "apps/gateway/src/watchlist.ts"
 type: "code"
-community: "LoginLimiter"
-location: "L15"
+community: "WatchlistStore"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/LoginLimiter
+  - community/WatchlistStore
 ---
 
 # .constructor()
 
 ## Connections
-- [[LoginLimiter]] - `method` [EXTRACTED]
+- [[dot-load()]] - `calls` [EXTRACTED]
+- [[WatchlistStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/LoginLimiter
+#graphify/code #graphify/EXTRACTED #community/WatchlistStore

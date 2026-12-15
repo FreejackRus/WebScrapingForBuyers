@@ -22,12 +22,12 @@ members: 51
 - [[SEARCHABLE must never name a source that lacks a _SEARCH_IMPLS entry — that is…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[The sign guard must cover the unicode minusen-dashem-dash, not only ASCII…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[__call__()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
-- [[card()_11]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
+- [[card()_8]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[compare-connectorteststest_server.py]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[fail()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[inf is not a price either ``10400`` blows up ``float()`` with OverflowError,…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[json.loads admits NaNInfinity by default, and int() raises on both. coerce_int…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
-- [[parametrize_12]] - code
+- [[parametrize_8]] - code
 - [[test_a_display_unit_is_flagged()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[test_a_genuine_cheapest_is_left_alone()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
 - [[test_a_new_product_carries_no_condition_warning()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py
@@ -70,29 +70,28 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 20 edges to [[_COMMUNITY_offer]]
+- 17 edges to [[_COMMUNITY_offer]]
 - 14 edges to [[_COMMUNITY_MarketOffer]]
-- 4 edges to [[_COMMUNITY__FakeResponse_1]]
-- 3 edges to [[_COMMUNITY_test_card_verification_records.py]]
+- 8 edges to [[_COMMUNITY__FakeResponse_1]]
 - 3 edges to [[_COMMUNITY_test_all_requested_sources_missing_is_an_error]]
 - 3 edges to [[_COMMUNITY_json]]
+- 2 edges to [[_COMMUNITY_taobao]]
 - 2 edges to [[_COMMUNITY_search]]
+- 2 edges to [[_COMMUNITY_types]]
 - 2 edges to [[_COMMUNITY_TransportDownError]]
-- 1 edge to [[_COMMUNITY_wb_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_avito_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_YandexProduct]]
-- 1 edge to [[_COMMUNITY_taobao_connectormodels_output.py]]
+- 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
 - 1 edge to [[_COMMUNITY_test_sources_run_concurrently]]
-- 1 edge to [[_COMMUNITY_megamarket_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_test_distribution_contract.py]]
+- 1 edge to [[_COMMUNITY_test_degraded_yandex_rows_never_rank_with_a_subscription_price]]
+- 1 edge to [[_COMMUNITY_test_wildberries_adapter_tolerates_a_no_results_response]]
+- 1 edge to [[_COMMUNITY_e2e_stdio_check.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 - 1 edge to [[_COMMUNITY_compare_connectormodels_output.py]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 
 ## Top bridge nodes
-- [[compare-connectorteststest_server.py]] - degree 86, connects to 19 communities
-- [[parametrize_12]] - degree 10, connects to 1 community
+- [[compare-connectorteststest_server.py]] - degree 86, connects to 18 communities
+- [[parametrize_8]] - degree 10, connects to 1 community
 - [[test_short_queries_are_rejected()]] - degree 5, connects to 1 community
 - [[test_a_display_unit_is_flagged()]] - degree 2, connects to 1 community
 - [[test_a_genuine_cheapest_is_left_alone()]] - degree 2, connects to 1 community

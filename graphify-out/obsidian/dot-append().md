@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/history/price-history-store.ts"
 type: "code"
-community: "watchlist-checker.ts"
+community: "search/src/app.ts"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/search/src/appts
 ---
 
 # .append()
@@ -16,4 +16,4 @@ tags:
 - [[dot-schedule()_3]] - `calls` [EXTRACTED]
 - [[PriceHistoryStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

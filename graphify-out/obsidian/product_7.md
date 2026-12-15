@@ -1,8 +1,8 @@
 ---
-source_file: "apps/web/src/widgets/search/offers/ui/search-notices.test.tsx"
+source_file: "apps/search/src/domain/offer-verification.test.ts"
 type: "code"
 community: "packages_contracts_dist_index"
-location: "L14"
+location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # product
 
 ## Connections
-- [[search-notices.test.tsx]] - `contains` [EXTRACTED]
+- [[offer-verification.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

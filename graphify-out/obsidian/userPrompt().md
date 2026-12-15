@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[buildGatewayApp()]] - `calls` [EXTRACTED]
-- [[chatHistory()]] - `calls` [EXTRACTED]
+- [[chatHistory()_1]] - `calls` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gateway/src/appts

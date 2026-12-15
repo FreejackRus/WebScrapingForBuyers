@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/widgets/search/offers/ui/index.test.tsx"
 type: "code"
-community: "offers/ui/index.test.tsx"
+community: "packages_contracts_dist_index"
 location: "L32"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offers/ui/indextesttsx
+  - community/packages_contracts_dist_index
 ---
 
 # tablePage
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[offersuiindex.test.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offers/ui/indextesttsx
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

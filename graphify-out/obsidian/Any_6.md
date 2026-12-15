@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "log_event"
+community: "domtest.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/log_event
+  - community/domtestpy
 ---
 
 # Any
 
 ## Connections
-- [[log_event()]] - `references` [EXTRACTED]
+- [[run_extractor()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/log_event
+#graphify/code #graphify/EXTRACTED #community/domtestpy

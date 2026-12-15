@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/hooks/useSearchHotkey.ts"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # useSearchHotkey.ts
@@ -16,4 +16,4 @@ tags:
 - [[react]] - `imports_from` [EXTRACTED]
 - [[useSearchHotkey()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

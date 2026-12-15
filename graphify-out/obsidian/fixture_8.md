@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_main.py"
+community: "Clock"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_mainpy
+  - community/Clock
 ---
 
 # fixture
 
 ## Connections
-- [[no_server_start()]] - `references` [EXTRACTED]
+- [[Clock]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_mainpy
+#graphify/code #graphify/EXTRACTED #community/Clock

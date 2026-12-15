@@ -2,7 +2,7 @@
 source_file: "apps/analysis/src/app.ts"
 type: "code"
 community: "analysis/src/app.ts"
-location: "L32"
+location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED

@@ -1,22 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py"
+source_file: "mcp-servers/ru-marketplace-mcp/examples/avito_search.py"
 type: "code"
-community: "cmd_doctor"
-location: "L436"
+community: "avito_connector/server.py"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cmd_doctor
+  - community/avito_connector/serverpy
 ---
 
 # main()
 
 ## Connections
-- [[cli.py]] - `contains` [EXTRACTED]
-- [[cmd_doctor()]] - `calls` [EXTRACTED]
-- [[cmd_install()]] - `calls` [EXTRACTED]
-- [[log_event()]] - `calls` [EXTRACTED]
-- [[main()_5]] - `calls` [EXTRACTED]
-- [[marketplace_connector__main__.py]] - `imports` [EXTRACTED]
+- [[avito_search()_1]] - `calls` [EXTRACTED]
+- [[avito_search.py]] - `contains` [EXTRACTED]
+- [[avito_seller()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cmd_doctor
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

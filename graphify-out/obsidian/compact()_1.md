@@ -1,19 +1,18 @@
 ---
-source_file: "apps/search/src/domain/offer-grouping.ts"
+source_file: "apps/search/src/domain/query-understanding.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
-location: "L13"
+community: "product-from-query.ts"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/product-from-queryts
 ---
 
 # compact()
 
 ## Connections
-- [[normaliseArticleText()]] - `calls` [EXTRACTED]
-- [[offer-grouping.ts]] - `contains` [EXTRACTED]
-- [[offerModelKey()]] - `calls` [EXTRACTED]
+- [[mergeUnderstanding()]] - `calls` [EXTRACTED]
+- [[query-understanding.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/product-from-queryts

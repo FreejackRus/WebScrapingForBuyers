@@ -1,17 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_chrome_cdp_raw_lifecycle.py"
+source_file: "scripts/eval-search.mjs"
 type: "code"
-community: "transport/__init__.py"
-location: "L123"
+community: "eval-search.mjs"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transport/__init__py
+  - community/eval-searchmjs
 ---
 
 # run()
 
 ## Connections
-- [[test_raw_cleanup_is_bounded_and_preserves_original_failure()]] - `contains` [EXTRACTED]
+- [[eval-search.mjs]] - `contains` [EXTRACTED]
+- [[inStock()_1]] - `indirect_call` [INFERRED]
+- [[isDistributor()_1]] - `calls` [EXTRACTED]
+- [[sleep()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/eval-searchmjs

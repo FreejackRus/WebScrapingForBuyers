@@ -1,21 +1,21 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
 type: "code"
-community: "_patch_tier1"
-location: "L947"
+community: "_RecordingPacer"
+location: "L2178"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/_patch_tier1
+  - graphify/EXTRACTED
+  - community/_RecordingPacer
 ---
 
 # scenario()
 
 ## Connections
-- [[_patch_tier1()]] - `calls` [EXTRACTED]
-- [[always_blocked()]] - `indirect_call` [INFERRED]
-- [[ok_cdp()]] - `indirect_call` [INFERRED]
-- [[stealth_ok()]] - `indirect_call` [INFERRED]
-- [[test_fetch_composer_uses_scrapling_before_cdp()]] - `contains` [EXTRACTED]
+- [[_clear_wb_cache()]] - `calls` [EXTRACTED]
+- [[_tool_error_payload()_1]] - `calls` [EXTRACTED]
+- [[fake_safe_get_text()_2]] - `indirect_call` [INFERRED]
+- [[no_wait()_2]] - `indirect_call` [INFERRED]
+- [[test_a_refusal_streak_reaches_the_operator()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/_patch_tier1
+#graphify/code #graphify/EXTRACTED #community/_RecordingPacer

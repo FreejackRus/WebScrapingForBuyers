@@ -1,12 +1,12 @@
 ---
 source_file: "scripts/hooks/require-agent-preamble.mjs"
 type: "code"
-community: "watchlist-checker.ts"
+community: "citilink-agent.mjs"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/citilink-agentmjs
 ---
 
 # prompt
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[require-agent-preamble.mjs]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/citilink-agentmjs

@@ -11,7 +11,7 @@ members: 34
 
 ## Members
 - [[A gate that cannot fail is worse than no gate at all.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
-- [[Any_8]] - code
+- [[Any_7]] - code
 - [[Byte equality with platform line endings folded to LF.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
 - [[Command fragments for one emitted dsh row. From a source checkout, ``uv run…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[Evaluate the shipped guards full wins, then decision, then compare.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
@@ -37,7 +37,7 @@ members: 34
 - [[_workspace_root()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[_yaml_double()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[cmd_install()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
-- [[parametrize_14]] - code
+- [[parametrize_12]] - code
 - [[test_dsh_bundle.py]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
 - [[test_dsh_bundle_contains_only_yaml_json_and_markdown()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
 - [[test_dsh_manifest_points_at_the_patch_and_has_no_scoped_name()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_dsh_bundle.py
@@ -53,14 +53,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 9 edges to [[_COMMUNITY_json]]
-- 1 edge to [[_COMMUNITY_cmd_doctor]]
+- 10 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 
 ## Top bridge nodes
 - [[test_dsh_bundle.py]] - degree 15, connects to 3 communities
-- [[cmd_install()]] - degree 5, connects to 2 communities
 - [[_dsh_patch_block()]] - degree 7, connects to 1 community
+- [[cmd_install()]] - degree 5, connects to 1 community
 - [[_config_block()]] - degree 5, connects to 1 community
 - [[_dsh_command()]] - degree 5, connects to 1 community

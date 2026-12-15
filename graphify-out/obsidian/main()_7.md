@@ -1,19 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/src/aliexpress_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_versions.py"
 type: "code"
-community: "run_server"
-location: "L13"
+community: "check_versions.py"
+location: "L85"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/check_versionspy
 ---
 
 # main()
 
 ## Connections
-- [[Run the server on the transport selected by the environment (stdio default).]] - `rationale_for` [EXTRACTED]
-- [[aliexpress_connector__main__.py]] - `contains` [EXTRACTED]
-- [[run_server()]] - `calls` [INFERRED]
+- [[Mismatch]] - `calls` [EXTRACTED]
+- [[_root_version()]] - `calls` [EXTRACTED]
+- [[check_versions.py]] - `contains` [EXTRACTED]
+- [[sweep()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/check_versionspy

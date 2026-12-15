@@ -12,13 +12,13 @@ tags:
 # _graphql_card()
 
 ## Connections
-- [[Any_20]] - `references` [EXTRACTED]
+- [[Any_18]] - `references` [EXTRACTED]
 - [[NotFoundError]] - `uses` [INFERRED]
 - [[ParserDriftError]] - `uses` [INFERRED]
 - [[Tier-1 POST the SKU-enrichment query over plain HTTPS.]] - `rationale_for` [EXTRACTED]
 - [[TransportDownError]] - `uses` [INFERRED]
 - [[_lamoda_selfcheck_impl()]] - `calls` [EXTRACTED]
-- [[_polite_wait()_8]] - `calls` [EXTRACTED]
+- [[_polite_wait()_6]] - `calls` [EXTRACTED]
 - [[_proxy()_5]] - `calls` [EXTRACTED]
 - [[build_client()]] - `calls` [INFERRED]
 - [[lamoda_card()]] - `calls` [EXTRACTED]

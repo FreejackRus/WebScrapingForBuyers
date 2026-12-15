@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/procurement-rank.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L47"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # assignProcurementRanks()
@@ -22,4 +22,4 @@ tags:
 - [[procurement-rank.ts]] - `contains` [EXTRACTED]
 - [[search-service.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

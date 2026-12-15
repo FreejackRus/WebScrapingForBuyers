@@ -1,34 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "Any"
+community: "test_public_contract_snapshot.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/test_public_contract_snapshotpy
 ---
 
 # Any
 
 ## Connections
-- [[_address()]] - `references` [EXTRACTED]
-- [[_agent()]] - `references` [EXTRACTED]
-- [[_as_float()]] - `references` [EXTRACTED]
-- [[_b()]] - `references` [EXTRACTED]
-- [[_build_json_query()]] - `references` [EXTRACTED]
-- [[_cdp_post_json()]] - `references` [EXTRACTED]
-- [[_clean_url()]] - `references` [EXTRACTED]
-- [[_compose_title()]] - `references` [EXTRACTED]
-- [[_d()]] - `references` [EXTRACTED]
-- [[_fetch_search()]] - `references` [EXTRACTED]
-- [[_metro_rows()]] - `references` [EXTRACTED]
-- [[_offer_row()]] - `references` [EXTRACTED]
-- [[_parse_card()]] - `references` [EXTRACTED]
-- [[_parse_offers()]] - `references` [EXTRACTED]
-- [[_price_history()]] - `references` [EXTRACTED]
-- [[_price_of()]] - `references` [EXTRACTED]
-- [[_rooms()]] - `references` [EXTRACTED]
-- [[_s()]] - `references` [EXTRACTED]
-- [[_views()]] - `references` [EXTRACTED]
+- [[_contract_diff()]] - `references` [EXTRACTED]
+- [[_live_contract()]] - `references` [EXTRACTED]
+- [[_project()]] - `references` [EXTRACTED]
+- [[_strip_prose()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/test_public_contract_snapshotpy

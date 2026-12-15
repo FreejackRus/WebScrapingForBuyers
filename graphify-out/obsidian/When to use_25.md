@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/dns-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "dns_selfcheck"
+community: "Citilink Connector"
 location: "L13"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/dns_selfcheck
+  - community/Citilink_Connector
 ---
 
 # When to use
 
 ## Connections
-- [[DNS-Shop Connector_1]] - `contains` [EXTRACTED]
+- [[Citilink Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/dns_selfcheck
+#graphify/document #graphify/EXTRACTED #community/Citilink_Connector

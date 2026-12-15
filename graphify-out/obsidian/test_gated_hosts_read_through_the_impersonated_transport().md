@@ -15,7 +15,7 @@ tags:
 - [[_clear_wb_cache()]] - `calls` [EXTRACTED]
 - [[fake_impersonated()_1]] - `contains` [EXTRACTED]
 - [[forbidden_budgeted()]] - `contains` [EXTRACTED]
-- [[parametrize_36]] - `references` [EXTRACTED]
+- [[parametrize_35]] - `references` [EXTRACTED]
 - [[scenario()_98]] - `contains` [EXTRACTED]
 - [[test_helpers.py]] - `contains` [EXTRACTED]
 

@@ -1,5 +1,5 @@
 ---
-source_file: "apps/search/src/domain/offer-verification.test.ts"
+source_file: "apps/search/src/application/disabled-sources.test.ts"
 type: "code"
 community: "packages_contracts_dist_index"
 location: "L8"
@@ -12,6 +12,6 @@ tags:
 # product
 
 ## Connections
-- [[offer-verification.test.ts]] - `contains` [EXTRACTED]
+- [[applicationdisabled-sources.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

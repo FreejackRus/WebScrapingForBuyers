@@ -1,21 +1,18 @@
 ---
 source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L100"
+community: "compare-models.ts"
+location: "L98"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/ollama-analysis-narratorts
+  - graphify/EXTRACTED
+  - community/compare-modelsts
 ---
 
 # recording()
 
 ## Connections
-- [[dot-answer()]] - `calls` [INFERRED]
-- [[dot-filterRelevance()]] - `calls` [INFERRED]
-- [[dot-summarize()]] - `calls` [INFERRED]
 - [[compare-models.ts]] - `contains` [EXTRACTED]
 - [[evaluate()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/compare-modelsts

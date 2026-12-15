@@ -12,7 +12,7 @@ tags:
 # DnsCardResponse
 
 ## Connections
-- [[BaseModel_7]] - `inherits` [EXTRACTED]
+- [[BaseModel_16]] - `inherits` [EXTRACTED]
 - [[dns_card()]] - `uses` [INFERRED]
 - [[dns_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[dns_connectorserver.py]] - `imports` [EXTRACTED]

@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "taobao_connector/settings.py"
+community: "megamarket_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao_connector/settingspy
+  - community/megamarket_connector/settingspy
 ---
 
 # BaseSettings
 
 ## Connections
-- [[TaobaoSettings]] - `inherits` [EXTRACTED]
+- [[MegamarketSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao_connector/settingspy
+#graphify/code #graphify/EXTRACTED #community/megamarket_connector/settingspy

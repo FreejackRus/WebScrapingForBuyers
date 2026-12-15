@@ -12,7 +12,7 @@ tags:
 # OzonCardVerifier
 
 ## Connections
-- [[dot-constructor()_15]] - `method` [EXTRACTED]
+- [[dot-constructor()_17]] - `method` [EXTRACTED]
 - [[dot-fetch()_1]] - `method` [EXTRACTED]
 - [[dot-supports()_1]] - `method` [EXTRACTED]
 - [[CardVerifier]] - `implements` [EXTRACTED]

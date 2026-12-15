@@ -12,7 +12,7 @@ tags:
 # _FakeProc
 
 ## Connections
-- [[dot-__init__()_39]] - `method` [EXTRACTED]
+- [[dot-__init__()_40]] - `method` [EXTRACTED]
 - [[dot-kill()]] - `method` [EXTRACTED]
 - [[dot-poll()]] - `method` [EXTRACTED]
 - [[dot-wait()_4]] - `method` [EXTRACTED]

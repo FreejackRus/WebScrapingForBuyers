@@ -1,8 +1,8 @@
 ---
-source_file: "apps/web/src/entities/search/store/initial-filter.test.ts"
+source_file: "apps/search/src/application/search-service.test.ts"
 type: "code"
 community: "packages_contracts_dist_index"
-location: "L6"
+location: "L10"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # product
 
 ## Connections
-- [[initial-filter.test.ts]] - `contains` [EXTRACTED]
+- [[search-service.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

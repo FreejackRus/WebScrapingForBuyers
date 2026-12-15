@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/application/quality-eval.ts"
 type: "code"
-community: "quality-eval.ts"
-location: "L155"
+community: "QualityEvaluator"
+location: "L156"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/quality-evalts
+  - community/QualityEvaluator
 ---
 
 # .trigger()
@@ -15,4 +15,4 @@ tags:
 - [[dot-run()]] - `calls` [EXTRACTED]
 - [[QualityEvaluator]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/quality-evalts
+#graphify/code #graphify/EXTRACTED #community/QualityEvaluator

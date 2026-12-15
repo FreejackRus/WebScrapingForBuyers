@@ -12,6 +12,6 @@ tags:
 # evaluate()
 
 ## Connections
-- [[browser()_1]] - `contains` [EXTRACTED]
+- [[browser()_2]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/taobao

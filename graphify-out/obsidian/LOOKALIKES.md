@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/wildcard-article.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "marketplace-relevance.ts"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/marketplace-relevancets
 ---
 
 # LOOKALIKES
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[wildcard-article.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/marketplace-relevancets

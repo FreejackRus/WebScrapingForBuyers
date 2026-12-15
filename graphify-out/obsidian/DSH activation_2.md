@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/cian-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L138"
+community: "Detsky Mir Connector"
+location: "L98"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Detsky_Mir_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Cian Connector_1]] - `contains` [EXTRACTED]
+- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Detsky_Mir_Connector

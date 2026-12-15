@@ -20,6 +20,6 @@ tags:
 - [[toggleCompare()]] - `contains` [EXTRACTED]
 - [[useCompareIds()]] - `contains` [EXTRACTED]
 - [[useCompareStore]] - `contains` [EXTRACTED]
-- [[zustand_1]] - `imports_from` [EXTRACTED]
+- [[zustand]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/compare/ui/indextsx

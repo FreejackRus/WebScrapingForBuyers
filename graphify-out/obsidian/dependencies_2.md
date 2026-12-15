@@ -1,21 +1,22 @@
 ---
-source_file: "apps/identity/package.json"
+source_file: "apps/search/package.json"
 type: "code"
-community: "identity/package.json"
+community: "search/package.json"
 location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/identity/packagejson
+  - community/search/packagejson
 ---
 
 # dependencies
 
 ## Connections
-- [[@fastifycookie]] - `contains` [EXTRACTED]
-- [[@peremenacontracts_5]] - `contains` [EXTRACTED]
-- [[@peremenaservice-kit_5]] - `contains` [EXTRACTED]
-- [[fastify_5]] - `contains` [EXTRACTED]
-- [[identitypackage.json]] - `contains` [EXTRACTED]
+- [[@modelcontextprotocolsdk]] - `contains` [EXTRACTED]
+- [[@peremenacontracts_4]] - `contains` [EXTRACTED]
+- [[@peremenaservice-kit_4]] - `contains` [EXTRACTED]
+- [[exceljs]] - `contains` [EXTRACTED]
+- [[fastify_4]] - `contains` [EXTRACTED]
+- [[searchpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/identity/packagejson
+#graphify/code #graphify/EXTRACTED #community/search/packagejson

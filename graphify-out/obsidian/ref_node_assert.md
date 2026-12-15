@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "compare-models.ts"
+community: "evaluate-procurement.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/compare-modelsts
+  - community/evaluate-procurementts
 ---
 
 # ref_node_assert
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[evaluate-procurement.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/compare-modelsts
+#graphify/concept #graphify/EXTRACTED #community/evaluate-procurementts

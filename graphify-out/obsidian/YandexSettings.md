@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/settings.py"
 type: "code"
-community: "functools"
+community: "yandex_connector/settings.py"
 location: "L19"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/yandex_connector/settingspy
 ---
 
 # YandexSettings
@@ -18,4 +18,4 @@ tags:
 - [[test_the_proxy_secret_never_appears_in_settings_dumps()_5]] - `uses` [INFERRED]
 - [[yandex_connectorsettings.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/yandex_connector/settingspy

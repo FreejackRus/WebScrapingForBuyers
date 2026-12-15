@@ -2,7 +2,7 @@
 source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
 community: "mcp-marketplace-adapter.ts"
-location: "L736"
+location: "L749"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[dot-fetchCitilinkCards()]] - `indirect_call` [INFERRED]
-- [[dot-search()_8]] - `calls` [EXTRACTED]
+- [[dot-search()_7]] - `calls` [EXTRACTED]
+- [[dot-search()_12]] - `indirect_call` [INFERRED]
 - [[dot-search()_6]] - `indirect_call` [INFERRED]
-- [[dot-search()_7]] - `indirect_call` [INFERRED]
 - [[dot-search()_4]] - `indirect_call` [INFERRED]
 - [[dot-search()]] - `indirect_call` [INFERRED]
 - [[citilink-agent-adapter.ts]] - `imports` [EXTRACTED]

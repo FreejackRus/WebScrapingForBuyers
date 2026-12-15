@@ -10,7 +10,7 @@ members: 11
 **Members:** 11 nodes
 
 ## Members
-- [[dot-__call__()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
+- [[dot-__call__()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[dot-__init__()_18]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[dot-advance()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
 - [[Clock]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py
@@ -19,8 +19,8 @@ members: 11
 - [[__init__()_2]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cache.py
 - [[advance()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cache.py
 - [[clock()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cache.py
-- [[fixture_6]] - code
 - [[fixture_7]] - code
+- [[fixture_8]] - code
 
 ## Live Query (requires Dataview plugin)
 

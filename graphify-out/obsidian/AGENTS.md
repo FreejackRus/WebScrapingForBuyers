@@ -16,7 +16,7 @@ tags:
 - [[models]] - `references` [EXTRACTED]
 - [[orchestration]] - `references` [EXTRACTED]
 - [[review]] - `references` [EXTRACTED]
-- [[tools_8]] - `references` [EXTRACTED]
+- [[tools_7]] - `references` [EXTRACTED]
 - [[Правила работы с WebScrapingForBuyers]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/AGENTSmd

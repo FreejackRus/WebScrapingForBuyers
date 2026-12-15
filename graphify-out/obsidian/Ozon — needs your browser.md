@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "yandex_card"
+community: "Anti-bot reality, source by source"
 location: "L211"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/Anti-bot_reality_source_by_source
 ---
 
 # Ozon — needs your browser
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[Shipped sources]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/EXTRACTED #community/Anti-bot_reality_source_by_source

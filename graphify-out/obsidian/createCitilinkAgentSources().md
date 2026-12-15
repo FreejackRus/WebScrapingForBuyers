@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/citilink-agent-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L92"
+community: "search/src/app.ts"
+location: "L104"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # createCitilinkAgentSources()
@@ -17,4 +17,4 @@ tags:
 - [[citilink-agent-adapter.ts]] - `contains` [EXTRACTED]
 - [[searchsrcapp.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

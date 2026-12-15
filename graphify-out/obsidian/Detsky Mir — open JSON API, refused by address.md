@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "yandex_card"
+community: "Anti-bot reality, source by source"
 location: "L182"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/Anti-bot_reality_source_by_source
 ---
 
 # Detsky Mir — open JSON API, refused by address
@@ -15,4 +15,4 @@ tags:
 - [[Shipped sources]] - `contains` [EXTRACTED]
 - [[detmir_card()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/EXTRACTED #community/Anti-bot_reality_source_by_source

@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py"
 type: "code"
-community: "PageLike"
-location: "L605"
+community: "BearerAuthMiddleware"
+location: "L120"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PageLike
+  - community/BearerAuthMiddleware
 ---
 
 # .__init__()
 
 ## Connections
-- [[_RawCdpPage]] - `method` [EXTRACTED]
-- [[_WsLike]] - `references` [EXTRACTED]
+- [[BearerAuthMiddleware]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PageLike
+#graphify/code #graphify/EXTRACTED #community/BearerAuthMiddleware

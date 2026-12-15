@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/infrastructure/deepseek-harness-narrator.ts"
 type: "code"
-community: "analysis/package.json"
+community: "deepseek-harness-narrator.ts"
 location: "L23"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/packagejson
+  - community/deepseek-harness-narratorts
 ---
 
 # ProcurementAdapter
@@ -17,4 +17,4 @@ tags:
 - [[deepseek-harness-narrator.ts]] - `contains` [EXTRACTED]
 - [[runProcurementHarness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/packagejson
+#graphify/code #graphify/EXTRACTED #community/deepseek-harness-narratorts

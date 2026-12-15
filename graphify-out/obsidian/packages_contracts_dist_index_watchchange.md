@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # packages_contracts_dist_index_watchchange
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[watch-compare.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/concept #graphify/EXTRACTED #community/search-servicets

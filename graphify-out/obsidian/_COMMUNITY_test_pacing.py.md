@@ -48,8 +48,8 @@ SORT file.name ASC
 - 2 edges to [[_COMMUNITY_test_concurrent_callers_do_not_both_skip_the_gap]]
 - 2 edges to [[_COMMUNITY_test_a_zero_gap_disables_pacing]]
 - 2 edges to [[_COMMUNITY_test_the_gap_can_be_overridden_per_call]]
-- 1 edge to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
+- 1 edge to [[_COMMUNITY_json]]
 
 ## Top bridge nodes
 - [[test_pacing.py]] - degree 28, connects to 10 communities

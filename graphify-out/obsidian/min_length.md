@@ -11,6 +11,6 @@ tags:
 # min_length
 
 ## Connections
-- [[wb_search()_1]] - `references` [EXTRACTED]
+- [[wb_search()]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

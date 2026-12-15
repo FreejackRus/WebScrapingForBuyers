@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "code"
-community: "dns_card"
+community: "json"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/json
 ---
 
 # _extract_product_id()
@@ -16,4 +16,4 @@ tags:
 - [[dns_card()]] - `calls` [EXTRACTED]
 - [[dns_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns_card
+#graphify/code #graphify/EXTRACTED #community/json

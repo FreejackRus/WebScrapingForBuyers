@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-collect()]] - `calls` [EXTRACTED]
-- [[dot-search()_7]] - `calls` [EXTRACTED]
+- [[dot-search()_6]] - `calls` [EXTRACTED]
 - [[http-marketplace-adapter.ts]] - `imports` [EXTRACTED]
 - [[mcp-marketplace-adapter.ts]] - `imports` [EXTRACTED]
 - [[presentWbRateLimited()]] - `calls` [EXTRACTED]

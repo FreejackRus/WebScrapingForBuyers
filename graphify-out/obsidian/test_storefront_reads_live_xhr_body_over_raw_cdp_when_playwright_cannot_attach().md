@@ -26,7 +26,7 @@ tags:
 - [[refused()_1]] - `contains` [EXTRACTED]
 - [[release()_1]] - `contains` [EXTRACTED]
 - [[response_body()]] - `contains` [EXTRACTED]
-- [[scenario()_90]] - `contains` [EXTRACTED]
+- [[scenario()_87]] - `contains` [EXTRACTED]
 - [[test_storefront_search.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach

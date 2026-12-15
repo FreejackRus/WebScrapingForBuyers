@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_pricehistorypoint]] - `imports` [EXTRACTED]
-- [[point()]] - `contains` [EXTRACTED]
+- [[point()_1]] - `contains` [EXTRACTED]
 - [[price-trendlibindex.ts]] - `imports_from` [EXTRACTED]
 - [[priceTrend()]] - `imports` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]

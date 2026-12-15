@@ -1,19 +1,19 @@
 ---
-source_file: "apps/gateway/src/basket-routes.test.ts"
+source_file: "apps/gateway/src/resilience.test.ts"
 type: "code"
-community: "basket-routes.test.ts"
-location: "L17"
+community: "resilience.test.ts"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/basket-routestestts
+  - community/resiliencetestts
 ---
 
 # listen()
 
 ## Connections
-- [[basket-routes.test.ts]] - `contains` [EXTRACTED]
+- [[gateway()]] - `calls` [EXTRACTED]
 - [[listen()_1]] - `calls` [EXTRACTED]
-- [[start()_1]] - `calls` [EXTRACTED]
+- [[resilience.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/basket-routestestts
+#graphify/code #graphify/EXTRACTED #community/resiliencetestts

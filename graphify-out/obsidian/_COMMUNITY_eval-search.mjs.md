@@ -19,8 +19,8 @@ members: 12
 - [[isDistributor()_1]] - code - scripts/eval-search.mjs
 - [[ok]] - code - scripts/eval-search.mjs
 - [[results_1]] - code - scripts/eval-search.mjs
-- [[run()_5]] - code - scripts/eval-search.mjs
-- [[sleep()]] - code - scripts/eval-search.mjs
+- [[run()_6]] - code - scripts/eval-search.mjs
+- [[sleep()_1]] - code - scripts/eval-search.mjs
 - [[summary_1]] - code - scripts/eval-search.mjs
 
 ## Live Query (requires Dataview plugin)
@@ -31,7 +31,7 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_watchlist-checker.ts]]
+- 1 edge to [[_COMMUNITY_citilink-agent.mjs]]
 
 ## Top bridge nodes
 - [[eval-search.mjs]] - degree 12, connects to 1 community

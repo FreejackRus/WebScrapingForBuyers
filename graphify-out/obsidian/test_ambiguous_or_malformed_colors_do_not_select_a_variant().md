@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[WbCardItem]] - `uses` [INFERRED]
-- [[parametrize_19]] - `references` [EXTRACTED]
+- [[parametrize_15]] - `references` [EXTRACTED]
 - [[wb-connectorteststest_parser_live.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/wb-connector/tests/test_parser_livepy

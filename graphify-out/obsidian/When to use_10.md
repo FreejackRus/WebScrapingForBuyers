@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
 type: "document"
-community: "ozon_connector/server.py"
-location: "L20"
+community: "marketplace_sources"
+location: "L14"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/marketplace_sources
 ---
 
 # When to use
 
 ## Connections
-- [[Ozon Connector]] - `contains` [EXTRACTED]
+- [[Lamoda Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

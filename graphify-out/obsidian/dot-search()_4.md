@@ -12,7 +12,7 @@ tags:
 # .search()
 
 ## Connections
-- [[dot-load()_2]] - `calls` [EXTRACTED]
+- [[dot-load()_1]] - `calls` [EXTRACTED]
 - [[NetlabPriceFeedAdapter]] - `method` [EXTRACTED]
 - [[isNetlabCandidate()]] - `calls` [EXTRACTED]
 - [[preferRelevantOffers()]] - `indirect_call` [INFERRED]

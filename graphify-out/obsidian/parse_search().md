@@ -12,7 +12,7 @@ tags:
 # parse_search()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Parse a search results page into products plus result metadata. Two prices are…]] - `rationale_for` [EXTRACTED]
 - [[_absolute_url()]] - `calls` [EXTRACTED]
 - [[_additional_price()]] - `calls` [EXTRACTED]
@@ -30,6 +30,6 @@ tags:
 - [[merge_card_collections()]] - `calls` [EXTRACTED]
 - [[parse_zone_items()]] - `calls` [EXTRACTED]
 - [[ssr.py]] - `contains` [EXTRACTED]
-- [[yandex_search()]] - `calls` [EXTRACTED]
+- [[yandex_search()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/Any

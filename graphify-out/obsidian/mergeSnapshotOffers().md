@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/app.test.ts"
 type: "code"
-community: "SourceAdapter"
+community: "packages_contracts_dist_index"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/packages_contracts_dist_index
 ---
 
 # mergeSnapshotOffers()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[app.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

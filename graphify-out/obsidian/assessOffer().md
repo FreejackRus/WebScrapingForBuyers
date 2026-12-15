@@ -1,19 +1,19 @@
 ---
 source_file: "apps/search/src/domain/offer-assessment.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "offer-assessment.ts"
 location: "L249"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/offer-assessmentts
 ---
 
 # assessOffer()
 
 ## Connections
 - [[dot-matchingQuery()]] - `calls` [EXTRACTED]
-- [[dot-search()_8]] - `calls` [EXTRACTED]
+- [[dot-search()_7]] - `calls` [EXTRACTED]
 - [[2.2 Карточка модели группировка предложений по артикулу]] - `references` [INFERRED]
 - [[2026-10-28 — звёздочка в артикуле все цвета одним поиском]] - `references` [INFERRED]
 - [[applyCardFacts()]] - `calls` [EXTRACTED]
@@ -43,4 +43,4 @@ tags:
 - [[wildcard-article.test.ts]] - `calls` [EXTRACTED]
 - [[wildcardArticleOf()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

@@ -12,7 +12,7 @@ tags:
 # test_install_rejects_extra_arguments_and_unknown_flags()
 
 ## Connections
-- [[parametrize_33]] - `references` [EXTRACTED]
+- [[parametrize_29]] - `references` [EXTRACTED]
 - [[test_cli.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_clipy

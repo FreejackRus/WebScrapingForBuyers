@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "watchlist-checker.ts"
+community: "storefront-distributor-adapter.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/storefront-distributor-adapterts
 ---
 
 # ref_node_crypto
@@ -28,4 +28,4 @@ tags:
 - [[storefront-distributor-adapter.ts]] - `imports_from` [EXTRACTED]
 - [[watchlist.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/concept #graphify/EXTRACTED #community/storefront-distributor-adapterts

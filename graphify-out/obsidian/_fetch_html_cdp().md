@@ -21,6 +21,6 @@ tags:
 - [[fetch()_4]] - `indirect_call` [INFERRED]
 - [[read()_2]] - `contains` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `contains` [EXTRACTED]
-- [[yandex_search()]] - `calls` [EXTRACTED]
+- [[yandex_search()_1]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/TransportDownError

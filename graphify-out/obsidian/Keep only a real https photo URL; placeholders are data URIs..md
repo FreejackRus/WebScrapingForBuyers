@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py"
 type: "rationale"
-community: "json"
+community: "citilink_connector/server.py"
 location: "L298"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/json
+  - community/citilink_connector/serverpy
 ---
 
 # Keep only a real https photo URL; placeholders are data: URIs.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_https_image_url()_1]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/json
+#graphify/rationale #graphify/EXTRACTED #community/citilink_connector/serverpy

@@ -1,17 +1,17 @@
 ---
-source_file: "apps/identity/src/infrastructure/memory-auth-store.ts"
+source_file: "apps/search/src/infrastructure/sources/citilink-agent-adapter.ts"
 type: "code"
-community: "memory-auth-store.ts"
-location: "L22"
+community: "packages_contracts_dist_index"
+location: "L62"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/memory-auth-storets
+  - community/packages_contracts_dist_index
 ---
 
 # .constructor()
 
 ## Connections
-- [[MemoryAuthStore]] - `method` [EXTRACTED]
+- [[CitilinkAgentAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/memory-auth-storets
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

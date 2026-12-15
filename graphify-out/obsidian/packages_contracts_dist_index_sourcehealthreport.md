@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "system-health/ui/index.tsx"
+community: "search/src/app.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/system-health/ui/indextsx
+  - community/search/src/appts
 ---
 
 # packages_contracts_dist_index_sourcehealthreport
@@ -15,4 +15,4 @@ tags:
 - [[system-healthlibindex.ts]] - `imports` [EXTRACTED]
 - [[system-healthuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/system-health/ui/indextsx
+#graphify/concept #graphify/EXTRACTED #community/search/src/appts

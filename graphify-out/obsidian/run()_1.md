@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/test_stdio_probe.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_chrome_cdp_raw_lifecycle.py"
 type: "code"
-community: "test_stdio_probe.py"
-location: "L160"
+community: "transport/__init__.py"
+location: "L124"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_stdio_probepy
+  - graphify/EXTRACTED
+  - community/transport/__init__py
 ---
 
 # run()
 
 ## Connections
-- [[replace_command()]] - `indirect_call` [INFERRED]
-- [[test_docker_timeout_attempts_container_removal()]] - `indirect_call` [INFERRED]
+- [[test_raw_cleanup_is_bounded_and_preserves_original_failure()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_stdio_probepy
+#graphify/code #graphify/EXTRACTED #community/transport/__init__py

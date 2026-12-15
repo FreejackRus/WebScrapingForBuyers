@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "browser"
+community: "_no_cache"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/browser
+  - community/_no_cache
 ---
 
 # fixture
 
 ## Connections
-- [[browser()_2]] - `references` [EXTRACTED]
+- [[_no_cache()_6]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/browser
+#graphify/code #graphify/EXTRACTED #community/_no_cache

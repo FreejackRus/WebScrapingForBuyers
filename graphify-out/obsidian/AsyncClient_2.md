@@ -11,8 +11,6 @@ tags:
 # AsyncClient
 
 ## Connections
-- [[build_client()]] - `references` [EXTRACTED]
-- [[get_text_budgeted()]] - `references` [EXTRACTED]
-- [[get_text_with_retries()]] - `references` [EXTRACTED]
+- [[make_client()_1]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_http_tierpy

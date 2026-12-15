@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "avito_connector/server.py"
+community: "ozon_connector/server.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/avito_connector/serverpy
+  - community/ozon_connector/serverpy
 ---
 
 # curl_cffi
@@ -15,4 +15,4 @@ tags:
 - [[ozon_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/avito_connector/serverpy
+#graphify/concept #graphify/EXTRACTED #community/ozon_connector/serverpy

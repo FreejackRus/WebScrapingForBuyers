@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/layer/MobileNav.tsx"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L21"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # MobileNav()
@@ -18,4 +18,4 @@ tags:
 - [[isAppView()]] - `calls` [EXTRACTED]
 - [[layerindex.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

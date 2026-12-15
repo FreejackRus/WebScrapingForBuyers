@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "code"
-community: "lamoda_connector/server.py"
-location: "L125"
+community: "cian_connector/server.py"
+location: "L147"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/lamoda_connector/serverpy
+  - community/cian_connector/serverpy
 ---
 
 # _polite_wait()
 
 ## Connections
-- [[Space this source's requests out, and back off if it refused us. Reads…_7]] - `rationale_for` [EXTRACTED]
-- [[_attempt()_4]] - `calls` [EXTRACTED]
-- [[_graphql_card()]] - `calls` [EXTRACTED]
-- [[lamoda_connectorserver.py]] - `contains` [EXTRACTED]
+- [[Space this source's requests out, and back off if it refused us.]] - `rationale_for` [EXTRACTED]
+- [[_fetch_card()]] - `calls` [EXTRACTED]
+- [[_fetch_search()]] - `calls` [EXTRACTED]
+- [[cian_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

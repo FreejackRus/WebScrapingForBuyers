@@ -1,16 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "decision_inspect"
+community: "aliexpress_card"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decision_inspect
+  - community/aliexpress_card
 ---
 
 # max_length
 
 ## Connections
-- [[decision_inspect()]] - `references` [EXTRACTED]
+- [[aliexpress_card()]] - `references` [EXTRACTED]
+- [[aliexpress_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decision_inspect
+#graphify/code #graphify/EXTRACTED #community/aliexpress_card

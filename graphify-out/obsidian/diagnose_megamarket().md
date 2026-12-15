@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/scripts/diagnose_drift.py"
 type: "code"
-community: "diagnose_drift.py"
+community: "chrome_cdp.py"
 location: "L188"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/diagnose_driftpy
+  - community/chrome_cdppy
 ---
 
 # diagnose_megamarket()
@@ -17,4 +17,4 @@ tags:
 - [[diagnose_drift.py]] - `contains` [EXTRACTED]
 - [[shape_signature()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/diagnose_driftpy
+#graphify/code #graphify/EXTRACTED #community/chrome_cdppy

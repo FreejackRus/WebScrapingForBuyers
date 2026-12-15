@@ -1,17 +1,18 @@
 ---
 source_file: "apps/analysis/package.json"
-type: "code"
-community: "dependencies"
+type: "concept"
+community: "deepseek-harness-narrator.ts"
 location: "L15"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/dependencies
+  - community/deepseek-harness-narratorts
 ---
 
 # @deepseek-ai/dsh-agent
 
 ## Connections
-- [[dependencies_4]] - `contains` [EXTRACTED]
+- [[analysispackage.json]] - `imports` [EXTRACTED]
+- [[deepseek-harness-narrator.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dependencies
+#graphify/concept #graphify/EXTRACTED #community/deepseek-harness-narratorts

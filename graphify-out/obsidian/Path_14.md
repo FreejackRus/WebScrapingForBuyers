@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_model_routing_eval_verdict.py"
+community: "StdioProbe"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_model_routing_eval_verdictpy
+  - community/StdioProbe
 ---
 
 # Path
 
 ## Connections
-- [[test_the_runner_exit_code_follows_the_verdict()]] - `references` [EXTRACTED]
+- [[measure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_model_routing_eval_verdictpy
+#graphify/code #graphify/EXTRACTED #community/StdioProbe

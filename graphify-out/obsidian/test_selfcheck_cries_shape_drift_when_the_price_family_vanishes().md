@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/tests/test_server.py"
 type: "code"
-community: "test_selfcheck_cries_shape_drift_when_the_price_family_vanishes"
+community: "taobao-connector/tests/test_server.py"
 location: "L602"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_selfcheck_cries_shape_drift_when_the_price_family_vanishes
+  - community/taobao-connector/tests/test_serverpy
 ---
 
 # test_selfcheck_cries_shape_drift_when_the_price_family_vanishes()
@@ -16,4 +16,4 @@ tags:
 - [[_patch_render()]] - `calls` [EXTRACTED]
 - [[taobao-connectorteststest_server.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_selfcheck_cries_shape_drift_when_the_price_family_vanishes
+#graphify/code #graphify/EXTRACTED #community/taobao-connector/tests/test_serverpy

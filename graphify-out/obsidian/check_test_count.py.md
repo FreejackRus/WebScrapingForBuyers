@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[Fail if the documented offline-test count disagrees with the real one. The…]] - `rationale_for` [EXTRACTED]
 - [[_collected()]] - `contains` [EXTRACTED]
-- [[main()_22]] - `contains` [EXTRACTED]
+- [[main()_17]] - `contains` [EXTRACTED]
 - [[pathlib]] - `imports_from` [EXTRACTED]
 - [[re]] - `imports` [EXTRACTED]
 - [[subprocess]] - `imports` [EXTRACTED]

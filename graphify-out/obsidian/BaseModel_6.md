@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "json"
+community: "taobao_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/taobao_connector/serverpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[DetmirCardResponse]] - `inherits` [EXTRACTED]
-- [[DetmirCategoriesResponse]] - `inherits` [EXTRACTED]
-- [[DetmirCategory]] - `inherits` [EXTRACTED]
-- [[DetmirListResponse]] - `inherits` [EXTRACTED]
-- [[DetmirProduct]] - `inherits` [EXTRACTED]
+- [[TaobaoCardResponse]] - `inherits` [EXTRACTED]
+- [[TaobaoSearchItemOut]] - `inherits` [EXTRACTED]
+- [[TaobaoSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

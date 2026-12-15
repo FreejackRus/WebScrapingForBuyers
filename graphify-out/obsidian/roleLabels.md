@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/widgets/user/settings/ui/index.tsx"
 type: "code"
-community: "useUserStore"
+community: "system-health/ui/index.tsx"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/system-health/ui/indextsx
 ---
 
 # roleLabels
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[widgetsusersettingsuiindex.tsx]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/system-health/ui/indextsx

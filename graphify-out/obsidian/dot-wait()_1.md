@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/http_tier.py"
 type: "code"
-community: "test_http_tier.py"
-location: "L78"
+community: "get_text_budgeted"
+location: "L67"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_tierpy
+  - community/get_text_budgeted
 ---
 
 # .wait()
 
 ## Connections
-- [[RateLimiter]] - `method` [EXTRACTED]
+- [[PoliteGate]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_tierpy
+#graphify/code #graphify/EXTRACTED #community/get_text_budgeted

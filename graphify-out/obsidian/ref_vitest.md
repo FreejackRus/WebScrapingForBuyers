@@ -59,7 +59,6 @@ tags:
 - [[mcp-marketplace-adapter.test.ts]] - `imports_from` [EXTRACTED]
 - [[model-groups.test.ts]] - `imports_from` [EXTRACTED]
 - [[narration-stats.test.ts]] - `imports_from` [EXTRACTED]
-- [[narrator-config.test.ts]] - `imports_from` [EXTRACTED]
 - [[narrator-grounding.test.ts]] - `imports_from` [EXTRACTED]
 - [[narrator-history.test.ts]] - `imports_from` [EXTRACTED]
 - [[netlab-client.test.ts]] - `imports_from` [EXTRACTED]

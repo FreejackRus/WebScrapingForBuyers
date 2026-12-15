@@ -1,22 +1,22 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "code"
-community: "Any"
+community: "cian_connector/server.py"
 location: "L563"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Any
+  - community/cian_connector/serverpy
 ---
 
 # _agent()
 
 ## Connections
-- [[Any_29]] - `references` [EXTRACTED]
+- [[Any_28]] - `references` [EXTRACTED]
 - [[_b()]] - `calls` [EXTRACTED]
 - [[_d()]] - `calls` [EXTRACTED]
 - [[_parse_card()]] - `calls` [EXTRACTED]
 - [[_s()]] - `calls` [EXTRACTED]
 - [[cian_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Any
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

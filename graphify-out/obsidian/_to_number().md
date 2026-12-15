@@ -12,9 +12,9 @@ tags:
 # _to_number()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Coerce to a positive finite float, or None. Never 0 as a stand-in for missing,…]] - `rationale_for` [EXTRACTED]
-- [[Fixed_20]] - `references` [INFERRED]
+- [[Fixed_18]] - `references` [INFERRED]
 - [[_additional_price()]] - `calls` [EXTRACTED]
 - [[_amount_int()]] - `calls` [EXTRACTED]
 - [[_cart_price()]] - `calls` [EXTRACTED]

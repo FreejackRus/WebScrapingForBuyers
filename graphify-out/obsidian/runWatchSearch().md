@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[checkWatchItem()]] - `calls` [EXTRACTED]
 - [[searchProduct()]] - `calls` [EXTRACTED]
-- [[sleep()_1]] - `calls` [EXTRACTED]
+- [[sleep()]] - `calls` [EXTRACTED]
 - [[watchlist-checker.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/watchlist-checkerts

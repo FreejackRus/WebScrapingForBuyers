@@ -12,7 +12,7 @@ tags:
 # LamodaSearchResponse
 
 ## Connections
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
 - [[lamoda_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[lamoda_connectorserver.py]] - `imports` [EXTRACTED]
 - [[lamoda_search()]] - `uses` [INFERRED]

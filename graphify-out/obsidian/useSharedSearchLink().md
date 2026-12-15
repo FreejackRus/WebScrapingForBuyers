@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/hooks/useSharedSearchLink.ts"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # useSharedSearchLink()
@@ -19,4 +19,4 @@ tags:
 - [[startSearch()]] - `calls` [EXTRACTED]
 - [[useSharedSearchLink.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

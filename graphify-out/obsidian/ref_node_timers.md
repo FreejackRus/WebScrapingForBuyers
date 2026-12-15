@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "SourceAdapter"
+community: "storefront-distributor-adapter.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/storefront-distributor-adapterts
 ---
 
 # ref_node_timers
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[demo-source-adapter.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/SourceAdapter
+#graphify/concept #graphify/EXTRACTED #community/storefront-distributor-adapterts

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/features/search/share-link/index.ts"
 type: "code"
-community: "offers/ui/index.tsx"
+community: "price-trend/ui/index.tsx"
 location: "L17"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offers/ui/indextsx
+  - community/price-trend/ui/indextsx
 ---
 
 # fromBase64Url()
@@ -15,4 +15,4 @@ tags:
 - [[decodeSearchLink()]] - `calls` [EXTRACTED]
 - [[share-linkindex.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offers/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/price-trend/ui/indextsx

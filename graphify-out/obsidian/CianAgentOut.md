@@ -12,7 +12,7 @@ tags:
 # CianAgentOut
 
 ## Connections
-- [[BaseModel_2]] - `inherits` [EXTRACTED]
+- [[BaseModel_15]] - `inherits` [EXTRACTED]
 - [[cian_card()]] - `uses` [INFERRED]
 - [[cian_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[cian_connectorserver.py]] - `imports` [EXTRACTED]

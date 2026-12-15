@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "raise_tool_error"
+community: "cian_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/cian_connector/serverpy
 ---
 
 # ge
 
 ## Connections
-- [[avito_search()_1]] - `references` [EXTRACTED]
+- [[cian_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

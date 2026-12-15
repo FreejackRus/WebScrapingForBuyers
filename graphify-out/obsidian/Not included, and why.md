@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "detmir_categories"
+community: "process.py"
 location: "L2267"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/processpy
 ---
 
 # Not included, and why
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.0.0 — 2026-07-26]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/processpy

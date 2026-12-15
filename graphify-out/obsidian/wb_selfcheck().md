@@ -30,7 +30,7 @@ tags:
 - [[_wb_client()]] - `calls` [EXTRACTED]
 - [[get_settings()]] - `calls` [EXTRACTED]
 - [[log_event()]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [INFERRED]
+- [[main()_34]] - `calls` [INFERRED]
 - [[test_wb_selfcheck_reaches_a_verdict()]] - `calls` [INFERRED]
 - [[wb_connectorserver.py]] - `contains` [EXTRACTED]
 

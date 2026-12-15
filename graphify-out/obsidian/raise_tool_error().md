@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/errors.py"
 type: "code"
-community: "raise_tool_error"
+community: "wb_connector/server.py"
 location: "L140"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/wb_connector/serverpy
 ---
 
 # raise_tool_error()
@@ -71,13 +71,13 @@ tags:
 - [[megamarket_selfcheck()]] - `calls` [EXTRACTED]
 - [[ozon_card()]] - `calls` [EXTRACTED]
 - [[ozon_reviews()]] - `calls` [EXTRACTED]
-- [[ozon_search()]] - `calls` [EXTRACTED]
+- [[ozon_search()_2]] - `calls` [EXTRACTED]
 - [[ozon_selfcheck()]] - `calls` [EXTRACTED]
 - [[read()]] - `calls` [EXTRACTED]
 - [[read()_1]] - `calls` [EXTRACTED]
 - [[taobao()]] - `calls` [EXTRACTED]
 - [[taobao_card()]] - `calls` [EXTRACTED]
-- [[taobao_search()]] - `calls` [EXTRACTED]
+- [[taobao_search()_1]] - `calls` [EXTRACTED]
 - [[taobao_selfcheck()]] - `calls` [EXTRACTED]
 - [[wb_card()]] - `calls` [EXTRACTED]
 - [[wb_categories()]] - `calls` [EXTRACTED]
@@ -85,9 +85,9 @@ tags:
 - [[wb_questions()]] - `calls` [EXTRACTED]
 - [[wb_reviews()]] - `calls` [EXTRACTED]
 - [[wb_root_info()]] - `calls` [EXTRACTED]
-- [[wb_search()_1]] - `calls` [EXTRACTED]
+- [[wb_search()]] - `calls` [EXTRACTED]
 - [[wb_seller()]] - `calls` [EXTRACTED]
 - [[yandex_card()]] - `calls` [EXTRACTED]
-- [[yandex_search()]] - `calls` [EXTRACTED]
+- [[yandex_search()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

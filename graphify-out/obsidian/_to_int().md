@@ -12,8 +12,8 @@ tags:
 # _to_int()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
-- [[Fixed_20]] - `references` [INFERRED]
+- [[Any_25]] - `references` [EXTRACTED]
+- [[Fixed_18]] - `references` [INFERRED]
 - [[_stars_from_distribution()]] - `calls` [EXTRACTED]
 - [[_stars_from_stats()]] - `calls` [EXTRACTED]
 - [[_to_number()]] - `calls` [EXTRACTED]

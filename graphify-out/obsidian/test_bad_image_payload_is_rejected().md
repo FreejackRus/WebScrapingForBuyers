@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[metrics()_1]] - `calls` [EXTRACTED]
-- [[parametrize_35]] - `references` [EXTRACTED]
+- [[parametrize_32]] - `references` [EXTRACTED]
 - [[test_chrome_cdp_snapshot.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_chrome_cdp_snapshotpy

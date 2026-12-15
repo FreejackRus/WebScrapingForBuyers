@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_provenance.py"
 type: "code"
-community: "pathlib"
+community: "test_check_provenance_gate.py"
 location: "L27"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/pathlib
+  - community/test_check_provenance_gatepy
 ---
 
 # pins()
@@ -16,6 +16,6 @@ tags:
 - [[Path_8]] - `references` [EXTRACTED]
 - [[check()_1]] - `calls` [EXTRACTED]
 - [[check_provenance.py]] - `contains` [EXTRACTED]
-- [[main()_21]] - `calls` [EXTRACTED]
+- [[main()_5]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/pathlib
+#graphify/code #graphify/EXTRACTED #community/test_check_provenance_gatepy

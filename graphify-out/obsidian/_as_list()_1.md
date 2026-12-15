@@ -12,7 +12,7 @@ tags:
 # _as_list()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Return ``value`` when it is a list, else an empty list._1]] - `rationale_for` [EXTRACTED]
 - [[_additional_price()]] - `calls` [EXTRACTED]
 - [[_zone_shop_name()]] - `calls` [EXTRACTED]

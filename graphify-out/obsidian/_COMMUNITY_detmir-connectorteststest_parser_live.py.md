@@ -28,12 +28,11 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 1 edge to [[_COMMUNITY_resilience.py]]
+- 2 edges to [[_COMMUNITY_pathlib]]
 - 1 edge to [[_COMMUNITY_test_card_verification_records.py]]
 - 1 edge to [[_COMMUNITY_detmir-connectorteststest_server.py]]
 - 1 edge to [[_COMMUNITY_json]]
-- 1 edge to [[_COMMUNITY_wb-connectorteststest_parser_live.py]]
-- 1 edge to [[_COMMUNITY_pathlib]]
+- 1 edge to [[_COMMUNITY_chrome_cdp.py]]
 
 ## Top bridge nodes
 - [[detmir-connectorteststest_parser_live.py]] - degree 9, connects to 3 communities

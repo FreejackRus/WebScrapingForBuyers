@@ -12,8 +12,8 @@ tags:
 # LamodaSearchItemOut
 
 ## Connections
-- [[BaseModel_13]] - `inherits` [EXTRACTED]
-- [[_search_item_from_tile()_3]] - `calls` [EXTRACTED]
+- [[BaseModel_12]] - `inherits` [EXTRACTED]
+- [[_search_item_from_tile()_2]] - `calls` [EXTRACTED]
 - [[lamoda_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[lamoda_connectorserver.py]] - `imports` [EXTRACTED]
 

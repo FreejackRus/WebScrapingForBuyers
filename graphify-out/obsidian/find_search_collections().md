@@ -12,7 +12,7 @@ tags:
 # find_search_collections()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Locate the collection bundle on a search page. Found by scoring candidates on…]] - `rationale_for` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_iter_patches()]] - `calls` [EXTRACTED]

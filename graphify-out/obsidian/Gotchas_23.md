@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/taobao-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/lamoda-connector/SKILL.md"
 type: "document"
-community: "Taobao Connector"
-location: "L28"
+community: "Lamoda Connector"
+location: "L26"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Taobao_Connector
+  - community/Lamoda_Connector
 ---
 
 # Gotchas
 
 ## Connections
-- [[Taobao Connector_1]] - `contains` [EXTRACTED]
+- [[Lamoda Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Taobao_Connector
+#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[MetaOutBase]] - `inherits` [EXTRACTED]
 - [[WB carries the shared envelope unchanged.]] - `rationale_for` [EXTRACTED]
-- [[search()_6]] - `calls` [EXTRACTED]
+- [[search()_2]] - `calls` [EXTRACTED]
 - [[test_warning_does_not_drop_valid_offer_and_is_isolated_per_request()]] - `uses` [INFERRED]
 - [[wb_card()]] - `uses` [INFERRED]
 - [[wb_categories()]] - `uses` [INFERRED]
@@ -24,7 +24,7 @@ tags:
 - [[wb_questions()]] - `uses` [INFERRED]
 - [[wb_reviews()]] - `uses` [INFERRED]
 - [[wb_root_info()]] - `uses` [INFERRED]
-- [[wb_search()_1]] - `uses` [INFERRED]
+- [[wb_search()]] - `uses` [INFERRED]
 - [[wb_seller()]] - `uses` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/wb_connector/serverpy

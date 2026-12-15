@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/domain/offer-grouping.test.ts"
+source_file: "apps/search/src/domain/it-scope.test.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
-location: "L10"
+community: "product-from-query.ts"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/product-from-queryts
 ---
 
 # offer()
 
 ## Connections
-- [[offer-grouping.test.ts]] - `contains` [EXTRACTED]
+- [[it-scope.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/product-from-queryts

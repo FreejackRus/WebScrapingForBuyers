@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/src/aliexpress_connector/settings.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/settings.py"
 type: "code"
-community: "aliexpress_connector/server.py"
-location: "L29"
+community: "avito_connector/settings.py"
+location: "L64"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/aliexpress_connector/serverpy
+  - community/avito_connector/settingspy
 ---
 
 # get_settings()
 
 ## Connections
-- [[AliSettings]] - `calls` [EXTRACTED]
-- [[aliexpress_connectorserver.py]] - `imports` [EXTRACTED]
-- [[aliexpress_connectorsettings.py]] - `contains` [EXTRACTED]
+- [[AvitoSettings]] - `calls` [EXTRACTED]
+- [[avito_connectorserver.py]] - `imports` [EXTRACTED]
+- [[avito_connectorsettings.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/aliexpress_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/avito_connector/settingspy

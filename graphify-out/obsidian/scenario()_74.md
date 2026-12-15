@@ -2,10 +2,10 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
 type: "code"
 community: "_patch_tier1"
-location: "L858"
+location: "L977"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
+  - graphify/INFERRED
   - community/_patch_tier1
 ---
 
@@ -15,6 +15,7 @@ tags:
 - [[_patch_tier1()]] - `calls` [EXTRACTED]
 - [[always_blocked()]] - `indirect_call` [INFERRED]
 - [[ok_cdp()]] - `indirect_call` [INFERRED]
-- [[test_fetch_composer_caches_a_successful_cdp_body()]] - `contains` [EXTRACTED]
+- [[stealth_html()]] - `indirect_call` [INFERRED]
+- [[test_fetch_composer_falls_through_html_scrapling_to_cdp()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_patch_tier1
+#graphify/code #graphify/INFERRED #community/_patch_tier1

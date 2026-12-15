@@ -1,18 +1,22 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check.py"
+source_file: "mcp-servers/ru-marketplace-mcp/examples/health_check.py"
 type: "code"
-community: "e2e_stdio_check.py"
-location: "L132"
+community: "json"
+location: "L35"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/e2e_stdio_checkpy
+  - graphify/INFERRED
+  - community/json
 ---
 
 # main()
 
 ## Connections
-- [[e2e_stdio_check.py]] - `contains` [EXTRACTED]
-- [[probe()_4]] - `calls` [EXTRACTED]
+- [[detmir_selfcheck()]] - `calls` [INFERRED]
+- [[health_check.py]] - `contains` [EXTRACTED]
+- [[ozon_selfcheck()]] - `calls` [INFERRED]
+- [[run_one()]] - `calls` [EXTRACTED]
+- [[wb_selfcheck()]] - `calls` [INFERRED]
+- [[yandex_selfcheck()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/e2e_stdio_checkpy
+#graphify/code #graphify/INFERRED #community/json

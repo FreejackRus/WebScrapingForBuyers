@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/watch-compare.ts"
 type: "code"
-community: "watchlist-checker.ts"
+community: "search-service.ts"
 location: "L24"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/search-servicets
 ---
 
 # compareWatch()
@@ -17,4 +17,4 @@ tags:
 - [[watch-compare.ts]] - `contains` [EXTRACTED]
 - [[watchlist-checker.ts]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/search-servicets

@@ -1,18 +1,19 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_verification_records.py"
+community: "error_payload"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/error_payload
 ---
 
 # parametrize
 
 ## Connections
-- [[test_ambiguous_or_wrong_record_never_verifies_price()]] - `references` [EXTRACTED]
-- [[test_invalid_observed_price_stays_unknown()]] - `references` [EXTRACTED]
-- [[test_numeric_card_identifier_does_not_pick_unrelated_digits()]] - `references` [EXTRACTED]
+- [[test_an_invalid_region_is_rejected_before_any_request()]] - `references` [EXTRACTED]
+- [[test_categories_rejects_non_numeric_parent()]] - `references` [EXTRACTED]
+- [[test_category_normalises_case_and_whitespace()]] - `references` [EXTRACTED]
+- [[test_category_rejects_non_slug_aliases()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/error_payload

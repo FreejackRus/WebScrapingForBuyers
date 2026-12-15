@@ -23,7 +23,7 @@ members: 38
 - [[The userinfo shape is userpass — it contains ''. A path-embedded '@' without…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_redact.py
 - [[_strip_userinfo()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/redact.py
 - [[hostportpath@ — the part between the first '' and the '' is a numeric port,…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_redact.py
-- [[parametrize_25]] - code
+- [[parametrize_24]] - code
 - [[redact_error_text()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/redact.py
 - [[redact_url()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/redact.py
 - [[test_a_bare_username_before_at_is_left_alone()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_redact.py

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # entities/analysis/index.ts
@@ -26,4 +26,4 @@ tags:
 - [[useAnalysisStore]] - `re_exports` [EXTRACTED]
 - [[widgetsusersettingsuiindex.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

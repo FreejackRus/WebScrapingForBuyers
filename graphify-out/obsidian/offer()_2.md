@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/domain/it-scope.test.ts"
+source_file: "apps/search/src/application/quality-eval.test.ts"
 type: "code"
-community: "product-from-query.ts"
-location: "L15"
+community: "quality-eval.ts"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/product-from-queryts
+  - community/quality-evalts
 ---
 
 # offer()
 
 ## Connections
-- [[it-scope.test.ts]] - `contains` [EXTRACTED]
+- [[quality-eval.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/product-from-queryts
+#graphify/code #graphify/EXTRACTED #community/quality-evalts

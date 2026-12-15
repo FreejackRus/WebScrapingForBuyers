@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "TransportDownError"
+community: "cian_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TransportDownError
+  - community/cian_connector/serverpy
 ---
 
 # min_length
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[cian_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TransportDownError
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

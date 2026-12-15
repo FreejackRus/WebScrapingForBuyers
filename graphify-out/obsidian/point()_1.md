@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/history/price-history-store.test.ts"
+source_file: "apps/web/src/widgets/search/price-trend/lib/index.test.ts"
 type: "code"
-community: "watchlist-checker.ts"
-location: "L10"
+community: "price-trend/ui/index.tsx"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/price-trend/ui/indextsx
 ---
 
 # point()
 
 ## Connections
-- [[price-history-store.test.ts]] - `contains` [EXTRACTED]
+- [[price-trendlibindex.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/price-trend/ui/indextsx

@@ -1,23 +1,17 @@
 ---
 source_file: "apps/web/package.json"
-type: "concept"
-community: "analysis/store/index.ts"
+type: "code"
+community: "dependencies"
 location: "L18"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/dependencies
 ---
 
 # zustand
 
 ## Connections
-- [[analysisstoreindex.ts]] - `imports_from` [EXTRACTED]
-- [[featurescompareindex.ts]] - `imports_from` [EXTRACTED]
-- [[searchstoreindex.ts]] - `imports_from` [EXTRACTED]
-- [[store.ts]] - `imports_from` [EXTRACTED]
-- [[userstoreindex.ts]] - `imports_from` [EXTRACTED]
-- [[watchliststoreindex.ts]] - `imports_from` [EXTRACTED]
-- [[webpackage.json]] - `imports` [EXTRACTED]
+- [[dependencies_6]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/dependencies

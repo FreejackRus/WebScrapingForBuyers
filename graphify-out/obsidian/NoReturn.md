@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "raise_tool_error"
+community: "wb_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/wb_connector/serverpy
 ---
 
 # NoReturn
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[raise_tool_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy

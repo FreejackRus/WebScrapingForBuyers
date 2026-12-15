@@ -12,7 +12,7 @@ tags:
 # BadRequestError
 
 ## Connections
-- [[dot-__init__()_28]] - `method` [EXTRACTED]
+- [[dot-__init__()_27]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[_call_card_tool()]] - `uses` [INFERRED]
 - [[_numeric_card_id()]] - `uses` [INFERRED]
@@ -44,8 +44,8 @@ tags:
 - [[wb_category_products()]] - `uses` [INFERRED]
 - [[wb_questions()]] - `uses` [INFERRED]
 - [[wb_reviews()]] - `uses` [INFERRED]
-- [[wb_search()_1]] - `uses` [INFERRED]
+- [[wb_search()]] - `uses` [INFERRED]
 - [[yandex_card()]] - `uses` [INFERRED]
-- [[yandex_search()]] - `uses` [INFERRED]
+- [[yandex_search()_1]] - `uses` [INFERRED]
 
 #graphify/code #graphify/INFERRED #community/TransportDownError

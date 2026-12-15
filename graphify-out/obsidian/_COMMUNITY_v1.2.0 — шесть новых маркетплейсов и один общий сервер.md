@@ -34,7 +34,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_wb_connectorserver.py]]
-- 2 edges to [[_COMMUNITY_compare_prices]]
+- 2 edges to [[_COMMUNITY_marketplace_sources]]
 - 1 edge to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
 
 ## Top bridge nodes

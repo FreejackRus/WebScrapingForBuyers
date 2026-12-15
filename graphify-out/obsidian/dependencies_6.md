@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "code"
-community: "web/package.json"
+community: "dependencies"
 location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/web/packagejson
+  - community/dependencies
 ---
 
 # dependencies
@@ -18,6 +18,6 @@ tags:
 - [[react-dom_1]] - `contains` [EXTRACTED]
 - [[vite]] - `contains` [EXTRACTED]
 - [[webpackage.json]] - `contains` [EXTRACTED]
-- [[zustand]] - `contains` [EXTRACTED]
+- [[zustand_1]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/web/packagejson
+#graphify/code #graphify/EXTRACTED #community/dependencies

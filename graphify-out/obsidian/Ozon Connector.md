@@ -1,25 +1,25 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "ozon_connector/server.py"
+community: "success"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/success
 ---
 
 # Ozon Connector
 
 ## Connections
-- [[DSH activation_9]] - `contains` [EXTRACTED]
-- [[Gotchas_13]] - `contains` [EXTRACTED]
+- [[DSH activation_13]] - `contains` [EXTRACTED]
+- [[Gotchas_5]] - `contains` [EXTRACTED]
 - [[Prerequisite]] - `contains` [EXTRACTED]
 - [[Source-of-truth caveat]] - `contains` [EXTRACTED]
 - [[Sources of truth_1]] - `contains` [EXTRACTED]
-- [[Tools available_5]] - `contains` [EXTRACTED]
-- [[When to use_10]] - `contains` [EXTRACTED]
-- [[Workflow_4]] - `contains` [EXTRACTED]
-- [[dshskillsozon-connectorSKILL]] - `contains` [EXTRACTED]
+- [[Tools available_3]] - `contains` [EXTRACTED]
+- [[When to use_4]] - `contains` [EXTRACTED]
+- [[Workflow]] - `contains` [EXTRACTED]
+- [[ru-marketplace-mcpskillsozon-connectorSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/document #graphify/EXTRACTED #community/success

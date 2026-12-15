@@ -2,7 +2,7 @@
 source_file: "packages/contracts/src/index.ts"
 type: "code"
 community: "contracts/src/index.ts"
-location: "L373"
+location: "L377"
 tags:
   - graphify/code
   - graphify/EXTRACTED

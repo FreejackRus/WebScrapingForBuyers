@@ -12,7 +12,7 @@ tags:
 # RateLimiter
 
 ## Connections
-- [[dot-wait()_1]] - `method` [EXTRACTED]
+- [[dot-wait()_2]] - `method` [EXTRACTED]
 - [[Serialises requests so consecutive calls stay ``min_gap_s`` apart.]] - `rationale_for` [EXTRACTED]
 - [[get_text_with_retries()]] - `references` [EXTRACTED]
 - [[http_tier.py]] - `contains` [EXTRACTED]

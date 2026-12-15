@@ -1,41 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
+source_file: "apps/search/src/application/search-service.test.ts"
 type: "code"
-community: "offer"
-location: "L24"
+community: "packages_contracts_dist_index"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offer
+  - community/packages_contracts_dist_index
 ---
 
 # offer()
 
 ## Connections
-- [[MarketOffer]] - `uses` [INFERRED]
-- [[compare-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[degraded_yandex()]] - `calls` [EXTRACTED]
-- [[impl()]] - `calls` [EXTRACTED]
-- [[ozon()]] - `calls` [EXTRACTED]
-- [[ozon()_2]] - `calls` [EXTRACTED]
-- [[ozon()_3]] - `calls` [EXTRACTED]
-- [[search()_9]] - `calls` [EXTRACTED]
-- [[search()_10]] - `calls` [EXTRACTED]
-- [[taobao()]] - `calls` [EXTRACTED]
-- [[wb()_3]] - `calls` [EXTRACTED]
-- [[wb()_4]] - `calls` [EXTRACTED]
-- [[wb()_5]] - `calls` [EXTRACTED]
-- [[wb()_6]] - `calls` [EXTRACTED]
-- [[wb()_7]] - `calls` [EXTRACTED]
-- [[wb()_8]] - `calls` [EXTRACTED]
-- [[wb()_9]] - `calls` [EXTRACTED]
-- [[wb()_11]] - `calls` [EXTRACTED]
-- [[wb()_12]] - `calls` [EXTRACTED]
-- [[wb()_13]] - `calls` [EXTRACTED]
-- [[wb()_14]] - `calls` [EXTRACTED]
-- [[wb()_15]] - `calls` [EXTRACTED]
-- [[wb()_16]] - `calls` [EXTRACTED]
-- [[ya()]] - `calls` [EXTRACTED]
-- [[ya()_1]] - `calls` [EXTRACTED]
+- [[search-service.test.ts]] - `contains` [EXTRACTED]
+- [[setup()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offer
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

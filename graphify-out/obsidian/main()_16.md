@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_coverage_floor.py"
 type: "code"
-community: "run_server"
-location: "L21"
+community: "pathlib"
+location: "L83"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/pathlib
 ---
 
 # main()
 
 ## Connections
-- [[Run the server on the transport selected by the environment (stdio default)._9]] - `rationale_for` [EXTRACTED]
-- [[ozon_connector__main__.py]] - `contains` [EXTRACTED]
-- [[run_server()]] - `calls` [INFERRED]
+- [[_documented_floor()]] - `calls` [EXTRACTED]
+- [[_measured_coverage()]] - `calls` [EXTRACTED]
+- [[check_coverage_floor.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/pathlib

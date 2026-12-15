@@ -1,22 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/model_routing_eval.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py"
 type: "code"
-community: "model_routing_eval.py"
-location: "L288"
+community: "json"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/model_routing_evalpy
+  - community/json
 ---
 
 # main()
 
 ## Connections
-- [[_load_answers()]] - `calls` [EXTRACTED]
-- [[evaluate()_5]] - `calls` [EXTRACTED]
-- [[evaluate_answers()]] - `calls` [EXTRACTED]
-- [[load_bundle()]] - `calls` [EXTRACTED]
-- [[model_routing_eval.py]] - `contains` [EXTRACTED]
-- [[render_prompts()]] - `calls` [EXTRACTED]
+- [[Run the server, or the installdoctor CLI when a subcommand is given.…]] - `rationale_for` [EXTRACTED]
+- [[main()_35]] - `calls` [EXTRACTED]
+- [[marketplace_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/model_routing_evalpy
+#graphify/code #graphify/EXTRACTED #community/json

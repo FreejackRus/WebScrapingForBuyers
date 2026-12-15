@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py"
 type: "rationale"
-community: "json"
+community: "pydantic"
 location: "L98"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/json
+  - community/pydantic
 ---
 
 # One buyer review, as server-rendered on a product page.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[YandexReview]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/json
+#graphify/rationale #graphify/EXTRACTED #community/pydantic

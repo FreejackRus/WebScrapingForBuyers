@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/package.json"
-type: "code"
-community: "search/package.json"
-location: "L16"
+source_file: "apps/gateway/package.json"
+type: "concept"
+community: "gateway/package.json"
+location: "L15"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/search/packagejson
+  - community/gateway/packagejson
 ---
 
 # @peremena/service-kit
 
 ## Connections
-- [[dependencies_1]] - `contains` [EXTRACTED]
+- [[gatewaypackage.json]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/search/packagejson
+#graphify/concept #graphify/EXTRACTED #community/gateway/packagejson

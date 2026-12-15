@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/server.py"
 type: "code"
-community: "ozon_connector/server.py"
+community: "process.py"
 location: "L201"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/processpy
 ---
 
 # _sync_call_in_process()
 
 ## Connections
-- [[Any_13]] - `references` [EXTRACTED]
+- [[Any_23]] - `references` [EXTRACTED]
 - [[_SyncCallError]] - `calls` [EXTRACTED]
 - [[_SyncCallTimeout]] - `calls` [EXTRACTED]
 - [[_can_process_call()]] - `calls` [EXTRACTED]
@@ -22,4 +22,4 @@ tags:
 - [[terminate_process_tree()]] - `calls` [EXTRACTED]
 - [[worker_process_kwargs()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/processpy

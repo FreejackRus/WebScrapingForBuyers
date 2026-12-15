@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/price-anomaly.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L8"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # TOO_LOW_SHARE
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[price-anomaly.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

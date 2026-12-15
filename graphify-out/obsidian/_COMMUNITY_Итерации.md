@@ -1,13 +1,13 @@
 ---
 type: community
 cohesion: 0.02
-members: 115
+members: 124
 ---
 
 # Итерации
 
 **Cohesion:** 0.02 - loosely connected
-**Members:** 115 nodes
+**Members:** 124 nodes
 
 ## Members
 - [[2026-09-23 — API Merlion  OCS  NetLab (исследование + клиенты)]] - document - docs/PROJECT_CONTEXT.md
@@ -95,7 +95,6 @@ members: 115
 - [[2026-10-06 — настройка Qwen 3.8 параметры, память, простой язык]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-06 — повторная проверка Яндекс Маркета и Мегамаркета без VNC]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-07 — NETLAB по публичному прайс-листу; дистрибьюторы без лимита строк]] - document - docs/PROJECT_CONTEXT.md
-- [[2026-10-07 — «оригинальный  совместимый» и чипы в выдаче картриджей]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-07 — Яндекс Маркет и Мегамаркет выключены]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-07 — автоматическое восстановление Wildberries и AliExpress после обновления Chrome]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-07 — автономный выход для Яндекса и Мегамаркета без WireGuard]] - document - docs/PROJECT_CONTEXT.md
@@ -115,7 +114,6 @@ members: 115
 - [[2026-10-12 — Состояние товара, ранжирование по модели и фильтры таблицы]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-12 — Точность вкладки «Дистрибуторы»]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-12 — Цена Ozon, совместимые расходники, категории с брендом]] - document - docs/PROJECT_CONTEXT.md
-- [[2026-10-13 — v0.0.4 12 улучшений (4 пакета, параллельно в worktree)]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-28 — обзор агентных систем поиска и сравнения цен]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-28 — прод запущен на vLLM GPU1; «почему именно он» объясняет выбор]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-10-28 — состояние прода ИИ без модели, vLLM на свободную GPU1]] - document - docs/PROJECT_CONTEXT.md
@@ -124,6 +122,17 @@ members: 115
 - [[2026-11-19 — проверка карточек и следующий замер поиска]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-11-19 — свежесть предложений и готовность сервисов]] - document - docs/PROJECT_CONTEXT.md
 - [[2026-11-20 — повтор поиска по чистому артикулу]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-22 — локальный копайлот через DeepSeek Harness]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — CI, лимиты Ситилинка и полнота поиска по артикулам]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — выпуск ограничения времени Авито]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — выпуск проверки артикулов и паузы Ситилинка]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — диагностика таймаутов Авито]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — ограничение ожидания Ситилинка]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-23 — сверка прода и локальной ветки]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-30 — восстановление прямого SSH и выпуск Ситилинка]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-30 — выпуск Ситилинка подготовлен]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-30 — выпуск раздельного мониторинга и AliExpress]] - document - docs/PROJECT_CONTEXT.md
+- [[2026-11-30 — постоянный маршрут офиса и исходы мониторинга]] - document - docs/PROJECT_CONTEXT.md
 - [[Итерации]] - document - docs/PROJECT_CONTEXT.md
 
 ## Live Query (requires Dataview plugin)
@@ -135,34 +144,34 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 4 edges to [[_COMMUNITY_search-service.ts]]
-- 3 edges to [[_COMMUNITY_SourceAdapter]]
-- 3 edges to [[_COMMUNITY_citilink_card]]
-- 2 edges to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
-- 2 edges to [[_COMMUNITY_analyze.ts]]
-- 2 edges to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 3 edges to [[_COMMUNITY_packages_contracts_dist_index]]
+- 3 edges to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
+- 3 edges to [[_COMMUNITY_analyze.ts]]
+- 3 edges to [[_COMMUNITY_citilink_connectorserver.py]]
 - 2 edges to [[_COMMUNITY_contractssrcindex.ts]]
 - 2 edges to [[_COMMUNITY_CLAUDE]]
 - 2 edges to [[_COMMUNITY_marketplace-relevance.ts]]
 - 2 edges to [[_COMMUNITY_taobao]]
+- 2 edges to [[_COMMUNITY_useUserStore]]
 - 2 edges to [[_COMMUNITY_validateGroundedNarration]]
-- 2 edges to [[_COMMUNITY_useSearchStore]]
 - 1 edge to [[_COMMUNITY_wb_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_yandex_card]]
-- 1 edge to [[_COMMUNITY_compare_prices]]
-- 1 edge to [[_COMMUNITY_aliexpress_selfcheck]]
+- 1 edge to [[_COMMUNITY_marketplace_sources]]
+- 1 edge to [[_COMMUNITY_pydantic]]
+- 1 edge to [[_COMMUNITY_offer-assessment.ts]]
+- 1 edge to [[_COMMUNITY__check_final_host]]
 - 1 edge to [[_COMMUNITY_product-from-query.ts]]
-- 1 edge to [[_COMMUNITY_log_event]]
 - 1 edge to [[_COMMUNITY_compare-models.ts]]
+- 1 edge to [[_COMMUNITY_netlab-price-feed.ts]]
+- 1 edge to [[_COMMUNITY_ozon_connectorserver.py]]
 - 1 edge to [[_COMMUNITY_Контекст проекта ПЕРЕМЕНА Price Radar]]
 - 1 edge to [[_COMMUNITY_2026-10-12 — ИИ-функции v0.0.2 понимание запроса, разбор «требует уточнения», обоснование закупки]]
-- 1 edge to [[_COMMUNITY_dns_card]]
-- 1 edge to [[_COMMUNITY_chrome_cdp.py]]
-- 1 edge to [[_COMMUNITY_ollama-analysis-narrator.ts]]
+- 1 edge to [[_COMMUNITY_Fixed_1]]
+- 1 edge to [[_COMMUNITY_structured-narrator.ts]]
+- 1 edge to [[_COMMUNITY_searchsrcapp.ts]]
 - 1 edge to [[_COMMUNITY_gatewaysrcapp.ts]]
-- 1 edge to [[_COMMUNITY_service-kitsrcindex.ts]]
 
 ## Top bridge nodes
-- [[Итерации]] - degree 146, connects to 22 communities
+- [[Итерации]] - degree 157, connects to 23 communities
 - [[2026-09-23 — WB пустая таблица и Citilink SSD]] - degree 2, connects to 1 community
 - [[2026-09-24 — дистрибьюторы без API (повторная проверка)]] - degree 2, connects to 1 community
 - [[2026-09-25 — убраны платные источники]] - degree 2, connects to 1 community

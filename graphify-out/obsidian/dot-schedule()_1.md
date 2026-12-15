@@ -1,21 +1,21 @@
 ---
-source_file: "apps/gateway/src/watchlist.ts"
+source_file: "apps/search/src/application/quality-eval.ts"
 type: "code"
-community: "WatchlistStore"
-location: "L130"
+community: "QualityEvaluator"
+location: "L169"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WatchlistStore
+  - community/QualityEvaluator
 ---
 
 # .schedule()
 
 ## Connections
-- [[dot-add()]] - `calls` [EXTRACTED]
-- [[dot-drain()]] - `calls` [EXTRACTED]
-- [[dot-remove()]] - `calls` [EXTRACTED]
-- [[dot-update()]] - `calls` [EXTRACTED]
-- [[WatchlistStore]] - `method` [EXTRACTED]
+- [[dot-run()]] - `calls` [EXTRACTED]
+- [[QualityEvaluator]] - `method` [EXTRACTED]
+- [[nextRunDelay()]] - `calls` [EXTRACTED]
+- [[qualityQuietHour()]] - `calls` [EXTRACTED]
+- [[registerReliability()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/WatchlistStore
+#graphify/code #graphify/EXTRACTED #community/QualityEvaluator

@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/b2b-distributor-adapter.ts"
+source_file: "apps/identity/src/http/login-limiter.ts"
 type: "code"
-community: "b2b-distributor-adapter.ts"
-location: "L122"
+community: "identity/src/app.ts"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/b2b-distributor-adapterts
+  - community/identity/src/appts
 ---
 
 # .constructor()
 
 ## Connections
-- [[B2bDistributorStubAdapter]] - `method` [EXTRACTED]
+- [[LoginLimiter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/b2b-distributor-adapterts
+#graphify/code #graphify/EXTRACTED #community/identity/src/appts

@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "cian_search"
+community: "ozon_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cian_search
+  - community/ozon_connector/serverpy
 ---
 
 # description
 
 ## Connections
-- [[cian_card()]] - `references` [EXTRACTED]
-- [[cian_search()]] - `references` [EXTRACTED]
+- [[ozon_card()]] - `references` [EXTRACTED]
+- [[ozon_reviews()]] - `references` [EXTRACTED]
+- [[ozon_search()_2]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cian_search
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy

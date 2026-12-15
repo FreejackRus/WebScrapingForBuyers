@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/server.py"
 type: "code"
-community: "ozon_connector/server.py"
+community: "success"
 location: "L1523"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/success
 ---
 
 # ozon_selfcheck()
@@ -14,13 +14,13 @@ tags:
 ## Connections
 - [[OzonSelfcheckResponse]] - `uses` [INFERRED]
 - [[Structural drift canary for Ozon (tri-state success  drift_detected …]] - `rationale_for` [EXTRACTED]
-- [[Tools available_5]] - `references` [INFERRED]
-- [[Tools available_11]] - `references` [INFERRED]
+- [[Tools available_2]] - `references` [INFERRED]
+- [[Tools available_3]] - `references` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
 - [[_ozon_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[log_event()]] - `calls` [EXTRACTED]
-- [[main()_35]] - `calls` [INFERRED]
+- [[main()_34]] - `calls` [INFERRED]
 - [[ozon_connectorserver.py]] - `contains` [EXTRACTED]
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/success

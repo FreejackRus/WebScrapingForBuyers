@@ -1,15 +1,16 @@
 ---
 type: community
-cohesion: 0.29
-members: 7
+cohesion: 0.25
+members: 8
 ---
 
 # Wildberries Connector
 
-**Cohesion:** 0.29 - loosely connected
-**Members:** 7 nodes
+**Cohesion:** 0.25 - loosely connected
+**Members:** 8 nodes
 
 ## Members
+- [[DSH activation]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md
 - [[Sources of truth]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md
 - [[ToS note]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md
 - [[Trust boundary]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md
@@ -26,8 +27,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
+- 2 edges to [[_COMMUNITY_marketplace_sources]]
 - 2 edges to [[_COMMUNITY_wb_connectorserver.py]]
 - 1 edge to [[_COMMUNITY_compare_prices]]
 
 ## Top bridge nodes
-- [[Wildberries Connector]] - degree 9, connects to 2 communities
+- [[DSH activation]] - degree 4, connects to 2 communities
+- [[Wildberries Connector]] - degree 9, connects to 1 community

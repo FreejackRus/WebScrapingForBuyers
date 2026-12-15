@@ -1,17 +1,17 @@
 ---
-source_file: "apps/web/src/entities/offer/lib/table-filter.test.ts"
+source_file: "apps/analysis/src/application/procurement-dialogue.test.ts"
 type: "code"
-community: "offers/ui/index.tsx"
+community: "procurement-dialogue.ts"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offers/ui/indextsx
+  - community/procurement-dialoguets
 ---
 
 # offer()
 
 ## Connections
-- [[table-filter.test.ts]] - `contains` [EXTRACTED]
+- [[procurement-dialogue.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offers/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/procurement-dialoguets

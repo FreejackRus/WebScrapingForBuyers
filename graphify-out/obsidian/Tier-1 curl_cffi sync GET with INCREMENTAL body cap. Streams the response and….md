@@ -12,6 +12,6 @@ tags:
 # Tier-1: curl_cffi sync GET with INCREMENTAL body cap. Streams the response and…
 
 ## Connections
-- [[_sync_curl_get()]] - `rationale_for` [EXTRACTED]
+- [[_sync_curl_get()_1]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/ozon_connector/serverpy

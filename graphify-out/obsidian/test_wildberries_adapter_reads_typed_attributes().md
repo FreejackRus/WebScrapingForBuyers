@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[WbCardItem]] - `uses` [INFERRED]
 - [[compare-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[wb_search()_2]] - `contains` [EXTRACTED]
+- [[wb_search()_1]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy

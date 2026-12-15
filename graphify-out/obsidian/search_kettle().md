@@ -12,10 +12,10 @@ tags:
 # search_kettle()
 
 ## Connections
-- [[Fixed_12]] - `references` [INFERRED]
+- [[Fixed_13]] - `references` [INFERRED]
 - [[fixture_14]] - `references` [EXTRACTED]
 - [[load()]] - `calls` [EXTRACTED]
 - [[test_ssr.py]] - `contains` [EXTRACTED]
-- [[Исправлено_9]] - `references` [INFERRED]
+- [[Исправлено_10]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/220__2026-09-11

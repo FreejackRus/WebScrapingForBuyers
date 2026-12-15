@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/search-history.ts"
 type: "code"
-community: "watchlist-checker.ts"
+community: "SearchHistory"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/SearchHistory
 ---
 
 # search-history.ts
@@ -28,4 +28,4 @@ tags:
 - [[ref_node_path]] - `imports_from` [EXTRACTED]
 - [[search-history.test.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/SearchHistory

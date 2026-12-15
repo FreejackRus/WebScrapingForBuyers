@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "MarketplaceSourcesResponse"
+community: "ProductIdentity"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/MarketplaceSourcesResponse
+  - community/ProductIdentity
 ---
 
 # BaseModel
 
 ## Connections
-- [[MarketplaceSourcesResponse]] - `inherits` [EXTRACTED]
+- [[IdentityMatch]] - `inherits` [EXTRACTED]
+- [[OfferEvidence]] - `inherits` [EXTRACTED]
+- [[ProductIdentity]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/MarketplaceSourcesResponse
+#graphify/code #graphify/EXTRACTED #community/ProductIdentity

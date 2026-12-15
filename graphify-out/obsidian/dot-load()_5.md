@@ -12,7 +12,7 @@ tags:
 # .load()
 
 ## Connections
-- [[dot-constructor()_25]] - `calls` [EXTRACTED]
+- [[dot-constructor()_24]] - `calls` [EXTRACTED]
 - [[SearchHistory]] - `method` [EXTRACTED]
 - [[isHistoryEntry()]] - `indirect_call` [INFERRED]
 

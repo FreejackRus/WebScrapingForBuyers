@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[scenario()_68]] - `indirect_call` [INFERRED]
-- [[scenario()_90]] - `indirect_call` [INFERRED]
+- [[scenario()_87]] - `indirect_call` [INFERRED]
 - [[test_storefront_falls_back_to_raw_cdp_when_playwright_attach_times_out()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/INFERRED #community/test_storefront_falls_back_to_raw_cdp_when_playwright_attach_times_out

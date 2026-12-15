@@ -12,10 +12,10 @@ tags:
 # test_cleanup_stops_wrapper_and_its_child()
 
 ## Connections
-- [[Path_12]] - `references` [EXTRACTED]
+- [[Path_11]] - `references` [EXTRACTED]
 - [[Popen]] - `references` [EXTRACTED]
 - [[StdioProbe]] - `uses` [INFERRED]
-- [[parametrize_18]] - `references` [EXTRACTED]
+- [[parametrize_14]] - `references` [EXTRACTED]
 - [[test_stdio_probe.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_stdio_probepy

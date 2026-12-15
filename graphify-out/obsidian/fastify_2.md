@@ -1,10 +1,10 @@
 ---
 source_file: "apps/gateway/package.json"
-type: "concept"
+type: "code"
 community: "gateway/package.json"
 location: "L16"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/gateway/packagejson
 ---
@@ -12,6 +12,6 @@ tags:
 # fastify
 
 ## Connections
-- [[gatewaypackage.json]] - `imports` [EXTRACTED]
+- [[dependencies_1]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/gateway/packagejson
+#graphify/code #graphify/EXTRACTED #community/gateway/packagejson

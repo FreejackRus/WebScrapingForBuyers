@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "basket-store.ts"
+community: "gateway/src/app.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/basket-storets
+  - community/gateway/src/appts
 ---
 
 # packages_contracts_dist_index_basketoffer
@@ -14,4 +14,4 @@ tags:
 - [[basket-store.ts]] - `imports` [EXTRACTED]
 - [[lib.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/basket-storets
+#graphify/concept #graphify/EXTRACTED #community/gateway/src/appts

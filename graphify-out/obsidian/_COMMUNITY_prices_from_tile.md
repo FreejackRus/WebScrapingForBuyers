@@ -1,19 +1,19 @@
 ---
 type: community
 cohesion: 0.05
-members: 52
+members: 53
 ---
 
 # prices_from_tile
 
 **Cohesion:** 0.05 - loosely connected
-**Members:** 52 nodes
+**Members:** 53 nodes
 
 ## Members
 - [[58 999 ₽54 999 must not become 5899954999.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[A dead listing at 0 would rank cheapest in every comparison.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[An old price under the current one is a drifted read, not a discount._1]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
-- [[Any_25]] - code
+- [[Any_24]] - code
 - [[Citilink's strikethrough and DNS's `.product-buy__prev` are both bare.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[Numeric payloads predate the text shape; they must not start reading null.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[Older payloads carry a flat candidate list. Its entries are weak — never the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
@@ -27,6 +27,7 @@ members: 52
 - [[Title of an extracted tile, or an honest None.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[With several higher candidates the strikethrough is the LARGEST — picking the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[Without glyph information there is no evidence which number is the price.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
+- [[_parsed()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[`%` and `-` are markers; unescaped they would alter the regex's meaning.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[`closest()` tests the element itself first — the DNS tile bug in one call.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
 - [[`data-meta-price` is the site's own number no parsing, no ambiguity.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_dom.py
@@ -72,20 +73,20 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_citilink-connectorteststest_search_extractor_dom.py]]
-- 6 edges to [[_COMMUNITY_dom.py]]
-- 3 edges to [[_COMMUNITY_json]]
+- 4 edges to [[_COMMUNITY_citilink_connectorserver.py]]
+- 4 edges to [[_COMMUNITY_json]]
+- 3 edges to [[_COMMUNITY_citilink-connectorteststest_card_extractor_dom.py]]
+- 3 edges to [[_COMMUNITY_taobao_connectorserver.py]]
 - 2 edges to [[_COMMUNITY_coerce_price]]
-- 2 edges to [[_COMMUNITY_citilink_card]]
 - 2 edges to [[_COMMUNITY_taobao-connectorteststest_card_extractor_dom.py]]
-- 2 edges to [[_COMMUNITY_taobao_connectorserver.py]]
 - 2 edges to [[_COMMUNITY_lamoda_connectorserver.py]]
 - 1 edge to [[_COMMUNITY_aliexpress_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_taobao_card]]
 - 1 edge to [[_COMMUNITY_test_resilience.py]]
-- 1 edge to [[_COMMUNITY_taobao-connectorteststest_shape_reference.py]]
+- 1 edge to [[_COMMUNITY_test_card_extractor_live_dom.py]]
 - 1 edge to [[_COMMUNITY_Adding a marketplace]]
 
 ## Top bridge nodes
-- [[prices_from_tile()]] - degree 42, connects to 11 communities
-- [[title_from_tile()]] - degree 10, connects to 6 communities
-- [[test_dom.py]] - degree 29, connects to 2 communities
+- [[prices_from_tile()]] - degree 42, connects to 10 communities
+- [[title_from_tile()]] - degree 10, connects to 5 communities
+- [[test_dom.py]] - degree 29, connects to 1 community
+- [[_parsed()]] - degree 2, connects to 1 community

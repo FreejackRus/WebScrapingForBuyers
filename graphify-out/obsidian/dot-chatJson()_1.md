@@ -1,24 +1,22 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/src/infrastructure/vllm-analysis-narrator.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L384"
+community: "structured-narrator.ts"
+location: "L35"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # .chatJson()
 
 ## Connections
-- [[dot-askJson()_1]] - `calls` [EXTRACTED]
-- [[dot-filterRelevance()]] - `calls` [EXTRACTED]
-- [[dot-narrateWithRussianRetry()]] - `calls` [EXTRACTED]
 - [[NarrationError]] - `calls` [EXTRACTED]
-- [[OllamaAnalysisNarrator]] - `method` [EXTRACTED]
+- [[VllmAnalysisNarrator]] - `method` [EXTRACTED]
 - [[boundedString()]] - `calls` [EXTRACTED]
 - [[object()]] - `calls` [EXTRACTED]
 - [[readResponse()]] - `calls` [EXTRACTED]
+- [[schemaForVllm()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

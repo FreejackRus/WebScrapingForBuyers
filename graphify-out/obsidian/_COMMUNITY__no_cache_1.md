@@ -11,7 +11,7 @@ members: 2
 
 ## Members
 - [[_no_cache()_6]] - code - mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/tests/test_server.py
-- [[fixture_23]] - code
+- [[fixture_20]] - code
 
 ## Live Query (requires Dataview plugin)
 

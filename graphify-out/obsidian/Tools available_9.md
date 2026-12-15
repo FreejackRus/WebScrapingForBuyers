@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/avito-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/cian-connector/SKILL.md"
 type: "document"
-community: "raise_tool_error"
-location: "L19"
+community: "Cian Connector"
+location: "L22"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/Cian_Connector
 ---
 
 # Tools available
 
 ## Connections
-- [[Avito Connector]] - `contains` [EXTRACTED]
-- [[avito_selfcheck()]] - `references` [INFERRED]
+- [[Cian Connector]] - `contains` [EXTRACTED]
+- [[cian_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/raise_tool_error
+#graphify/document #graphify/EXTRACTED #community/Cian_Connector

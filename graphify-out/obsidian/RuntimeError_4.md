@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "StdioProbe"
+community: "process.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/StdioProbe
+  - community/processpy
 ---
 
 # RuntimeError
 
 ## Connections
-- [[ProbeError]] - `inherits` [EXTRACTED]
+- [[_SyncCallError]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/StdioProbe
+#graphify/code #graphify/EXTRACTED #community/processpy

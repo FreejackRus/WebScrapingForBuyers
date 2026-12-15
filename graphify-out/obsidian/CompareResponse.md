@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A ranked cross-marketplace price comparison with per-source provenance.]] - `rationale_for` [EXTRACTED]
-- [[BaseModel_11]] - `inherits` [EXTRACTED]
+- [[BaseModel_9]] - `inherits` [EXTRACTED]
 - [[compare_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[compare_connectorserver.py]] - `imports` [EXTRACTED]
 - [[compare_prices()]] - `uses` [INFERRED]

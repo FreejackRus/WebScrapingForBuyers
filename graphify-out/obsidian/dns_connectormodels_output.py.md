@@ -17,7 +17,7 @@ tags:
 - [[DnsSearchResponse]] - `contains` [EXTRACTED]
 - [[DnsSelfcheckCheckOut]] - `contains` [EXTRACTED]
 - [[DnsSelfcheckResponse]] - `contains` [EXTRACTED]
-- [[MetaOut_8]] - `contains` [EXTRACTED]
+- [[MetaOut_11]] - `contains` [EXTRACTED]
 - [[Pydantic output models for the DNS-Shop MCP connector.]] - `rationale_for` [EXTRACTED]
 - [[dns_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[models.py]] - `imports_from` [EXTRACTED]

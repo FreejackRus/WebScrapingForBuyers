@@ -33,6 +33,6 @@ tags:
 - [[storeindex.test.ts]] - `imports_from` [EXTRACTED]
 - [[useSearchStore]] - `contains` [EXTRACTED]
 - [[writeSelectedSources()]] - `contains` [EXTRACTED]
-- [[zustand_1]] - `imports_from` [EXTRACTED]
+- [[zustand]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/useSearchStore

@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/hooks/useBootSession.ts"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # useBootSession.ts
@@ -20,4 +20,4 @@ tags:
 - [[useSearchStore]] - `imports` [EXTRACTED]
 - [[useUserStore]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

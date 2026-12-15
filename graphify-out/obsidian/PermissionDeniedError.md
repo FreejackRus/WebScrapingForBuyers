@@ -12,7 +12,7 @@ tags:
 # PermissionDeniedError
 
 ## Connections
-- [[dot-__init__()_33]] - `method` [EXTRACTED]
+- [[dot-__init__()_32]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[errors.py]] - `contains` [EXTRACTED]
 - [[mcp_core__init__.py]] - `imports` [EXTRACTED]

@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/compare-prices/SKILL.md"
 type: "document"
-community: "yandex_card"
-location: "L102"
+community: "Cross-Marketplace Price Comparison"
+location: "L165"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/Cross-Marketplace_Price_Comparison
 ---
 
 # Trust boundary
 
 ## Connections
-- [[Yandex Market Connector_1]] - `contains` [EXTRACTED]
+- [[Cross-Marketplace Price Comparison_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/EXTRACTED #community/Cross-Marketplace_Price_Comparison

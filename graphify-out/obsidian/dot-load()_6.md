@@ -12,7 +12,7 @@ tags:
 # .load()
 
 ## Connections
-- [[dot-constructor()_26]] - `calls` [EXTRACTED]
+- [[dot-constructor()_25]] - `calls` [EXTRACTED]
 - [[BasketStore]] - `method` [EXTRACTED]
 - [[isBasketItem()]] - `indirect_call` [INFERRED]
 

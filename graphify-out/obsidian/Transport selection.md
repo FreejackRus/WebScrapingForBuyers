@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/DEPLOYMENT.md"
 type: "document"
-community: "ru-marketplace-mcp"
+community: "Configuration"
 location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ru-marketplace-mcp
+  - community/Configuration
 ---
 
 # Transport selection
 
 ## Connections
-- [[Deployment_1]] - `contains` [EXTRACTED]
+- [[Deployment]] - `contains` [EXTRACTED]
 - [[stdio()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp
+#graphify/document #graphify/EXTRACTED #community/Configuration

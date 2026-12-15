@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_verification_records.py"
+community: "transport/__init__.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/transport/__init__py
 ---
 
 # parametrize
 
 ## Connections
-- [[test_native_ozon_explicit_absence_survives_both_label_channels()]] - `references` [EXTRACTED]
-- [[test_native_yandex_distinct_sku_reaches_cheapest_comparable()]] - `references` [EXTRACTED]
+- [[test_raw_cleanup_is_bounded_and_preserves_original_failure()]] - `references` [EXTRACTED]
+- [[test_raw_target_closed_after_every_postcreation_failure()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/transport/__init__py

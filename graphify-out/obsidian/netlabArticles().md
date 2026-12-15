@@ -12,7 +12,7 @@ tags:
 # netlabArticles()
 
 ## Connections
-- [[dot-articlesFor()]] - `calls` [EXTRACTED]
+- [[dot-articlesFor()_1]] - `calls` [EXTRACTED]
 - [[assessOffer()]] - `calls` [EXTRACTED]
 - [[cleanNetlabArticle()]] - `calls` [EXTRACTED]
 - [[isNetlabCandidate()]] - `calls` [EXTRACTED]

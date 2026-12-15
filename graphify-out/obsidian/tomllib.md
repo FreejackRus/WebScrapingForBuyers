@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "test_distribution_contract.py"
+community: "e2e_stdio_check.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/test_distribution_contractpy
+  - community/e2e_stdio_checkpy
 ---
 
 # tomllib
@@ -21,4 +21,4 @@ tags:
 - [[test_skills_parity.py]] - `imports` [EXTRACTED]
 - [[yandex-connectorteststest_server.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/test_distribution_contractpy
+#graphify/concept #graphify/EXTRACTED #community/e2e_stdio_checkpy

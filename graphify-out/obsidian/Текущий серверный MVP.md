@@ -2,7 +2,7 @@
 source_file: "README.md"
 type: "document"
 community: "ПЕРЕМЕНА Price Radar — MVP"
-location: "L88"
+location: "L89"
 tags:
   - graphify/document
   - graphify/EXTRACTED

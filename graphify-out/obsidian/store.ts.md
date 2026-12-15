@@ -29,6 +29,6 @@ tags:
 - [[sharedapiindex.ts]] - `imports_from` [EXTRACTED]
 - [[toBasketOffer()]] - `imports` [EXTRACTED]
 - [[useBasketStore]] - `contains` [EXTRACTED]
-- [[zustand_1]] - `imports_from` [EXTRACTED]
+- [[zustand]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/basket/ui/indextsx

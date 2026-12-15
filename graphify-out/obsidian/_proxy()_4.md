@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/server.py"
 type: "code"
-community: "avito_connector/server.py"
-location: "L144"
+community: "pydantic"
+location: "L129"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/avito_connector/serverpy
+  - community/pydantic
 ---
 
 # _proxy()
 
 ## Connections
-- [[_fetch()_1]] - `calls` [EXTRACTED]
-- [[avito_connectorserver.py]] - `contains` [EXTRACTED]
+- [[fetch()_4]] - `calls` [EXTRACTED]
+- [[proxy_from_env()]] - `calls` [INFERRED]
+- [[yandex_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/pydantic

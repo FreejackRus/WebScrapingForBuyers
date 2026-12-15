@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[lamoda-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[parametrize_29]] - `references` [EXTRACTED]
+- [[parametrize_25]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_card_rejects_input_without_a_sku

@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[grounded-narration.ts]] - `imports_from` [EXTRACTED]
 - [[groundedOfferFacts()]] - `imports` [EXTRACTED]
-- [[offer_3]] - `contains` [EXTRACTED]
+- [[offer_2]] - `contains` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]

@@ -12,7 +12,7 @@ tags:
 # presentWbRateLimited()
 
 ## Connections
-- [[dot-search()_7]] - `calls` [EXTRACTED]
+- [[dot-search()_6]] - `calls` [EXTRACTED]
 - [[assertWbCatalogAllowed()]] - `calls` [EXTRACTED]
 - [[http-marketplace-adapter.ts]] - `imports` [EXTRACTED]
 - [[mcp-marketplace-adapter.ts]] - `imports` [EXTRACTED]

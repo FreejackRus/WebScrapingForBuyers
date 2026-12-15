@@ -1,18 +1,18 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/fallback-source-adapter.ts"
+source_file: "apps/search/src/infrastructure/history/price-history-store.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L24"
+community: "search/src/app.ts"
+location: "L28"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # .constructor()
 
 ## Connections
-- [[FallbackSourceAdapter]] - `method` [EXTRACTED]
-- [[SourceAdapter]] - `references` [EXTRACTED]
+- [[dot-load()_4]] - `calls` [EXTRACTED]
+- [[PriceHistoryStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

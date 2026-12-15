@@ -12,6 +12,6 @@ tags:
 # Other hardening in place
 
 ## Connections
-- [[Security_1]] - `contains` [EXTRACTED]
+- [[Security_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security

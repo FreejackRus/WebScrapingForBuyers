@@ -12,7 +12,7 @@ tags:
 # test_search_extractor_shape_matches_golden()
 
 ## Connections
-- [[_extract()]] - `calls` [EXTRACTED]
+- [[_extract()_10]] - `calls` [EXTRACTED]
 - [[aliexpress-connectorteststest_shape_reference.py]] - `contains` [EXTRACTED]
 - [[shape_signature()]] - `calls` [EXTRACTED]
 

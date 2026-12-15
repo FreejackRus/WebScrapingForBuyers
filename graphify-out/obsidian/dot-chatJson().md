@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/infrastructure/deepseek-harness-narrator.ts"
 type: "code"
-community: "analysis/package.json"
+community: "deepseek-harness-narrator.ts"
 location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/packagejson
+  - community/deepseek-harness-narratorts
 ---
 
 # .chatJson()
@@ -16,4 +16,4 @@ tags:
 - [[DeepseekHarnessNarrator]] - `method` [EXTRACTED]
 - [[runProcurementHarness()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/packagejson
+#graphify/code #graphify/EXTRACTED #community/deepseek-harness-narratorts

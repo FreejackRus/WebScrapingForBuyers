@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/layer/index.ts"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # layer/index.ts
@@ -24,4 +24,4 @@ tags:
 - [[compositionindex.ts]] - `re_exports` [EXTRACTED]
 - [[monitoruiindex.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

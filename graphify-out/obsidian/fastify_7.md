@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/package.json"
-type: "code"
-community: "dependencies"
-location: "L25"
+source_file: "apps/identity/package.json"
+type: "concept"
+community: "identity/package.json"
+location: "L17"
 tags:
-  - graphify/code
+  - graphify/concept
   - graphify/EXTRACTED
-  - community/dependencies
+  - community/identity/packagejson
 ---
 
 # fastify
 
 ## Connections
-- [[dependencies_4]] - `contains` [EXTRACTED]
+- [[identitypackage.json]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dependencies
+#graphify/concept #graphify/EXTRACTED #community/identity/packagejson

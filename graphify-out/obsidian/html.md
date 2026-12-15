@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "test_card_verification_records.py"
+community: "test_search_offer_integrity.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/test_search_offer_integritypy
 ---
 
 # html
@@ -15,4 +15,4 @@ tags:
 - [[test_search_offer_integrity.py]] - `imports` [EXTRACTED]
 - [[test_search_variants.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/concept #graphify/EXTRACTED #community/test_search_offer_integritypy

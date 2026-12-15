@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/yandex-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/aliexpress-connector/SKILL.md"
 type: "document"
-community: "yandex_card"
-location: "L48"
+community: "AliExpress connector"
+location: "L31"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/yandex_card
+  - community/AliExpress_connector
 ---
 
 # Workflow patterns
 
 ## Connections
-- [[Yandex Market Connector_1]] - `contains` [EXTRACTED]
+- [[AliExpress connector_1]] - `contains` [EXTRACTED]
+- [[compare_prices()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/yandex_card
+#graphify/document #graphify/EXTRACTED #community/AliExpress_connector

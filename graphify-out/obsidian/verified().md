@@ -13,9 +13,9 @@ tags:
 
 ## Connections
 - [[backup-state.py]] - `contains` [EXTRACTED]
-- [[capture()_4]] - `calls` [EXTRACTED]
+- [[capture()_14]] - `calls` [EXTRACTED]
 - [[checksum()]] - `calls` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
+- [[main()_20]] - `calls` [EXTRACTED]
 - [[restore()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/backup-statepy

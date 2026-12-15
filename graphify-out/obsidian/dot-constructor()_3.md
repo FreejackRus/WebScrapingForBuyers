@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/storefront-distributor-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/b2b-distributor-adapter.ts"
 type: "code"
-community: "storefront-distributor-adapter.ts"
-location: "L256"
+community: "b2b-distributor-adapter.ts"
+location: "L122"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/storefront-distributor-adapterts
+  - community/b2b-distributor-adapterts
 ---
 
 # .constructor()
 
 ## Connections
-- [[StorefrontDistributorAdapter]] - `method` [EXTRACTED]
+- [[B2bDistributorStubAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/storefront-distributor-adapterts
+#graphify/code #graphify/EXTRACTED #community/b2b-distributor-adapterts

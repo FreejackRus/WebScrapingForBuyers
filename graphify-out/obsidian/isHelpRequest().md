@@ -12,6 +12,8 @@ tags:
 # isHelpRequest()
 
 ## Connections
+- [[2026-11-22 — локальный копайлот через DeepSeek Harness]] - `references` [INFERRED]
+- [[RED → GREEN]] - `references` [INFERRED]
 - [[analyze.ts]] - `imports` [EXTRACTED]
 - [[analyzeSnapshotRaw()]] - `calls` [EXTRACTED]
 - [[answerCopilotRaw()]] - `calls` [EXTRACTED]

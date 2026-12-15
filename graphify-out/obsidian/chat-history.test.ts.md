@@ -12,7 +12,7 @@ tags:
 # chat-history.test.ts
 
 ## Connections
-- [[chatHistory()]] - `imports` [EXTRACTED]
+- [[chatHistory()_1]] - `imports` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 

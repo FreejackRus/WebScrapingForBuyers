@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "Changelog"
+community: "Fixed"
 location: "L1977"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog
+  - community/Fixed
 ---
 
 # Found by the pre-release audit
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[1.2.0 — 2026-07-28 (English)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog
+#graphify/document #graphify/EXTRACTED #community/Fixed

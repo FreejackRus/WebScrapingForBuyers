@@ -1,8 +1,8 @@
 ---
-source_file: "apps/search/src/application/search-service.test.ts"
+source_file: "apps/search/src/application/disabled-sources.test.ts"
 type: "code"
 community: "search-service.ts"
-location: "L329"
+location: "L12"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,8 +13,6 @@ tags:
 
 ## Connections
 - [[SearchService]] - `calls` [EXTRACTED]
-- [[offer()_13]] - `calls` [EXTRACTED]
-- [[search-service.test.ts]] - `contains` [EXTRACTED]
-- [[source()]] - `calls` [EXTRACTED]
+- [[applicationdisabled-sources.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/search-servicets

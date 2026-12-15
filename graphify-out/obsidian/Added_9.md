@@ -1,23 +1,25 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.2.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "[2.2.0] — 2026-09-11"
-location: "L7"
+community: "detmir_connector/server.py"
+location: "L2176"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/220__2026-09-11
+  - community/detmir_connector/serverpy
 ---
 
 # Added
 
 ## Connections
-- [[_mount_all()]] - `references` [INFERRED]
-- [[ali()]] - `references` [INFERRED]
-- [[cian_card()]] - `references` [INFERRED]
-- [[cian_search()]] - `references` [INFERRED]
+- [[1.0.0 — 2026-07-26]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
-- [[marketplace_sources()]] - `references` [INFERRED]
-- [[v2.2.0]] - `contains` [EXTRACTED]
+- [[compare_sources()]] - `references` [INFERRED]
+- [[detmir_card()]] - `references` [INFERRED]
+- [[detmir_categories()]] - `references` [INFERRED]
+- [[detmir_category()]] - `references` [INFERRED]
+- [[detmir_selfcheck()]] - `references` [INFERRED]
+- [[yandex_card()]] - `references` [INFERRED]
+- [[yandex_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/220__2026-09-11
+#graphify/document #graphify/INFERRED #community/detmir_connector/serverpy

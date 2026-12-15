@@ -1,17 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "log_event"
+community: "detmir_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/log_event
+  - community/detmir_connector/serverpy
 ---
 
 # default
 
 ## Connections
-- [[ozon_reviews()]] - `references` [EXTRACTED]
-- [[ozon_search()]] - `references` [EXTRACTED]
+- [[detmir_card()]] - `references` [EXTRACTED]
+- [[detmir_categories()]] - `references` [EXTRACTED]
+- [[detmir_category()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/log_event
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

@@ -13,7 +13,7 @@ tags:
 ## Connections
 - [[analysis-narrator.ts]] - `imports` [EXTRACTED]
 - [[analyze.ts]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
 - [[prompt-intent.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 
 #graphify/concept #graphify/EXTRACTED #community/analyzets

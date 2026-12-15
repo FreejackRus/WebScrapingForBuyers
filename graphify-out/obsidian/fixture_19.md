@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "offline_cdp_probe"
+community: "test_review_regressions.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offline_cdp_probe
+  - community/test_review_regressionspy
 ---
 
 # fixture
 
 ## Connections
-- [[offline_cdp_probe()]] - `references` [EXTRACTED]
+- [[browser()_3]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offline_cdp_probe
+#graphify/code #graphify/EXTRACTED #community/test_review_regressionspy

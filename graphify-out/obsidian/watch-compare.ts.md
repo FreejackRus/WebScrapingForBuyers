@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/watch-compare.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # watch-compare.ts
@@ -26,4 +26,4 @@ tags:
 - [[watchedPrice()]] - `contains` [EXTRACTED]
 - [[watchlist-checker.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

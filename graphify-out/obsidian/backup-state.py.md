@@ -14,11 +14,11 @@ tags:
 ## Connections
 - [[Capture Price Radar JSON state or restore it into an empty staging directory.]] - `rationale_for` [EXTRACTED]
 - [[argparse]] - `imports` [EXTRACTED]
-- [[capture()_4]] - `contains` [EXTRACTED]
+- [[capture()_14]] - `contains` [EXTRACTED]
 - [[checksum()]] - `contains` [EXTRACTED]
 - [[hashlib]] - `imports` [EXTRACTED]
 - [[json_1]] - `imports` [EXTRACTED]
-- [[main()_1]] - `contains` [EXTRACTED]
+- [[main()_20]] - `contains` [EXTRACTED]
 - [[os]] - `imports` [EXTRACTED]
 - [[pathlib]] - `imports_from` [EXTRACTED]
 - [[restore()]] - `contains` [EXTRACTED]

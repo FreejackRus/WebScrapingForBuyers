@@ -10,7 +10,7 @@ members: 22
 **Members:** 22 nodes
 
 ## Members
-- [[Any_5]] - code
+- [[Any_4]] - code
 - [[Offline gate for the model-level routing eval bundle and its answer runner. The…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_model_routing_eval.py
 - [[_bundle()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_model_routing_eval.py
 - [[_load_runner()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_model_routing_eval.py
@@ -43,7 +43,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pathlib]]
-- 1 edge to [[_COMMUNITY_compare_prices]]
+- 1 edge to [[_COMMUNITY_marketplace_sources]]
 
 ## Top bridge nodes
 - [[test_model_routing_eval.py]] - degree 17, connects to 2 communities

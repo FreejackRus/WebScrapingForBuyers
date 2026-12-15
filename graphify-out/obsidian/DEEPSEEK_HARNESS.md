@@ -1,18 +1,20 @@
 ---
 source_file: "docs/DEEPSEEK_HARNESS.md"
 type: "document"
-community: "DeepSeek Harness в копайлота Price Radar"
+community: "README.md"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/DeepSeek_Harness_в_копайлота_Price_Radar
+  - community/READMEmd
 ---
 
 # DEEPSEEK_HARNESS.md
 
 ## Connections
-- [[DeepSeek Harness в копайлота Price Radar]] - `contains` [EXTRACTED]
+- [[AI_SERVER]] - `references` [EXTRACTED]
+- [[DeepSeek Harness в копайлоте Price Radar]] - `contains` [EXTRACTED]
+- [[PROJECT_CONTEXT]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/DeepSeek_Harness_в_копайлота_Price_Radar
+#graphify/document #graphify/EXTRACTED #community/READMEmd

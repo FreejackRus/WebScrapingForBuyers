@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/domain/narration-error.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
+community: "structured-narrator.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # narration-error.ts
@@ -20,7 +20,7 @@ tags:
 - [[deepseek-harness-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[grounded-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[narrationFailureMessage()]] - `contains` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[vllm-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py"
 type: "code"
-community: "detmir_categories"
+community: "detmir_connector/server.py"
 location: "L114"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/detmir_connector/serverpy
 ---
 
 # _resolve_region()
@@ -20,4 +20,4 @@ tags:
 - [[detmir_connectorserver.py]] - `contains` [EXTRACTED]
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detmir_categories
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

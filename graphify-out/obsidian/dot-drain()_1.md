@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/history/price-history-store.ts"
 type: "code"
-community: "watchlist-checker.ts"
+community: "search/src/app.ts"
 location: "L101"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/search/src/appts
 ---
 
 # .drain()
@@ -17,4 +17,4 @@ tags:
 - [[dot-write()_1]] - `calls` [EXTRACTED]
 - [[PriceHistoryStore]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

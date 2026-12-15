@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Tier-2 open ozon.ru in the operator's logged-in Chrome, fetch JSON from…]] - `rationale_for` [EXTRACTED]
-- [[_attempt()_2]] - `contains` [EXTRACTED]
+- [[_attempt()_1]] - `contains` [EXTRACTED]
 - [[_fetch_composer()]] - `calls` [EXTRACTED]
 - [[ozon_connectorserver.py]] - `contains` [EXTRACTED]
 

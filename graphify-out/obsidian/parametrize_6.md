@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_verification_records.py"
+community: "get_text_budgeted"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/get_text_budgeted
 ---
 
 # parametrize
 
 ## Connections
-- [[test_identity_is_verified_through_mcp_tool()]] - `references` [EXTRACTED]
-- [[test_wb_fixture_color_survives_card_model_and_mcp_verification()]] - `references` [EXTRACTED]
-- [[test_wb_verification_uses_requested_row_not_first()]] - `references` [EXTRACTED]
+- [[test_http_statuses_are_never_retried()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/get_text_budgeted

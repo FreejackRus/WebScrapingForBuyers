@@ -1,26 +1,31 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/server.py"
 type: "code"
-community: "dns_card"
-location: "L347"
+community: "taobao_connector/server.py"
+location: "L407"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/taobao_connector/serverpy
 ---
 
 # _cdp_render()
 
 ## Connections
-- [[Any_17]] - `references` [EXTRACTED]
-- [[Open ``url`` in the operator's Chrome, let Qrator pass, extract. The first…_1]] - `rationale_for` [EXTRACTED]
+- [[Any_12]] - `references` [EXTRACTED]
+- [[Open ``url`` in the operator's Chrome, wait for client-side render, extract.…]] - `rationale_for` [EXTRACTED]
 - [[ParserDriftError]] - `uses` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
-- [[_dns_selfcheck_impl()]] - `calls` [EXTRACTED]
-- [[_polite_wait()_6]] - `calls` [EXTRACTED]
-- [[dns_card()]] - `calls` [EXTRACTED]
-- [[dns_connectorserver.py]] - `contains` [EXTRACTED]
-- [[dns_search()]] - `calls` [EXTRACTED]
-- [[open_page()]] - `calls` [EXTRACTED]
+- [[_page_challenge_kind()]] - `indirect_call` [INFERRED]
+- [[_polite_wait()_5]] - `calls` [EXTRACTED]
+- [[_taobao_selfcheck_impl()]] - `calls` [EXTRACTED]
+- [[current_mcp_session_id()]] - `calls` [EXTRACTED]
+- [[get_handoff_id()]] - `calls` [EXTRACTED]
+- [[open_page()_2]] - `calls` [EXTRACTED]
+- [[read()_1]] - `contains` [EXTRACTED]
+- [[read_with_handoff()]] - `calls` [EXTRACTED]
+- [[taobao_card()]] - `calls` [EXTRACTED]
+- [[taobao_connectorserver.py]] - `contains` [EXTRACTED]
+- [[taobao_search()_1]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns_card
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

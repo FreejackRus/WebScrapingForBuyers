@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "detmir_categories"
+community: "detmir_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/detmir_connector/serverpy
 ---
 
 # gt
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[detmir_card()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/detmir_categories
+#graphify/code #graphify/EXTRACTED #community/detmir_connector/serverpy

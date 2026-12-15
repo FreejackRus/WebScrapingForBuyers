@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "json"
+community: "ozon_connector/server.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/json
+  - community/ozon_connector/serverpy
 ---
 
 # fastmcp_server_middleware_error_handling
@@ -24,4 +24,4 @@ tags:
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/json
+#graphify/concept #graphify/EXTRACTED #community/ozon_connector/serverpy

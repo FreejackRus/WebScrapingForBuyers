@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[RELEASE_NOTES_v1.5.1]] - `contains` [EXTRACTED]
-- [[Гейт выпуска_3]] - `contains` [EXTRACTED]
+- [[Гейт выпуска_2]] - `contains` [EXTRACTED]
 - [[Проверка публикации]] - `contains` [EXTRACTED]
 - [[Что вошло в патч_1]] - `contains` [EXTRACTED]
 

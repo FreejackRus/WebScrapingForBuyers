@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/netlab-client.test.ts"
+source_file: "apps/gateway/src/watchlist.test.ts"
 type: "code"
-community: "b2b-distributor-adapter.ts"
-location: "L5"
+community: "watchlist-checker.ts"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/b2b-distributor-adapterts
+  - community/watchlist-checkerts
 ---
 
 # product
 
 ## Connections
-- [[netlab-client.test.ts]] - `contains` [EXTRACTED]
+- [[watchlist.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/b2b-distributor-adapterts
+#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts

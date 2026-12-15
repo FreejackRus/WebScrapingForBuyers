@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_chrome_cdp_snapshot.py"
 type: "code"
-community: "transport/__init__.py"
-location: "L171"
+community: "test_chrome_cdp_snapshot.py"
+location: "L24"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/transport/__init__py
+  - graphify/EXTRACTED
+  - community/test_chrome_cdp_snapshotpy
 ---
 
 # capture()
 
 ## Connections
-- [[test_snapshot_mcp_transmits_image_without_ending_or_extending_handoff()]] - `indirect_call` [INFERRED]
-- [[test_snapshot_rejects_other_session_and_unknown_handle_without_capture()]] - `indirect_call` [INFERRED]
+- [[fixture_28]] - `references` [EXTRACTED]
+- [[test_chrome_cdp_snapshot.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/test_chrome_cdp_snapshotpy

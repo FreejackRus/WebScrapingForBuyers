@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_coverage_floor.py"
 type: "rationale"
-community: "check_coverage_floor.py"
+community: "pathlib"
 location: "L62"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/check_coverage_floorpy
+  - community/pathlib
 ---
 
 # Run the offline suite with coverage and read the TOTAL percentage.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_measured_coverage()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/check_coverage_floorpy
+#graphify/rationale #graphify/EXTRACTED #community/pathlib

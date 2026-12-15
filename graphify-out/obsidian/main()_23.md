@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/check_no_print.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/__main__.py"
 type: "code"
-community: "check_no_print.py"
-location: "L83"
+community: "cian_connector/__main__.py"
+location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/check_no_printpy
+  - community/cian_connector/__main__py
 ---
 
 # main()
 
 ## Connections
-- [[check_file()]] - `calls` [EXTRACTED]
-- [[check_no_print.py]] - `contains` [EXTRACTED]
-- [[collect_default_paths()]] - `calls` [EXTRACTED]
+- [[Run the server on the transport selected by the environment (stdio default)._3]] - `rationale_for` [EXTRACTED]
+- [[cian_connector__main__.py]] - `contains` [EXTRACTED]
+- [[run_server()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/check_no_printpy
+#graphify/code #graphify/EXTRACTED #community/cian_connector/__main__py

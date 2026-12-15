@@ -12,7 +12,7 @@ tags:
 # toWbOffer()
 
 ## Connections
-- [[dot-search()_7]] - `calls` [EXTRACTED]
+- [[dot-search()_6]] - `calls` [EXTRACTED]
 - [[assessMarketplaceOfferRelevance()]] - `calls` [EXTRACTED]
 - [[http-marketplace-adapter.test.ts]] - `imports` [EXTRACTED]
 - [[http-marketplace-adapter.ts]] - `contains` [EXTRACTED]

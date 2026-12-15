@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "code"
 community: "_RawCdpPage"
-location: "L687"
+location: "L689"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-_send()]] - `calls` [EXTRACTED]
-- [[Any_22]] - `references` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
 - [[_RawCdpPage]] - `method` [EXTRACTED]
 - [[_evaluate_expression()]] - `calls` [EXTRACTED]
 

@@ -12,7 +12,7 @@ tags:
 # NotFoundError
 
 ## Connections
-- [[dot-__init__()_31]] - `method` [EXTRACTED]
+- [[dot-__init__()_30]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[_fetch_html()]] - `uses` [INFERRED]
 - [[_graphql_card()]] - `uses` [INFERRED]

@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "ozon_connector/server.py"
+community: "Ozon Connector"
 location: "L35"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/Ozon_Connector
 ---
 
 # Workflow
 
 ## Connections
-- [[Ozon Connector]] - `contains` [EXTRACTED]
+- [[Ozon Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/document #graphify/EXTRACTED #community/Ozon_Connector

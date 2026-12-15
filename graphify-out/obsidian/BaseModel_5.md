@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "json"
+community: "marketplace_sources"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/marketplace_sources
 ---
 
 # BaseModel
 
 ## Connections
-- [[CitilinkCardResponse]] - `inherits` [EXTRACTED]
-- [[CitilinkSearchItemOut]] - `inherits` [EXTRACTED]
-- [[CitilinkSearchResponse]] - `inherits` [EXTRACTED]
+- [[MarketplaceSourcesResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/marketplace_sources

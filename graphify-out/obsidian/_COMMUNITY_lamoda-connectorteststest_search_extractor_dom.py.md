@@ -42,7 +42,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_domtest.py]]
-- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_shape_reference.py]]
+- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_search_extractor_live_dom.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
 

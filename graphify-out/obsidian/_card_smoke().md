@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/server.py"
 type: "code"
-community: "_avito_selfcheck_impl"
+community: "avito_connector/server.py"
 location: "L891"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_avito_selfcheck_impl
+  - community/avito_connector/serverpy
 ---
 
 # _card_smoke()
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_avito_selfcheck_impl()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_avito_selfcheck_impl
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

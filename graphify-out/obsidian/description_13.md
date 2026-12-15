@@ -1,17 +1,17 @@
 ---
-source_file: "scripts/office-agent/package.json"
+source_file: ""
 type: "code"
-community: "office-agent/package.json"
-location: "L5"
+community: "lamoda_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/office-agent/packagejson
+  - community/lamoda_connector/serverpy
 ---
 
 # description
 
 ## Connections
-- [[office-agentpackage.json]] - `contains` [EXTRACTED]
+- [[lamoda_card()]] - `references` [EXTRACTED]
+- [[lamoda_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/office-agent/packagejson
+#graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy

@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/aliexpress-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L84"
+community: "marketplace_sources"
+location: "L60"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/marketplace_sources
 ---
 
 # DSH activation
 
 ## Connections
-- [[AliExpress connector_1]] - `contains` [EXTRACTED]
+- [[Ozon Connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/marketplace_sources

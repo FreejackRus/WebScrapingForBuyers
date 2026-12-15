@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/src/search-history.test.ts"
+source_file: "apps/search/src/domain/offer-assessment.test.ts"
 type: "code"
-community: "watchlist-checker.ts"
-location: "L10"
+community: "packages_contracts_dist_index"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/packages_contracts_dist_index
 ---
 
 # product()
 
 ## Connections
-- [[search-history.test.ts]] - `contains` [EXTRACTED]
+- [[offer-assessment.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

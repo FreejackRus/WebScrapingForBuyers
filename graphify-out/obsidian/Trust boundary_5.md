@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/yandex-connector/SKILL.md"
 type: "document"
-community: "detmir_categories"
-location: "L90"
+community: "Yandex Market Connector"
+location: "L102"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/Yandex_Market_Connector
 ---
 
 # Trust boundary
 
 ## Connections
-- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
+- [[Yandex Market Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/Yandex_Market_Connector

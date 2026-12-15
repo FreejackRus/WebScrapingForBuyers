@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-__enter__()]] - `method` [EXTRACTED]
 - [[dot-__exit__()]] - `method` [EXTRACTED]
-- [[dot-__init__()_23]] - `method` [EXTRACTED]
+- [[dot-__init__()_22]] - `method` [EXTRACTED]
 - [[dot-_close_pipe()]] - `method` [EXTRACTED]
 - [[dot-_failure()]] - `method` [EXTRACTED]
 - [[dot-_put_line()]] - `method` [EXTRACTED]
@@ -35,7 +35,7 @@ tags:
 - [[mcp_startup.py]] - `imports` [EXTRACTED]
 - [[mcp_wire.py]] - `imports` [EXTRACTED]
 - [[measure()]] - `calls` [EXTRACTED]
-- [[probe()_2]] - `calls` [EXTRACTED]
+- [[probe()_1]] - `calls` [EXTRACTED]
 - [[replace_command()]] - `calls` [EXTRACTED]
 - [[stdio_probe.py]] - `contains` [EXTRACTED]
 - [[test_cleanup_stops_wrapper_and_its_child()]] - `uses` [INFERRED]

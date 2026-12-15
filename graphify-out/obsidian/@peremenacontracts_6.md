@@ -1,10 +1,10 @@
 ---
 source_file: "apps/identity/package.json"
-type: "concept"
+type: "code"
 community: "identity/package.json"
 location: "L15"
 tags:
-  - graphify/concept
+  - graphify/code
   - graphify/EXTRACTED
   - community/identity/packagejson
 ---
@@ -12,6 +12,6 @@ tags:
 # @peremena/contracts
 
 ## Connections
-- [[identitypackage.json]] - `imports` [EXTRACTED]
+- [[dependencies_3]] - `contains` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/identity/packagejson
+#graphify/code #graphify/EXTRACTED #community/identity/packagejson

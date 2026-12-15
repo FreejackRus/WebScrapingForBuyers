@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/origin-intent.test.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "offer-assessment.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offer-assessmentts
 ---
 
 # origin-intent.test.ts
@@ -15,11 +15,11 @@ tags:
 - [[consumable-parts.ts]] - `imports_from` [EXTRACTED]
 - [[isUnrequestedConsumablePart()]] - `imports` [EXTRACTED]
 - [[matchesOriginIntent()]] - `imports` [EXTRACTED]
-- [[offer()_7]] - `contains` [EXTRACTED]
+- [[offer()]] - `contains` [EXTRACTED]
 - [[offerOrigin]] - `imports` [EXTRACTED]
 - [[origin-intent.ts]] - `imports_from` [EXTRACTED]
 - [[originIntent]] - `imports` [EXTRACTED]
 - [[pantum]] - `contains` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

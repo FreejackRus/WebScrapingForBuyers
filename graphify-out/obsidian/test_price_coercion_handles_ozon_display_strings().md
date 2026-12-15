@@ -14,6 +14,6 @@ tags:
 ## Connections
 - [[Ozon reports prices as text; MarketOffer.price_rub is a float. Passing the raw…]] - `rationale_for` [EXTRACTED]
 - [[compare-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[parametrize_12]] - `references` [EXTRACTED]
+- [[parametrize_8]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/compare-connector/tests/test_serverpy

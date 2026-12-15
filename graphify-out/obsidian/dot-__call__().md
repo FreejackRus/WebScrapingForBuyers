@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_cdp_budget.py"
 type: "code"
-community: "run_server"
-location: "L124"
+community: "Clock"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/Clock
 ---
 
 # .__call__()
 
 ## Connections
-- [[BearerAuthMiddleware]] - `method` [EXTRACTED]
+- [[Clock]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/Clock

@@ -1,17 +1,17 @@
 ---
-source_file: ""
+source_file: "scripts/office-agent/package.json"
 type: "code"
-community: "dns_card"
+community: "office-agent/package.json"
+location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/office-agent/packagejson
 ---
 
 # description
 
 ## Connections
-- [[dns_card()]] - `references` [EXTRACTED]
-- [[dns_search()]] - `references` [EXTRACTED]
+- [[office-agentpackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns_card
+#graphify/code #graphify/EXTRACTED #community/office-agent/packagejson

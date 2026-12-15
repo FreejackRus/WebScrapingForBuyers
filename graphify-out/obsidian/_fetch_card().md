@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
 type: "code"
-community: "_fetch_search"
+community: "cian_connector/server.py"
 location: "L286"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fetch_search
+  - community/cian_connector/serverpy
 ---
 
 # _fetch_card()
@@ -17,8 +17,8 @@ tags:
 - [[_cdp_page_config()]] - `calls` [EXTRACTED]
 - [[_cian_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[_looks_like_json()_1]] - `calls` [EXTRACTED]
-- [[_polite_wait()_5]] - `calls` [EXTRACTED]
+- [[_polite_wait()_8]] - `calls` [EXTRACTED]
 - [[cian_card()]] - `calls` [EXTRACTED]
 - [[cian_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fetch_search
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "ru-marketplace-mcp"
+community: "marketplace_sources"
 location: "L144"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/ru-marketplace-mcp
+  - community/marketplace_sources
 ---
 
 # Только нужные площадки: `MARKETPLACE_SOURCES`
@@ -21,4 +21,4 @@ tags:
 - [[taobao()]] - `references` [INFERRED]
 - [[Подключение к MCP-клиенту]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/ru-marketplace-mcp
+#graphify/document #graphify/INFERRED #community/marketplace_sources

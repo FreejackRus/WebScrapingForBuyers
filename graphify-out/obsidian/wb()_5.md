@@ -2,7 +2,7 @@
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
 type: "code"
 community: "offer"
-location: "L254"
+location: "L1116"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,7 @@ tags:
 # wb()
 
 ## Connections
-- [[offer()_5]] - `calls` [EXTRACTED]
-- [[test_challenge_keeps_partial_results_and_recovers_only_failed_source()]] - `contains` [EXTRACTED]
+- [[offer()_4]] - `calls` [EXTRACTED]
+- [[test_comparable_candidate_is_none_when_everything_is_suspicious()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offer

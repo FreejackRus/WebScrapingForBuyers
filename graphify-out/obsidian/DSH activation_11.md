@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/wb-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/avito-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L152"
+community: "marketplace_sources"
+location: "L62"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/marketplace_sources
 ---
 
 # DSH activation
 
 ## Connections
-- [[Wildberries Connector]] - `contains` [EXTRACTED]
+- [[Avito Connector_1]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/marketplace_sources

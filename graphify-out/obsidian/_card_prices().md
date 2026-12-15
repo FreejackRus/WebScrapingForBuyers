@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[(price, old_price) from the sticky-offer module, symmetric with tiles. The…]] - `rationale_for` [EXTRACTED]
-- [[Any_4]] - `references` [EXTRACTED]
+- [[Any_3]] - `references` [EXTRACTED]
 - [[_aliexpress_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[_scored_prices()]] - `calls` [EXTRACTED]
 - [[aliexpress_card()]] - `calls` [EXTRACTED]

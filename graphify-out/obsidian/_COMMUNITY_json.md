@@ -1,159 +1,145 @@
 ---
 type: community
 cohesion: 0.03
-members: 144
+members: 130
 ---
 
 # json
 
 **Cohesion:** 0.03 - loosely connected
-**Members:** 144 nodes
+**Members:** 130 nodes
 
 ## Members
-- [[A level of the Detsky Mir catalog tree.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[A page of products from a category listing or a text search.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[Adapt ``wb_search`` results. Fields are read as typed attributes on…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
-- [[AliSelfcheckCheckOut]] - code - mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/src/aliexpress_connector/models_output.py
+- [[A real MCP client can recover a source on the same owned browser page.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
 - [[Anonymous HTTP tier polite, bounded, retry-aware reads of public endpoints.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/http_tier.py
-- [[Any_16]] - code
-- [[Any_17]] - code
-- [[BaseModel_5]] - code
-- [[BaseModel_6]] - code
-- [[BaseModel_7]] - code
-- [[BaseModel_8]] - code
-- [[Citilink MCP connector. Citilink sits behind Qrator's JavaScript proof-of-work…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[CitilinkCardResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[CitilinkSearchItemOut]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[CitilinkSearchResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[CitilinkSelfcheckCheckOut]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[CitilinkSelfcheckResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
+- [[Any_30]] - code
+- [[BaseModel_16]] - code
 - [[Compare a product across Russian marketplaces and Taobao side by side. uv run…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/compare_with_china.py
 - [[Compare a product's price across every available marketplace. uv run python…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/price_check.py
 - [[Cross-marketplace price comparison. The other connectors each answer what does…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
-- [[DNS carries the shared envelope unchanged.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
 - [[DNS carries the shared envelope unchanged._1]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[DNS-Shop MCP connector. DNS sits behind Qrator's JavaScript proof-of-work…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
-- [[DetmirCardResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[DetmirCategoriesResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[DetmirCategory]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[DetmirListResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[DetmirProduct]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[DetmirSelfcheckResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[Detsky Mir MCP connector. The easiest of the Russian marketplaces to read…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py
 - [[DnsCardResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[DnsSearchItemOut]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[DnsSearchResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[DnsSelfcheckCheckOut]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[DnsSelfcheckResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[End-to-end stdio MCP check through the published OCI package. The local e2e…]] - rationale - mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py
-- [[Find out who actually sells a Wildberries product. uv run python…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py
+- [[Entry point for the unified marketplace MCP server. Exposed as the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py
+- [[Fetch one DNS-Shop product card.  Return Format DnsCardResponse {status,…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[Field_13]] - code
 - [[In-process TTL cache for idempotent upstream reads. Marketplace catalog data is…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/cache.py
-- [[Keep only a real https photo URL; placeholders are data URIs.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[LamodaSelfcheckCheckOut]] - code - mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/models_output.py
-- [[Map one extracted tile onto the wire shape, parsing prices in Python. Accepts…_1]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
-- [[Map one extracted tile onto the wire shape, parsing prices in Python. Tolerates…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[MegamarketSelfcheckCheckOut]] - code - mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/models_output.py
-- [[MetaOut_7]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[MetaOut_8]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
-- [[MetaOut_9]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[MetaOutBase]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
+- [[JavaScript regex for the sibling-text check what remains next to the digits is…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
+- [[Map one extracted tile onto the wire shape, parsing prices in Python. Accepts…_2]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[MetaOut_11]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[Middle-sized DSH profile comparison plus one deliberate card inspector. The…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/decision_server.py
-- [[One Detsky Mir product, flattened from the API's nested payload.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[One buyer review, as server-rendered on a product page.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[One node of the Detsky Mir catalog tree.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[One sub-check verdict inside a selfcheck response. ``extra=allow`` preserves…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
+- [[Open ``url`` in the operator's Chrome, let Qrator pass, extract. The first…_1]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
 - [[Operator CLI for the marketplace connectors. Two commands cover the two moments…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[Operator-chosen subset of marketplace sources. Every advertised tool costs its…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/source_selection.py
-- [[Per-response provenance which tool answered, and can you trust it.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
-- [[Pydantic output models for the Citilink MCP connector.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
+- [[Pull the product id out of a dns-shop.ru product URL or a bare id. Host-checked…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
 - [[Pydantic output models for the DNS-Shop MCP connector.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
-- [[Reference shape signatures for the Citilink extractors. Generated from the…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/shape_reference.py
+- [[Reference shape signature for the Avito jsitems search payload. Measured on…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/shape_reference.py
 - [[Reference shape signatures for the DNS extractors. Generated from the captured…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/shape_reference.py
+- [[Render one sub-check as state plus the reason it reached that state.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[Request pacing and refusal backoff, shared by every connector. Each connector…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/pacing.py
-- [[Response envelopes every connector shares. Two contracts live here, and both…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
-- [[Search Avito classifieds and show one seller's reputation. uv run python…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/avito_search.py
-- [[SelfCheckEntryBase]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
-- [[SelfCheckResponseBase]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
-- [[Shared shape of every ``_selfcheck()`` tool response. Subclasses narrow…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
-- [[Show what a Yandex Market star rating is actually made of. uv run python…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/rating_breakdown.py
+- [[Run every connector's selfcheck and summarise what works from here. uv run…]] - rationale - mcp-servers/ru-marketplace-mcp/examples/health_check.py
+- [[Run every selfcheck and print a per-source health table. ``--status-file PATH``…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[Run one connector's selfcheck, returning (name, status, detail).]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[Run the server, or the installdoctor CLI when a subcommand is given.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py
+- [[Search DNS-Shop, rendered in the operator's Chrome.  Return Format…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[Shared JavaScript for the CDP text-scraping tiers, plus its Python side. Four…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[Small stdlib-only JSON-RPC transport for bounded command-line probes.]] - rationale - mcp-servers/ru-marketplace-mcp/scripts/stdio_probe.py
+- [[Space this source's requests out, and back off if it refused us. Reads…_8]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[Structural drift canary for DNS-Shop (tri-state). Renders one live search page…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[Sub-checks arrive as dicts from some connectors and models from others.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[The _PRICE_GLYPHS as a JavaScript regex literal, escaped like the decoys.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[Transport selection shared by all connector entry points. Every connector is…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py
-- [[Typed responses for the Detsky Mir connector. Every field is described because…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[Typed responses for the Yandex Market connector. Prices carry two fields on…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
 - [[Unified marketplace MCP server. One config entry instead of twelve. This server…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/server.py
-- [[WB sub-check entry adds the baseline-comparison fields WB reports.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
-- [[WbSelfCheckEntry]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/models_output.py
 - [[When a retained page's JPEG may go on the wire. A snapshot of a marketplace…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/vision_policy.py
 - [[Wire-frugal output schemas for stdio MCP servers. FastMCP publishes the full…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/output_schema.py
-- [[Yandex Market MCP connector. Yandex Market exposes no usable JSON API —…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/server.py
-- [[Yandex reports which extraction path produced the payload. The SSR widget state…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[YandexReview]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[YandexSelfcheckEntry]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[YandexSelfcheckResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[_citilink_selfcheck_impl()]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[_https_image_url()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[_is_qrator_wall()]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
+- [[_attr()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[_cdp_render()_2]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[_check_detail()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[_dns_selfcheck_impl()]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[_extract_product_id()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[_glyph_remainder_literal()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[_is_qrator_wall()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
-- [[_search_item_from_tile()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[_search_item_from_tile()_2]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
-- [[_search_wildberries()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
-- [[_wb_product_url()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
+- [[_polite_wait()_9]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[_price_glyph_literal()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
+- [[_run_one_selfcheck()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[_search_item_from_tile()_3]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
 - [[asyncio]] - code
-- [[avito_search.py]] - code - mcp-servers/ru-marketplace-mcp/examples/avito_search.py
+- [[avito_connectorshape_reference.py]] - code - mcp-servers/ru-marketplace-mcp/packages/avito-connector/src/avito_connector/shape_reference.py
+- [[base64]] - concept
 - [[cache.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/cache.py
-- [[citilink_connectormodels_output.py]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/models_output.py
-- [[citilink_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py
-- [[citilink_connectorshape_reference.py]] - code - mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/shape_reference.py
+- [[capture()_19]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[capture()_20]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
 - [[cli.py]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[cmd_doctor()]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
 - [[collections_1]] - concept
 - [[collections_abc]] - concept
+- [[compare-connectorteststest_browser_handoff.py]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
 - [[compare_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
 - [[compare_with_china.py]] - code - mcp-servers/ru-marketplace-mcp/examples/compare_with_china.py
 - [[dataclasses]] - concept
-- [[datetime]] - concept
 - [[decision_server.py]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/decision_server.py
-- [[detmir_connectormodels_output.py]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/models_output.py
-- [[detmir_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/detmir-connector/src/detmir_connector/server.py
+- [[description_16]] - code
+- [[dns_card()]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
 - [[dns_connectormodels_output.py]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/models_output.py
 - [[dns_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
 - [[dns_connectorshape_reference.py]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/shape_reference.py
+- [[dns_search()]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[dns_selfcheck()]] - code - mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py
+- [[dom.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/dom.py
 - [[e2e_stdio_check_docker.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py
 - [[fastmcp_3]] - concept
+- [[fastmcp_exceptions]] - concept
 - [[fastmcp_server_dependencies]] - concept
 - [[fastmcp_server_middleware]] - concept
-- [[fastmcp_server_middleware_error_handling]] - concept
 - [[fastmcp_tools]] - concept
+- [[health_check.py]] - code - mcp-servers/ru-marketplace-mcp/examples/health_check.py
 - [[http_tier.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/http_tier.py
-- [[httpx]] - concept
 - [[json_1]] - concept
 - [[logging.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/logging.py
+- [[main()_34]] - code - mcp-servers/ru-marketplace-mcp/examples/health_check.py
+- [[main()_35]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py
+- [[main()_36]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py
+- [[marketplace_connector__main__.py]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/__main__.py
 - [[marketplace_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/server.py
+- [[max_length_12]] - code
 - [[mcp_types]] - concept
-- [[models.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/models.py
+- [[min_length_12]] - code
 - [[os]] - concept
 - [[output_schema.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/output_schema.py
 - [[pacing.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/pacing.py
+- [[parametrize_38]] - code
 - [[price_check.py]] - code - mcp-servers/ru-marketplace-mcp/examples/price_check.py
-- [[pydantic]] - concept
 - [[queue_1]] - concept
 - [[random]] - concept
-- [[rating_breakdown.py]] - code - mcp-servers/ru-marketplace-mcp/examples/rating_breakdown.py
 - [[re]] - concept
 - [[redact.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/redact.py
+- [[run_one()]] - code - mcp-servers/ru-marketplace-mcp/examples/health_check.py
 - [[runtime.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py
-- [[seller_lookup.py]] - code - mcp-servers/ru-marketplace-mcp/examples/seller_lookup.py
-- [[signal]] - concept
 - [[source_selection.py]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/source_selection.py
 - [[stdio_probe.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/stdio_probe.py
 - [[subprocess]] - concept
 - [[sys]] - concept
+- [[test_compare_import_does_not_require_browser_extra()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_compare_mcp_retains_source_session_and_resumes_without_navigation()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_distinct_mcp_sessions_do_not_share_challenge_tabs()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_mcp_shutdown_closes_pending_handoff()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_snapshot_mcp_transmits_image_without_ending_or_extending_handoff()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_snapshot_rejects_other_session_and_unknown_handle_without_capture()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
+- [[test_taobao_tools_resume_the_retained_page()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py
 - [[time_1]] - concept
+- [[tool_14]] - code
 - [[typing]] - concept
-- [[urllib_parse]] - concept
 - [[uuid]] - concept
 - [[vision_policy.py]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/vision_policy.py
-- [[yandex_connectormodels_output.py]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/models_output.py
-- [[yandex_connectorserver.py]] - code - mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/server.py
+- [[Добавлено_19]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Документация]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Исправлено_18]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Что нашла независимая перепроверка перед выпуском]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -163,124 +149,153 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 32 edges to [[_COMMUNITY_functools]]
-- 26 edges to [[_COMMUNITY_ozon_connectorserver.py]]
-- 26 edges to [[_COMMUNITY_transport__init__.py]]
-- 25 edges to [[_COMMUNITY_wb_connectorserver.py]]
-- 24 edges to [[_COMMUNITY_run_server]]
-- 24 edges to [[_COMMUNITY_detmir_categories]]
-- 23 edges to [[_COMMUNITY_lamoda_connectorserver.py]]
-- 21 edges to [[_COMMUNITY_aliexpress_connectorserver.py]]
-- 21 edges to [[_COMMUNITY_megamarket_connectorserver.py]]
-- 20 edges to [[_COMMUNITY_avito_connectorserver.py]]
-- 19 edges to [[_COMMUNITY_cian_connectorserver.py]]
+- 26 edges to [[_COMMUNITY_wb_connectorserver.py]]
+- 24 edges to [[_COMMUNITY_pydantic]]
+- 21 edges to [[_COMMUNITY_chrome_cdp.py]]
+- 21 edges to [[_COMMUNITY_log_event]]
+- 20 edges to [[_COMMUNITY_ozon_connectorserver.py]]
 - 19 edges to [[_COMMUNITY_TransportDownError]]
-- 18 edges to [[_COMMUNITY_taobao_connectorserver.py]]
-- 15 edges to [[_COMMUNITY_test_card_verification_records.py]]
-- 14 edges to [[_COMMUNITY_chrome_cdp.py]]
-- 13 edges to [[_COMMUNITY_dns_card]]
-- 13 edges to [[_COMMUNITY_yandex_card]]
+- 16 edges to [[_COMMUNITY_transport__init__.py]]
+- 15 edges to [[_COMMUNITY_avito_connectorserver.py]]
+- 15 edges to [[_COMMUNITY_taobao_connectorserver.py]]
+- 14 edges to [[_COMMUNITY_pathlib]]
+- 13 edges to [[_COMMUNITY_lamoda_connectorserver.py]]
 - 12 edges to [[_COMMUNITY_MarketOffer]]
-- 12 edges to [[_COMMUNITY_citilink_card]]
-- 11 edges to [[_COMMUNITY_browser_handoff.py]]
-- 10 edges to [[_COMMUNITY_pathlib]]
-- 9 edges to [[_COMMUNITY_test_dsh_bundle.py]]
-- 8 edges to [[_COMMUNITY_ProductIdentity]]
+- 12 edges to [[_COMMUNITY_detmir_connectorserver.py]]
+- 12 edges to [[_COMMUNITY_aliexpress_connectorserver.py]]
+- 12 edges to [[_COMMUNITY_citilink_connectorserver.py]]
+- 12 edges to [[_COMMUNITY_cian_connectorserver.py]]
+- 10 edges to [[_COMMUNITY_test_dsh_bundle.py]]
+- 10 edges to [[_COMMUNITY_compare_prices]]
+- 8 edges to [[_COMMUNITY_StdioProbe]]
+- 8 edges to [[_COMMUNITY_browser_handoff.py]]
 - 8 edges to [[_COMMUNITY_mcp_wire.py]]
-- 7 edges to [[_COMMUNITY_YandexProduct]]
-- 7 edges to [[_COMMUNITY_resolve_image_delivery]]
-- 7 edges to [[_COMMUNITY_compare_prices]]
-- 7 edges to [[_COMMUNITY_test_helpers.py]]
-- 6 edges to [[_COMMUNITY_test_http_tier.py]]
-- 6 edges to [[_COMMUNITY_test_source_selection.py]]
-- 6 edges to [[_COMMUNITY_cmd_doctor]]
+- 7 edges to [[_COMMUNITY_test_source_selection.py]]
+- 7 edges to [[_COMMUNITY_ProductIdentity]]
 - 6 edges to [[_COMMUNITY_test_stdio_probe.py]]
-- 6 edges to [[_COMMUNITY_test_output_schema.py]]
-- 6 edges to [[_COMMUNITY_ozon-connectorteststest_server.py]]
-- 6 edges to [[_COMMUNITY_resilience.py]]
-- 5 edges to [[_COMMUNITY_StdioProbe]]
-- 5 edges to [[_COMMUNITY_compare_connectormodels_output.py]]
-- 5 edges to [[_COMMUNITY_ssr.py]]
-- 4 edges to [[_COMMUNITY_test_cli.py]]
-- 4 edges to [[_COMMUNITY_compare_verify_offer]]
+- 6 edges to [[_COMMUNITY_resolve_image_delivery]]
+- 6 edges to [[_COMMUNITY_types]]
+- 5 edges to [[_COMMUNITY_test_http_tier.py]]
+- 5 edges to [[_COMMUNITY_domtest.py]]
+- 5 edges to [[_COMMUNITY_resolve_transport]]
+- 5 edges to [[_COMMUNITY_run_server]]
+- 5 edges to [[_COMMUNITY_test_output_schema.py]]
+- 5 edges to [[_COMMUNITY_ozon-connectorteststest_server.py]]
+- 5 edges to [[_COMMUNITY_firewall_pow.py]]
+- 5 edges to [[_COMMUNITY_test_helpers.py]]
+- 4 edges to [[_COMMUNITY_marketplace_sources]]
+- 4 edges to [[_COMMUNITY_compare_connectormodels_output.py]]
 - 4 edges to [[_COMMUNITY_Fixed]]
 - 4 edges to [[_COMMUNITY_test_redact.py]]
-- 4 edges to [[_COMMUNITY_domtest.py]]
-- 4 edges to [[_COMMUNITY_dom.py]]
+- 4 edges to [[_COMMUNITY_prices_from_tile]]
+- 4 edges to [[_COMMUNITY_resilience.py]]
+- 4 edges to [[_COMMUNITY_ssr.py]]
+- 4 edges to [[_COMMUNITY_test_check_provenance_gate.py]]
 - 4 edges to [[_COMMUNITY_process.py]]
-- 3 edges to [[_COMMUNITY_citilink_selfcheck]]
-- 3 edges to [[_COMMUNITY_taobao_connectormodels_output.py]]
 - 3 edges to [[_COMMUNITY_TTLCache]]
-- 3 edges to [[_COMMUNITY_get_text_budgeted]]
-- 3 edges to [[_COMMUNITY_log_event]]
-- 3 edges to [[_COMMUNITY_prices_from_tile]]
-- 3 edges to [[_COMMUNITY_raise_tool_error]]
-- 3 edges to [[_COMMUNITY__relevance_warnings]]
-- 3 edges to [[_COMMUNITY_firewall_pow.py]]
-- 3 edges to [[_COMMUNITY_backup-state.py]]
-- 3 edges to [[_COMMUNITY_diagnose_drift.py]]
+- 3 edges to [[_COMMUNITY_functools]]
+- 3 edges to [[_COMMUNITY_Fixed_1]]
+- 3 edges to [[_COMMUNITY_test_card_verification_records.py]]
 - 3 edges to [[_COMMUNITY_compare-connectorteststest_server.py]]
+- 3 edges to [[_COMMUNITY_test_handoff_liveness_consistency.py]]
 - 3 edges to [[_COMMUNITY_check_versions.py]]
-- 3 edges to [[_COMMUNITY_test_model_routing_eval_verdict.py]]
-- 3 edges to [[_COMMUNITY_test_public_contract_snapshot.py]]
 - 3 edges to [[_COMMUNITY_e2e_stdio_check.py]]
-- 3 edges to [[_COMMUNITY_mcp_startup.py]]
-- 3 edges to [[_COMMUNITY_check_coverage_floor.py]]
+- 3 edges to [[_COMMUNITY_backup-state.py]]
+- 3 edges to [[_COMMUNITY_test_cli.py]]
+- 3 edges to [[_COMMUNITY_test_chrome_cdp_snapshot.py]]
 - 3 edges to [[_COMMUNITY_model_routing_eval.py]]
-- 2 edges to [[_COMMUNITY_taobao_card]]
-- 2 edges to [[_COMMUNITY__avito_selfcheck_impl]]
-- 2 edges to [[_COMMUNITY_dns_selfcheck]]
-- 2 edges to [[_COMMUNITY_test_search_parser_live.py]]
+- 3 edges to [[_COMMUNITY_test_public_contract_snapshot.py]]
+- 2 edges to [[_COMMUNITY_get_text_budgeted]]
+- 2 edges to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
+- 2 edges to [[_COMMUNITY_DNS-Shop Connector]]
+- 2 edges to [[_COMMUNITY_DNS-Shop Connector_1]]
+- 2 edges to [[_COMMUNITY_taobao-connectorteststest_server.py]]
+- 2 edges to [[_COMMUNITY_test_search_login_wall_live_dom.py]]
+- 2 edges to [[_COMMUNITY_cian-connectorteststest_server.py]]
 - 2 edges to [[_COMMUNITY_test_model_routing_eval.py]]
+- 2 edges to [[_COMMUNITY_avito-connectorteststest_server.py]]
+- 2 edges to [[_COMMUNITY_test_card_extractor_live_dom.py]]
 - 2 edges to [[_COMMUNITY_cdp-proxy.py]]
-- 2 edges to [[_COMMUNITY_wb-connectorteststest_parser_live.py]]
+- 2 edges to [[_COMMUNITY_wb_connectorsettings.py]]
+- 2 edges to [[_COMMUNITY_citilink-connectorteststest_card_extractor_dom.py]]
+- 2 edges to [[_COMMUNITY__win_job_runner.py]]
+- 2 edges to [[_COMMUNITY_test_search_offer_integrity.py]]
+- 2 edges to [[_COMMUNITY_test_cdp_transport.py]]
+- 2 edges to [[_COMMUNITY_test_review_regressions.py]]
 - 2 edges to [[_COMMUNITY_marketplace_connector__init__.py]]
 - 2 edges to [[_COMMUNITY_test_storefront_search.py]]
-- 2 edges to [[_COMMUNITY_main]]
-- 2 edges to [[_COMMUNITY_test_chrome_cdp_snapshot.py]]
-- 2 edges to [[_COMMUNITY__win_job_runner.py]]
+- 2 edges to [[_COMMUNITY_yandex_connectorsettings.py]]
+- 2 edges to [[_COMMUNITY_megamarket-connectorteststest_server.py]]
 - 2 edges to [[_COMMUNITY_detmir-connectorteststest_server.py]]
+- 2 edges to [[_COMMUNITY_lamoda-connectorteststest_server.py]]
+- 2 edges to [[_COMMUNITY_yandex-connectorteststest_server.py]]
 - 1 edge to [[_COMMUNITY_CacheStats]]
-- 1 edge to [[_COMMUNITY_MarketplaceSourcesResponse]]
+- 1 edge to [[_COMMUNITY_ImageDelivery]]
+- 1 edge to [[_COMMUNITY_TransportConfig]]
+- 1 edge to [[_COMMUNITY_BearerAuthMiddleware]]
 - 1 edge to [[_COMMUNITY_Pacer]]
+- 1 edge to [[_COMMUNITY_coerce_price]]
 - 1 edge to [[_COMMUNITY_2.2.0 — 2026-09-11]]
+- 1 edge to [[_COMMUNITY_success]]
+- 1 edge to [[_COMMUNITY_test_resilience.py]]
 - 1 edge to [[_COMMUNITY_decision_inspect]]
-- 1 edge to [[_COMMUNITY_Аудит ru-marketplace-mcp v1.2.0 — независимая перепроверка]]
+- 1 edge to [[_COMMUNITY_taobao]]
+- 1 edge to [[_COMMUNITY_Как получить доступ]]
+- 1 edge to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
+- 1 edge to [[_COMMUNITY_Anti-bot reality, source by source]]
 - 1 edge to [[_COMMUNITY_test_dependency_parity.py]]
-- 1 edge to [[_COMMUNITY_taobao-connectorteststest_server.py]]
-- 1 edge to [[_COMMUNITY_test_search_login_wall_live_dom.py]]
-- 1 edge to [[_COMMUNITY_cian-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_test_search_parser_live.py]]
+- 1 edge to [[_COMMUNITY_citilink-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_dns-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_wb_connectormodels_output.py]]
 - 1 edge to [[_COMMUNITY_test_cdp_budget.py]]
-- 1 edge to [[_COMMUNITY_avito-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_shape_reference.py]]
+- 1 edge to [[_COMMUNITY_zone_snippets]]
 - 1 edge to [[_COMMUNITY_megamarket-connectorteststest_parser_live.py]]
 - 1 edge to [[_COMMUNITY_test_chrome_cdp_stealth.py]]
-- 1 edge to [[_COMMUNITY_zone_snippets]]
+- 1 edge to [[_COMMUNITY_ozon_connectormodels_output.py]]
 - 1 edge to [[_COMMUNITY_check_no_print.py]]
+- 1 edge to [[_COMMUNITY_taobao-connectorteststest_card_extractor_dom.py]]
+- 1 edge to [[_COMMUNITY_wb-connectorteststest_parser_live.py]]
 - 1 edge to [[_COMMUNITY_test_main.py]]
 - 1 edge to [[_COMMUNITY_test_runtime.py]]
 - 1 edge to [[_COMMUNITY_test_live_payload_contract.py]]
-- 1 edge to [[_COMMUNITY_marketplace-connectorteststest_server.py]]
-- 1 edge to [[_COMMUNITY_mcp-coreteststest_browser_handoff.py]]
-- 1 edge to [[_COMMUNITY_test_handoff_reporting.py]]
-- 1 edge to [[_COMMUNITY_test_pacing.py]]
+- 1 edge to [[_COMMUNITY_test_source_warnings.py]]
+- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_search_extractor_live_dom.py]]
+- 1 edge to [[_COMMUNITY_avito_connectorsettings.py]]
 - 1 edge to [[_COMMUNITY_test_distribution_contract.py]]
+- 1 edge to [[_COMMUNITY_detmir_connectorsettings.py]]
+- 1 edge to [[_COMMUNITY_ozon_connectorsettings.py]]
+- 1 edge to [[_COMMUNITY_marketplace-connectorteststest_server.py]]
 - 1 edge to [[_COMMUNITY_detmir-connectorteststest_parser_live.py]]
-- 1 edge to [[_COMMUNITY_test_cdp_transport.py]]
-- 1 edge to [[_COMMUNITY_cian_connectorsettings.py]]
-- 1 edge to [[_COMMUNITY_megamarket-connectorteststest_server.py]]
-- 1 edge to [[_COMMUNITY_taobao_connectorsettings.py]]
-- 1 edge to [[_COMMUNITY_cian-connectorteststest_shape_reference.py]]
+- 1 edge to [[_COMMUNITY_lamoda_connectorsettings.py]]
+- 1 edge to [[_COMMUNITY_aliexpress-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_compare_connector__main__.py]]
 - 1 edge to [[_COMMUNITY_test_resilience_properties.py]]
+- 1 edge to [[_COMMUNITY_avito_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_cian_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_citilink_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_detmir_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_dns_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_lamoda_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_megamarket_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_ozon_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_taobao_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_wb_connector__main__.py]]
+- 1 edge to [[_COMMUNITY_yandex_connector__main__.py]]
 - 1 edge to [[_COMMUNITY_shape_signature]]
 - 1 edge to [[_COMMUNITY_test_ci_concurrency.py]]
-- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_mcp-coreteststest_browser_handoff.py]]
 - 1 edge to [[_COMMUNITY_test_process.py]]
+- 1 edge to [[_COMMUNITY_citilink-connectorteststest_search_extractor_dom.py]]
 - 1 edge to [[_COMMUNITY_test_skills_parity.py]]
-- 1 edge to [[_COMMUNITY_yandex-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_test_handoff_reporting.py]]
+- 1 edge to [[_COMMUNITY_test_pacing.py]]
+- 1 edge to [[_COMMUNITY_pytest]]
 
 ## Top bridge nodes
-- [[json_1]] - degree 74, connects to 51 communities
-- [[asyncio]] - degree 50, connects to 30 communities
+- [[json_1]] - degree 74, connects to 58 communities
+- [[asyncio]] - degree 50, connects to 32 communities
+- [[sys]] - degree 45, connects to 31 communities
+- [[typing]] - degree 42, connects to 27 communities
 - [[re]] - degree 30, connects to 25 communities
-- [[typing]] - degree 42, connects to 22 communities
-- [[sys]] - degree 45, connects to 19 communities

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "rationale"
-community: "citilink_card"
-location: "L1086"
+community: "_check_final_host"
+location: "L1094"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/_check_final_host
 ---
 
 # The final navigation host was outside the caller's explicit policy.
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[NavigationPolicyError]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/citilink_card
+#graphify/rationale #graphify/EXTRACTED #community/_check_final_host

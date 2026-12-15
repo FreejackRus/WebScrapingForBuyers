@@ -23,7 +23,7 @@ members: 15
 - [[refused()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
 - [[release()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
 - [[response_body()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
-- [[scenario()_90]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
+- [[scenario()_87]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
 - [[test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach()]] - code - mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py
 
 ## Live Query (requires Dataview plugin)
@@ -39,5 +39,5 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_wb_search_storefront_uses_captured_v18_products]]
 
 ## Top bridge nodes
-- [[scenario()_90]] - degree 5, connects to 2 communities
+- [[scenario()_87]] - degree 5, connects to 2 communities
 - [[test_storefront_reads_live_xhr_body_over_raw_cdp_when_playwright_cannot_attach()]] - degree 16, connects to 1 community

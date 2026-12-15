@@ -11,7 +11,7 @@ members: 10
 
 ## Members
 - [[dot-accepted()]] - code - apps/analysis/src/application/narration-stats.ts
-- [[dot-constructor()_10]] - code - apps/analysis/src/application/narration-stats.ts
+- [[dot-constructor()_9]] - code - apps/analysis/src/application/narration-stats.ts
 - [[dot-rejected()]] - code - apps/analysis/src/application/narration-stats.ts
 - [[dot-snapshot()_1]] - code - apps/analysis/src/application/narration-stats.ts
 - [[dot-warningsDropped()]] - code - apps/analysis/src/application/narration-stats.ts

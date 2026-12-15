@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "log_event"
-location: "L778"
+community: "compare_prices"
+location: "L645"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/log_event
+  - community/compare_prices
 ---
 
 # Added
 
 ## Connections
-- [[1.6.1 — 2026-09-09]] - `contains` [EXTRACTED]
-- [[ozon_reviews()]] - `references` [INFERRED]
+- [[2.1.0 — 2026-09-09]] - `contains` [EXTRACTED]
+- [[compare_prices()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/log_event
+#graphify/document #graphify/EXTRACTED #community/compare_prices

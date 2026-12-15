@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/aliexpress-connector/tests/test_parser_live.py"
 type: "code"
-community: "test_helpers.py"
-location: "L2373"
+community: "aliexpress-connector/tests/test_parser_live.py"
+location: "L125"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_helperspy
+  - graphify/EXTRACTED
+  - community/aliexpress-connector/tests/test_parser_livepy
 ---
 
 # probe()
 
 ## Connections
-- [[test_attach_image_urls_uses_a_probed_host_for_new_vols()]] - `indirect_call` [INFERRED]
+- [[test_live_cdp_reads_a_real_grid_and_card()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_helperspy
+#graphify/code #graphify/EXTRACTED #community/aliexpress-connector/tests/test_parser_livepy

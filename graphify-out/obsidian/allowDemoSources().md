@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/app.ts"
 type: "code"
-community: "SourceAdapter"
+community: "search/src/app.ts"
 location: "L20"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # allowDemoSources()
@@ -15,4 +15,4 @@ tags:
 - [[buildSearchApp()]] - `calls` [EXTRACTED]
 - [[searchsrcapp.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

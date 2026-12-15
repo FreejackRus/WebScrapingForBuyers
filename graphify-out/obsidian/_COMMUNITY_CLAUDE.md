@@ -35,15 +35,17 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_contractssrcindex.ts]]
-- 3 edges to [[_COMMUNITY_SourceAdapter]]
 - 2 edges to [[_COMMUNITY_mcp-marketplace-adapter.ts]]
 - 2 edges to [[_COMMUNITY_Итерации]]
+- 1 edge to [[_COMMUNITY_Как получить доступ]]
 - 1 edge to [[_COMMUNITY_2. Выбранные приёмы (по убыванию пользы)]]
-- 1 edge to [[_COMMUNITY_citilink_card]]
+- 1 edge to [[_COMMUNITY_searchsrcapp.ts]]
+- 1 edge to [[_COMMUNITY_packages_contracts_dist_index]]
+- 1 edge to [[_COMMUNITY_citilink_connectorserver.py]]
 
 ## Top bridge nodes
-- [[Offer]] - degree 9, connects to 3 communities
+- [[Offer]] - degree 9, connects to 4 communities
 - [[2026-09-29 — фото товара во внутренней карточке]] - degree 4, connects to 3 communities
 - [[2026-09-25 — внутренняя карточка предложения]] - degree 3, connects to 2 communities
-- [[Архитектурные правила]] - degree 3, connects to 1 community
+- [[offerAvailabilityStatus]] - degree 3, connects to 1 community
 - [[availability.ts]] - degree 3, connects to 1 community

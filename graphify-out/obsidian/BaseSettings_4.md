@@ -11,6 +11,6 @@ tags:
 # BaseSettings
 
 ## Connections
-- [[DnsSettings]] - `inherits` [EXTRACTED]
+- [[AliSettings]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/functools

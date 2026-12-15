@@ -12,10 +12,10 @@ tags:
 # Lamoda Connector
 
 ## Connections
-- [[DSH activation_19]] - `contains` [EXTRACTED]
-- [[Gotchas_21]] - `contains` [EXTRACTED]
-- [[Tools available_13]] - `contains` [EXTRACTED]
-- [[When to use_19]] - `contains` [EXTRACTED]
+- [[DSH activation_23]] - `contains` [EXTRACTED]
+- [[Gotchas_23]] - `contains` [EXTRACTED]
+- [[Tools available_15]] - `contains` [EXTRACTED]
+- [[When to use_21]] - `contains` [EXTRACTED]
 - [[ru-marketplace-mcpskillslamoda-connectorSKILL]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Lamoda_Connector

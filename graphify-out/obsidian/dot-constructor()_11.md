@@ -1,8 +1,8 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/citilink-agent-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
 community: "mcp-marketplace-adapter.ts"
-location: "L62"
+location: "L356"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # .constructor()
 
 ## Connections
-- [[CitilinkAgentAdapter]] - `method` [EXTRACTED]
+- [[McpMarketplaceAdapter]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts

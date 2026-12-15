@@ -1,20 +1,17 @@
 ---
-source_file: "scripts/backup-state.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/detmir-connector/tests/test_server.py"
 type: "code"
-community: "backup-state.py"
-location: "L35"
+community: "capture"
+location: "L467"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/backup-statepy
+  - community/capture
 ---
 
 # capture()
 
 ## Connections
-- [[backup-state.py]] - `contains` [EXTRACTED]
-- [[checksum()]] - `calls` [EXTRACTED]
-- [[main()_1]] - `calls` [EXTRACTED]
-- [[verified()]] - `calls` [EXTRACTED]
+- [[test_card_sends_the_region_as_a_filter_not_a_query_parameter()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/backup-statepy
+#graphify/code #graphify/EXTRACTED #community/capture

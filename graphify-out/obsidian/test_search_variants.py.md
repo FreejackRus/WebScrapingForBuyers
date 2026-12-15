@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/tests/test_search_variants.py"
 type: "code"
-community: "test_card_verification_records.py"
+community: "test_search_offer_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/test_search_offer_integritypy
 ---
 
 # test_search_variants.py
@@ -19,4 +19,4 @@ tags:
 - [[test_zone_search_keeps_distinct_skus_and_dedupes_repeated_variant_before_limit()]] - `contains` [EXTRACTED]
 - [[yandex_connector__init__.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/test_search_offer_integritypy

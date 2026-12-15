@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.1.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "citilink_card"
-location: "L5"
+community: "compare_prices"
+location: "L756"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/citilink_card
+  - community/compare_prices
 ---
 
 # Added
 
 ## Connections
-- [[_check_final_host()]] - `references` [INFERRED]
+- [[1.7.0 — 2026-09-09]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
-- [[v2.1.0]] - `contains` [EXTRACTED]
+- [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/citilink_card
+#graphify/document #graphify/INFERRED #community/compare_prices

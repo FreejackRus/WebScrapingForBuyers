@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/scripts/evaluate-procurement.ts"
 type: "code"
-community: "compare-models.ts"
-location: "L43"
+community: "evaluate-procurement.ts"
+location: "L44"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare-modelsts
+  - community/evaluate-procurementts
 ---
 
 # dialogue
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[evaluate-procurement.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compare-modelsts
+#graphify/code #graphify/EXTRACTED #community/evaluate-procurementts

@@ -1,8 +1,8 @@
 ---
-source_file: "apps/search/src/domain/price-anomaly.test.ts"
+source_file: "apps/web/src/widgets/search/compare/ui/index.test.tsx"
 type: "code"
 community: "packages_contracts_dist_index"
-location: "L6"
+location: "L9"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # offer()
 
 ## Connections
-- [[price-anomaly.test.ts]] - `contains` [EXTRACTED]
+- [[compareuiindex.test.tsx]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

@@ -1,21 +1,21 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "code"
-community: "citilink_card"
+community: "chrome_cdp.py"
 location: "L482"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/citilink_card
+  - community/chrome_cdppy
 ---
 
 # NavBlocked
 
 ## Connections
-- [[dot-__init__()_9]] - `method` [EXTRACTED]
+- [[dot-__init__()_3]] - `method` [EXTRACTED]
 - [[A blockautherror status came back for the main document. Carries status and…]] - `rationale_for` [EXTRACTED]
 - [[How it behaves at runtime]] - `references` [INFERRED]
-- [[RuntimeError_2]] - `inherits` [EXTRACTED]
+- [[RuntimeError_1]] - `inherits` [EXTRACTED]
 - [[_attempt_live_capture()]] - `calls` [EXTRACTED]
 - [[_fetch()_1]] - `uses` [INFERRED]
 - [[_fetch_card()]] - `uses` [INFERRED]
@@ -37,6 +37,6 @@ tags:
 - [[dns_search()]] - `uses` [INFERRED]
 - [[lamoda_search()]] - `uses` [INFERRED]
 - [[taobao_card()]] - `uses` [INFERRED]
-- [[taobao_search()]] - `uses` [INFERRED]
+- [[taobao_search()_1]] - `uses` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/citilink_card
+#graphify/code #graphify/INFERRED #community/chrome_cdppy

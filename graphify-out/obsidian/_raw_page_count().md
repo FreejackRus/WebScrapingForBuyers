@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "code"
-community: "raise_tool_error"
-location: "L550"
+community: "chrome_cdp.py"
+location: "L552"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/chrome_cdppy
 ---
 
 # _raw_page_count()
@@ -16,4 +16,4 @@ tags:
 - [[chrome_cdp.py]] - `contains` [EXTRACTED]
 - [[probe_session()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/chrome_cdppy

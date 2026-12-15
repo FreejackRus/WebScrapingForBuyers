@@ -1,17 +1,17 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "Changelog"
-location: "L872"
+community: "[2.2.0] — 2026-09-11"
+location: "L522"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Changelog
+  - community/220__2026-09-11
 ---
 
 # Changed
 
 ## Connections
-- [[1.5.1 — 2026-08-16]] - `contains` [EXTRACTED]
+- [[2.2.0 — 2026-09-11]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog
+#graphify/document #graphify/EXTRACTED #community/220__2026-09-11

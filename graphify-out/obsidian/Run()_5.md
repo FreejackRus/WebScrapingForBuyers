@@ -1,20 +1,17 @@
 ---
-source_file: "scripts/eval-search.mjs"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_runtime.py"
 type: "code"
-community: "eval-search.mjs"
-location: "L15"
+community: "test_runtime.py"
+location: "L215"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/eval-searchmjs
+  - community/test_runtimepy
 ---
 
 # run()
 
 ## Connections
-- [[eval-search.mjs]] - `contains` [EXTRACTED]
-- [[inStock()_1]] - `indirect_call` [INFERRED]
-- [[isDistributor()_1]] - `calls` [EXTRACTED]
-- [[sleep()]] - `calls` [EXTRACTED]
+- [[test_run_server_treats_broken_pipe_as_clean_exit()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/eval-searchmjs
+#graphify/code #graphify/EXTRACTED #community/test_runtimepy

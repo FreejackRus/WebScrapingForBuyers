@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[channelView()]] - `contains` [EXTRACTED]
-- [[emptyOffers_1]] - `contains` [EXTRACTED]
+- [[emptyOffers_2]] - `contains` [EXTRACTED]
 - [[entitiessearchindex.ts]] - `imports_from` [EXTRACTED]
 - [[featuressearchindex.ts]] - `re_exports` [EXTRACTED]
 - [[filter-offersindex.test.ts]] - `imports_from` [EXTRACTED]

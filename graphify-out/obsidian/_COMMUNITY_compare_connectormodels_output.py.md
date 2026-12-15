@@ -11,7 +11,7 @@ members: 9
 
 ## Members
 - [[A ranked cross-marketplace price comparison with per-source provenance.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/models_output.py
-- [[BaseModel_11]] - code
+- [[BaseModel_9]] - code
 - [[CompareResponse]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/models_output.py
 - [[Query one marketplace, converting any failure into a reported outcome. Never…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
 - [[SourceOutcome]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/models_output.py
@@ -28,16 +28,17 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 5 edges to [[_COMMUNITY_json]]
+- 4 edges to [[_COMMUNITY_json]]
 - 3 edges to [[_COMMUNITY_MarketOffer]]
 - 3 edges to [[_COMMUNITY_compare_prices]]
 - 3 edges to [[_COMMUNITY_ProductIdentity]]
 - 2 edges to [[_COMMUNITY_TransportDownError]]
 - 1 edge to [[_COMMUNITY_compare-connectorteststest_server.py]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 
 ## Top bridge nodes
-- [[compare_connectormodels_output.py]] - degree 10, connects to 4 communities
+- [[compare_connectormodels_output.py]] - degree 10, connects to 5 communities
 - [[_run_source()]] - degree 7, connects to 4 communities
 - [[SourceOutcome]] - degree 6, connects to 2 communities
 - [[CompareResponse]] - degree 5, connects to 2 communities
-- [[BaseModel_11]] - degree 3, connects to 1 community
+- [[BaseModel_9]] - degree 3, connects to 1 community

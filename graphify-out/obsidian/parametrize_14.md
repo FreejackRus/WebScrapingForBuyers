@@ -1,17 +1,22 @@
 ---
 source_file: ""
 type: "code"
-community: "test_dsh_bundle.py"
+community: "test_stdio_probe.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_dsh_bundlepy
+  - community/test_stdio_probepy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_dsh_profile_flags_activate_exactly_the_requested_mount()]] - `references` [EXTRACTED]
-- [[test_the_vendor_gate_detects_every_drift_class()]] - `references` [EXTRACTED]
+- [[test_all_probe_entrypoints_check_protocol()]] - `references` [EXTRACTED]
+- [[test_all_probe_entrypoints_fail_on_silence()]] - `references` [EXTRACTED]
+- [[test_cleanup_stops_wrapper_and_its_child()]] - `references` [EXTRACTED]
+- [[test_docker_probe_rejects_call_errors()]] - `references` [EXTRACTED]
+- [[test_docker_probe_rejects_wrong_or_missing_versions()]] - `references` [EXTRACTED]
+- [[test_invalid_results_fail()]] - `references` [EXTRACTED]
+- [[test_noisy_and_interleaved_child_completes()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_dsh_bundlepy
+#graphify/code #graphify/EXTRACTED #community/test_stdio_probepy

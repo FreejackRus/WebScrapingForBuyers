@@ -39,8 +39,8 @@ SORT file.name ASC
 - 5 edges to [[_COMMUNITY_analysis-narrator.ts]]
 - 4 edges to [[_COMMUNITY_basketuiindex.tsx]]
 - 3 edges to [[_COMMUNITY_packages_contracts_dist_index]]
-- 1 edge to [[_COMMUNITY_search-service.ts]]
-- 1 edge to [[_COMMUNITY_analysisstoreindex.ts]]
+- 1 edge to [[_COMMUNITY_compare_prices]]
+- 1 edge to [[_COMMUNITY_useUserStore]]
 
 ## Top bridge nodes
 - [[basket-tools.ts]] - degree 23, connects to 5 communities

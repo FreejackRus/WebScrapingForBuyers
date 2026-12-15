@@ -43,17 +43,19 @@ SORT file.name ASC
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 6 edges to [[_COMMUNITY_offersuiindex.tsx]]
-- 4 edges to [[_COMMUNITY_analysisstoreindex.ts]]
-- 4 edges to [[_COMMUNITY_useUserStore]]
+- 3 edges to [[_COMMUNITY_useUserStore]]
+- 3 edges to [[_COMMUNITY_react]]
 - 2 edges to [[_COMMUNITY_commanduiindex.tsx]]
-- 2 edges to [[_COMMUNITY_watchlist-checker.ts]]
+- 2 edges to [[_COMMUNITY_sharedlibindex.ts]]
 - 1 edge to [[_COMMUNITY_useSearchStore]]
-- 1 edge to [[_COMMUNITY_workspaceuiindex.tsx]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 1 edge to [[_COMMUNITY_watchlist-checker.ts]]
+- 1 edge to [[_COMMUNITY_compareuiindex.tsx]]
+- 1 edge to [[_COMMUNITY_WatchlistStore]]
+- 1 edge to [[_COMMUNITY_price-trenduiindex.tsx]]
 
 ## Top bridge nodes
 - [[watchlistuiindex.tsx]] - degree 17, connects to 5 communities
 - [[watchlistapiindex.ts]] - degree 11, connects to 3 communities
 - [[watchliststoreindex.ts]] - degree 10, connects to 2 communities
+- [[packages_contracts_dist_index_watchitem]] - degree 7, connects to 2 communities
 - [[WatchButton()]] - degree 4, connects to 2 communities
-- [[entitieswatchlistindex.ts]] - degree 11, connects to 1 community

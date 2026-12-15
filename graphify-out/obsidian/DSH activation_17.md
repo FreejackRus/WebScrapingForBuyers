@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/megamarket-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L98"
+community: "Megamarket Connector"
+location: "L60"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/Megamarket_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
+- [[Megamarket Connector_1]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/Megamarket_Connector

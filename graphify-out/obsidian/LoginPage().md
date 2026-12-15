@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/pages/user/login/ui/index.tsx"
 type: "code"
-community: "useUserStore"
+community: "system-health/ui/index.tsx"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/system-health/ui/indextsx
 ---
 
 # LoginPage()
@@ -17,4 +17,4 @@ tags:
 - [[pagesuserindex.ts]] - `re_exports` [EXTRACTED]
 - [[pagesuserloginindex.ts]] - `re_exports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/system-health/ui/indextsx

@@ -1,18 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/aliexpress-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
 type: "document"
-community: "aliexpress_selfcheck"
-location: "L53"
+community: "Detsky Mir Connector"
+location: "L67"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - graphify/INFERRED
+  - community/Detsky_Mir_Connector
 ---
 
 # Gotchas
 
 ## Connections
-- [[AliExpress connector_1]] - `contains` [EXTRACTED]
-- [[aliexpress_selfcheck()]] - `references` [INFERRED]
+- [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
+- [[alias()]] - `references` [INFERRED]
+- [[detmir_categories()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/INFERRED #community/Detsky_Mir_Connector

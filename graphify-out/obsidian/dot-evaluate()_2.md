@@ -12,7 +12,7 @@ tags:
 # .evaluate()
 
 ## Connections
-- [[Any_22]] - `references` [EXTRACTED]
+- [[Any_21]] - `references` [EXTRACTED]
 - [[PageLike]] - `method` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/PageLike

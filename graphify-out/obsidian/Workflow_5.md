@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
+source_file: ".agents/skills/find-animation-opportunities/SKILL.md"
 type: "document"
-community: "Ozon Connector"
-location: "L35"
+community: "Finding Animation Opportunities"
+location: "L105"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Ozon_Connector
+  - community/Finding_Animation_Opportunities
 ---
 
 # Workflow
 
 ## Connections
-- [[Ozon Connector_1]] - `contains` [EXTRACTED]
+- [[Finding Animation Opportunities]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Ozon_Connector
+#graphify/document #graphify/EXTRACTED #community/Finding_Animation_Opportunities

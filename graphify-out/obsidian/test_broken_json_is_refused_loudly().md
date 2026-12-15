@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Non-JSON stdout must raise, never pass a silently-decoded blob.]] - `rationale_for` [EXTRACTED]
-- [[_extract()_11]] - `calls` [EXTRACTED]
+- [[_extract()_9]] - `calls` [EXTRACTED]
 - [[test_domtest_utf8.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pytest

@@ -1,17 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_anti_bot_challenge_dom.py"
+community: "chrome_cdp.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_anti_bot_challenge_dompy
+  - community/chrome_cdppy
 ---
 
 # Path
 
 ## Connections
-- [[_extract()_8]] - `references` [EXTRACTED]
-- [[_grid_with_hidden_widget()]] - `references` [EXTRACTED]
+- [[_default_profile_dir()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_anti_bot_challenge_dompy
+#graphify/code #graphify/EXTRACTED #community/chrome_cdppy

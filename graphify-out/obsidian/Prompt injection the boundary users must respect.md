@@ -12,6 +12,6 @@ tags:
 # Prompt injection: the boundary users must respect
 
 ## Connections
-- [[Security_1]] - `contains` [EXTRACTED]
+- [[Security_2]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Security

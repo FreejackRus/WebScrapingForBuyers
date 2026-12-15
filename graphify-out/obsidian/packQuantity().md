@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/offer-grouping.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
+community: "marketplace-relevance.ts"
 location: "L40"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/marketplace-relevancets
 ---
 
 # packQuantity()
@@ -17,4 +17,4 @@ tags:
 - [[offer-grouping.ts]] - `contains` [EXTRACTED]
 - [[withGrouping()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/marketplace-relevancets

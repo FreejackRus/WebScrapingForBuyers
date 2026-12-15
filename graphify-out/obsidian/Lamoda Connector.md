@@ -1,21 +1,21 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
+community: "marketplace_sources"
 location: "L6"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/marketplace_sources
 ---
 
 # Lamoda Connector
 
 ## Connections
-- [[DSH activation_6]] - `contains` [EXTRACTED]
-- [[Gotchas_20]] - `contains` [EXTRACTED]
-- [[Tools available_12]] - `contains` [EXTRACTED]
-- [[When to use_18]] - `contains` [EXTRACTED]
+- [[DSH activation_7]] - `contains` [EXTRACTED]
+- [[Gotchas_11]] - `contains` [EXTRACTED]
+- [[Tools available_7]] - `contains` [EXTRACTED]
+- [[When to use_10]] - `contains` [EXTRACTED]
 - [[dshskillslamoda-connectorSKILL]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

@@ -12,7 +12,7 @@ tags:
 # wb()
 
 ## Connections
-- [[offer()_5]] - `calls` [EXTRACTED]
+- [[offer()_4]] - `calls` [EXTRACTED]
 - [[test_a_missing_connector_is_distinguished_from_a_block()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offer

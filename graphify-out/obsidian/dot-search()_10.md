@@ -1,17 +1,19 @@
 ---
-source_file: "apps/search/src/app.test.ts"
+source_file: "apps/search/src/domain/source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
-location: "L24"
+community: "packages_contracts_dist_index"
+location: "L5"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/SourceAdapter
+  - graphify/INFERRED
+  - community/packages_contracts_dist_index
 ---
 
 # .search()
 
 ## Connections
-- [[TestSource]] - `method` [EXTRACTED]
+- [[dot-search()_11]] - `calls` [INFERRED]
+- [[SourceAdapter]] - `method` [EXTRACTED]
+- [[probe()_4]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/INFERRED #community/packages_contracts_dist_index

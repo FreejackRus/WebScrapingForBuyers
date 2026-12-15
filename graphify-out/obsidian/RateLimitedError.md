@@ -12,7 +12,7 @@ tags:
 # RateLimitedError
 
 ## Connections
-- [[dot-__init__()_34]] - `method` [EXTRACTED]
+- [[dot-__init__()_33]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[_fetch_first_json()]] - `uses` [INFERRED]
 - [[_fetch_html()]] - `uses` [INFERRED]

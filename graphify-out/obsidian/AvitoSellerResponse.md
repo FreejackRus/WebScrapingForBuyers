@@ -12,7 +12,7 @@ tags:
 # AvitoSellerResponse
 
 ## Connections
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[BaseModel_2]] - `inherits` [EXTRACTED]
 - [[avito_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[avito_connectorserver.py]] - `imports` [EXTRACTED]
 - [[avito_seller()]] - `uses` [INFERRED]

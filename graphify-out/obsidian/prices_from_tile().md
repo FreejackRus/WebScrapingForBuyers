@@ -13,13 +13,13 @@ tags:
 
 ## Connections
 - [[5a. If you read a rendered page, reuse the shared extractor]] - `references` [INFERRED]
-- [[Any_25]] - `references` [EXTRACTED]
+- [[Any_24]] - `references` [EXTRACTED]
 - [[Return ``(price, old_price)`` for one extracted tile. Reads the shapes the…]] - `rationale_for` [EXTRACTED]
 - [[_page_challenge_kind()]] - `calls` [EXTRACTED]
 - [[_parsed()]] - `contains` [EXTRACTED]
-- [[_search_item_from_tile()_1]] - `calls` [EXTRACTED]
-- [[_search_item_from_tile()_3]] - `calls` [EXTRACTED]
 - [[_search_item_from_tile()]] - `calls` [EXTRACTED]
+- [[_search_item_from_tile()_2]] - `calls` [EXTRACTED]
+- [[_search_item_from_tile()_1]] - `calls` [EXTRACTED]
 - [[citilink_card()]] - `calls` [EXTRACTED]
 - [[coerce_price()]] - `calls` [EXTRACTED]
 - [[dom.py]] - `contains` [EXTRACTED]

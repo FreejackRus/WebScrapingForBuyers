@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/dsh/README.md"
 type: "document"
-community: "compare_verify_offer"
+community: "ru-marketplace-mcp for DeepSeek Harness"
 location: "L1"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/compare_verify_offer
+  - community/ru-marketplace-mcp_for_DeepSeek_Harness
 ---
 
 # ru-marketplace-mcp for DeepSeek Harness
@@ -22,4 +22,4 @@ tags:
 - [[Why off by default]] - `contains` [EXTRACTED]
 - [[dshREADME]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/compare_verify_offer
+#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp_for_DeepSeek_Harness

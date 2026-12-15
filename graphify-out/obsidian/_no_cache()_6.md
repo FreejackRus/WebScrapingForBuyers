@@ -12,7 +12,7 @@ tags:
 # _no_cache()
 
 ## Connections
-- [[fixture_23]] - `references` [EXTRACTED]
+- [[fixture_20]] - `references` [EXTRACTED]
 - [[lamoda-connectorteststest_server.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/_no_cache

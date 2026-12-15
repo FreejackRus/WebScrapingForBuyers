@@ -1,8 +1,8 @@
 ---
-source_file: "apps/search/src/application/search-service.test.ts"
+source_file: "apps/search/src/domain/price-history.test.ts"
 type: "code"
 community: "search-service.ts"
-location: "L12"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # offer()
 
 ## Connections
-- [[search-service.test.ts]] - `contains` [EXTRACTED]
-- [[setup()_1]] - `calls` [EXTRACTED]
+- [[price-history.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/search-servicets

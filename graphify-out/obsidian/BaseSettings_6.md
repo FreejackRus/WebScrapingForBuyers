@@ -11,6 +11,6 @@ tags:
 # BaseSettings
 
 ## Connections
-- [[MegamarketSettings]] - `inherits` [EXTRACTED]
+- [[DnsSettings]] - `inherits` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/functools

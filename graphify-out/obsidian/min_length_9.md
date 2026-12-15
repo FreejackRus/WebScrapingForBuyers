@@ -1,18 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "raise_tool_error"
+community: "lamoda_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/lamoda_connector/serverpy
 ---
 
 # min_length
 
 ## Connections
-- [[avito_card()]] - `references` [EXTRACTED]
-- [[avito_search()_1]] - `references` [EXTRACTED]
-- [[avito_seller()]] - `references` [EXTRACTED]
+- [[lamoda_card()]] - `references` [EXTRACTED]
+- [[lamoda_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/lamoda_connector/serverpy

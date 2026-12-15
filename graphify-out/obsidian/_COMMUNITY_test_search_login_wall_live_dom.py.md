@@ -40,12 +40,11 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_domtest.py]]
-- 1 edge to [[_COMMUNITY_json]]
+- 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
-- 1 edge to [[_COMMUNITY_taobao-connectorteststest_shape_reference.py]]
+- 1 edge to [[_COMMUNITY_test_card_extractor_live_dom.py]]
 
 ## Top bridge nodes
-- [[test_search_login_wall_live_dom.py]] - degree 16, connects to 6 communities
+- [[test_search_login_wall_live_dom.py]] - degree 16, connects to 5 communities
 - [[_wall_payload()]] - degree 8, connects to 1 community

@@ -1,19 +1,27 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/server.py"
 type: "code"
-community: "_FakeResponse"
-location: "L762"
+community: "ozon_connector/server.py"
+location: "L1371"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeResponse
+  - community/ozon_connector/serverpy
 ---
 
 # ozon_search()
 
 ## Connections
-- [[_FakeOzonItem]] - `calls` [EXTRACTED]
-- [[_FakeResponse_1]] - `calls` [EXTRACTED]
-- [[test_ozon_adapter_survives_a_priceless_row()]] - `contains` [EXTRACTED]
+- [[Field_7]] - `references` [EXTRACTED]
+- [[OzonSearchResponse]] - `uses` [INFERRED]
+- [[Search Ozon catalog. curl_cffi → optional Scrapling → CDP. Returns…]] - `rationale_for` [EXTRACTED]
+- [[TransportDownError]] - `uses` [INFERRED]
+- [[_ozon_search_impl()]] - `calls` [EXTRACTED]
+- [[default_4]] - `references` [EXTRACTED]
+- [[description_9]] - `references` [EXTRACTED]
+- [[log_event()]] - `calls` [EXTRACTED]
+- [[ozon_connectorserver.py]] - `contains` [EXTRACTED]
+- [[raise_tool_error()]] - `calls` [EXTRACTED]
+- [[tool_8]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeResponse
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy

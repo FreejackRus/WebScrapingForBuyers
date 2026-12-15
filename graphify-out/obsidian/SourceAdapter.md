@@ -1,25 +1,25 @@
 ---
 source_file: "apps/search/src/domain/source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
+community: "packages_contracts_dist_index"
 location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/packages_contracts_dist_index
 ---
 
 # SourceAdapter
 
 ## Connections
-- [[dot-articlesFor()_1]] - `method` [EXTRACTED]
+- [[dot-articlesFor()]] - `method` [EXTRACTED]
+- [[dot-constructor()_16]] - `references` [EXTRACTED]
+- [[dot-constructor()_22]] - `references` [EXTRACTED]
+- [[dot-constructor()_12]] - `references` [EXTRACTED]
 - [[dot-constructor()_14]] - `references` [EXTRACTED]
-- [[dot-constructor()_20]] - `references` [EXTRACTED]
-- [[dot-constructor()_21]] - `references` [EXTRACTED]
-- [[dot-constructor()_23]] - `references` [EXTRACTED]
 - [[dot-resolveArticles()]] - `references` [EXTRACTED]
 - [[dot-resolveSources()]] - `references` [EXTRACTED]
-- [[dot-search()_11]] - `method` [EXTRACTED]
+- [[dot-search()_10]] - `method` [EXTRACTED]
 - [[2026-09-24 — дистрибьюторы без API (повторная проверка)]] - `references` [INFERRED]
 - [[2026-10-02 — единая политика AGENTS]] - `references` [INFERRED]
 - [[B2bDistributorStubAdapter]] - `implements` [EXTRACTED]
@@ -40,6 +40,7 @@ tags:
 - [[b2b-distributor-adapter.ts]] - `imports` [EXTRACTED]
 - [[blocked-source-cooldown-adapter.test.ts]] - `imports` [EXTRACTED]
 - [[blocked-source-cooldown-adapter.ts]] - `imports` [EXTRACTED]
+- [[citilink-agent-adapter.test.ts]] - `imports` [EXTRACTED]
 - [[citilink-agent-adapter.ts]] - `imports` [EXTRACTED]
 - [[demo-source-adapter.ts]] - `imports` [EXTRACTED]
 - [[fallback-source-adapter.test.ts]] - `imports` [EXTRACTED]
@@ -64,4 +65,4 @@ tags:
 - [[Проектный поток]] - `references` [INFERRED]
 - [[Стек]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

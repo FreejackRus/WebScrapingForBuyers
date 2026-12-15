@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[Graphify и Serena]] - `contains` [EXTRACTED]
-- [[tools_8]] - `contains` [EXTRACTED]
+- [[tools_7]] - `contains` [EXTRACTED]
 - [[Ворота до первой правки кода]] - `contains` [EXTRACTED]
 - [[Обязательная матрица]] - `contains` [EXTRACTED]
 - [[Точные команды]] - `contains` [EXTRACTED]

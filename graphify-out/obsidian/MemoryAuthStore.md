@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-authenticate()]] - `method` [EXTRACTED]
 - [[dot-changePassword()]] - `method` [EXTRACTED]
-- [[dot-constructor()_13]] - `method` [EXTRACTED]
+- [[dot-constructor()_15]] - `method` [EXTRACTED]
 - [[dot-fromEnv()]] - `calls` [EXTRACTED]
 - [[dot-getById()]] - `method` [EXTRACTED]
 - [[dot-updateSettings()]] - `method` [EXTRACTED]

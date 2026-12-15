@@ -12,7 +12,7 @@ tags:
 # ldjson_item_list()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_iter_ldjson()]] - `calls` [EXTRACTED]
 - [[_to_int()]] - `calls` [EXTRACTED]

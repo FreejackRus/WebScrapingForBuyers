@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "wb_connector/server.py"
+community: "wb_connector/models_output.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/wb_connector/serverpy
+  - community/wb_connector/models_outputpy
 ---
 
 # BaseModel
@@ -25,4 +25,4 @@ tags:
 - [[WbSearchResponse]] - `inherits` [EXTRACTED]
 - [[WbSellerResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/wb_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/wb_connector/models_outputpy

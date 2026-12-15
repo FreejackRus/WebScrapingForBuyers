@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/__init__.py"
 type: "code"
-community: "dns-connector/tests/test_card_extractor_dom.py"
+community: "dns-connector/tests/test_search_extractor_dom.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/dns-connector/tests/test_card_extractor_dompy
+  - community/dns-connector/tests/test_search_extractor_dompy
 ---
 
 # dns_connector/__init__.py
@@ -18,4 +18,4 @@ tags:
 - [[dns-connectorteststest_server.py]] - `imports_from` [EXTRACTED]
 - [[dns-connectorteststest_shape_reference.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/dns-connector/tests/test_card_extractor_dompy
+#graphify/code #graphify/EXTRACTED #community/dns-connector/tests/test_search_extractor_dompy

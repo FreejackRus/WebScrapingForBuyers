@@ -12,7 +12,7 @@ tags:
 # _contract_diff()
 
 ## Connections
-- [[Any_30]] - `references` [EXTRACTED]
+- [[Any_29]] - `references` [EXTRACTED]
 - [[Human-readable drift between two contracts; empty means identical.]] - `rationale_for` [EXTRACTED]
 - [[test_a_removed_response_field_is_reported()]] - `calls` [EXTRACTED]
 - [[test_a_renamed_tool_is_reported()]] - `calls` [EXTRACTED]

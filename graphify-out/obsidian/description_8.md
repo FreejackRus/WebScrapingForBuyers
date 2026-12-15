@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "decision_inspect"
+community: "compare_prices"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/decision_inspect
+  - community/compare_prices
 ---
 
 # description
 
 ## Connections
-- [[decision_inspect()]] - `references` [EXTRACTED]
+- [[compare_browser_snapshot()]] - `references` [EXTRACTED]
+- [[compare_prices()]] - `references` [EXTRACTED]
+- [[compare_verify_offer()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/decision_inspect
+#graphify/code #graphify/EXTRACTED #community/compare_prices

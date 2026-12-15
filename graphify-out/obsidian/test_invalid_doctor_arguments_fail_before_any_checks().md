@@ -12,7 +12,7 @@ tags:
 # test_invalid_doctor_arguments_fail_before_any_checks()
 
 ## Connections
-- [[parametrize_33]] - `references` [EXTRACTED]
+- [[parametrize_29]] - `references` [EXTRACTED]
 - [[test_cli.py]] - `contains` [EXTRACTED]
 - [[unexpected_call()]] - `indirect_call` [INFERRED]
 

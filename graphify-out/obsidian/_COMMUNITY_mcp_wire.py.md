@@ -22,8 +22,8 @@ members: 21
 - [[estimate_tokens()]] - code - mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py
 - [[evaluate()]] - code - mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py
 - [[fetch_tools()]] - code - mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py
-- [[main()_2]] - code - mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py
-- [[main()_3]] - code - mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py
+- [[main()_1]] - code - mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py
+- [[main()_2]] - code - mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py
 - [[mcp_wire.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/mcp_wire.py
 - [[route()]] - code - mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py
 - [[routing_eval.py]] - code - mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py
@@ -41,10 +41,10 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 8 edges to [[_COMMUNITY_json]]
-- 4 edges to [[_COMMUNITY_StdioProbe]]
-- 4 edges to [[_COMMUNITY_pathlib]]
+- 6 edges to [[_COMMUNITY_StdioProbe]]
 - 3 edges to [[_COMMUNITY_model_routing_eval.py]]
-- 2 edges to [[_COMMUNITY_mcp_startup.py]]
+- 3 edges to [[_COMMUNITY_pathlib]]
+- 1 edge to [[_COMMUNITY_test_check_provenance_gate.py]]
 - 1 edge to [[_COMMUNITY_test_stdio_probe.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
 

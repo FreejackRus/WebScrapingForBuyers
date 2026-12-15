@@ -1,21 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/compare-prices/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md"
 type: "document"
-community: "Cross-Marketplace Price Comparison"
-location: "L84"
+community: "success"
+location: "L35"
 tags:
   - graphify/document
-  - graphify/INFERRED
-  - community/Cross-Marketplace_Price_Comparison
+  - graphify/EXTRACTED
+  - community/success
 ---
 
 # Workflow
 
 ## Connections
-- [[dot-retryable()]] - `references` [INFERRED]
-- [[Cross-Marketplace Price Comparison]] - `contains` [EXTRACTED]
-- [[compare_prices()]] - `references` [INFERRED]
-- [[compare_sources()]] - `references` [INFERRED]
-- [[compare_verify_offer()]] - `references` [INFERRED]
+- [[Ozon Connector]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/Cross-Marketplace_Price_Comparison
+#graphify/document #graphify/EXTRACTED #community/success

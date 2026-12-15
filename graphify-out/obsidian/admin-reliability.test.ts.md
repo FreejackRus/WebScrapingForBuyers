@@ -12,7 +12,7 @@ tags:
 # admin-reliability.test.ts
 
 ## Connections
-- [[apps_5]] - `contains` [EXTRACTED]
+- [[apps_6]] - `contains` [EXTRACTED]
 - [[buildGatewayApp()]] - `imports` [EXTRACTED]
 - [[gatewaysrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]

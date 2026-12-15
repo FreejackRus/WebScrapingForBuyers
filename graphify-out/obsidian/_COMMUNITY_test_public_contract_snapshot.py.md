@@ -11,7 +11,7 @@ members: 20
 
 ## Members
 - [[An unstable projection would produce false drift; pin that here.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_public_contract_snapshot.py
-- [[Any_30]] - code
+- [[Any_29]] - code
 - [[Human-readable drift between two contracts; empty means identical.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_public_contract_snapshot.py
 - [[Pin the public contract of every mounted tool against a committed snapshot. The…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_public_contract_snapshot.py
 - [[Regression a response field called ``title`` or ``description`` is a domain…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/tests/test_public_contract_snapshot.py

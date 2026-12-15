@@ -1,17 +1,17 @@
 ---
-source_file: "apps/web/src/features/search/share-link/index.test.ts"
+source_file: "apps/web/src/entities/search/store/initial-filter.test.ts"
 type: "code"
-community: "offers/ui/index.tsx"
-location: "L4"
+community: "packages_contracts_dist_index"
+location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offers/ui/indextsx
+  - community/packages_contracts_dist_index
 ---
 
 # product
 
 ## Connections
-- [[share-linkindex.test.ts]] - `contains` [EXTRACTED]
+- [[initial-filter.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offers/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

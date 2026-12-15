@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "packages_contracts_dist_index"
+community: "price-trend/ui/index.tsx"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/price-trend/ui/indextsx
 ---
 
 # packages_contracts_dist_index_offerchannel
@@ -25,4 +25,4 @@ tags:
 - [[watchlist.ts]] - `imports` [EXTRACTED]
 - [[watchlistapiindex.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/concept #graphify/EXTRACTED #community/price-trend/ui/indextsx

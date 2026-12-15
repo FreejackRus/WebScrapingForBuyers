@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[fake_command()]] - `indirect_call` [INFERRED]
-- [[parametrize_17]] - `references` [EXTRACTED]
+- [[parametrize_16]] - `references` [EXTRACTED]
 - [[test_main.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/test_mainpy

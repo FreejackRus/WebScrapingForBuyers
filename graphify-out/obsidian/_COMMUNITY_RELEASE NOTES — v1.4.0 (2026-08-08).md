@@ -13,7 +13,7 @@ members: 7
 - [[RELEASE NOTES — v1.4.0 (2026-08-08)]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[RELEASE_NOTES_v1.4.0]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[Бюджет живых запросов]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
-- [[Гейт выпуска_2]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
+- [[Гейт выпуска_3]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[Известные ограничения выпуска_1]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[Не проверено живо (честно)_1]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[Проверено живо (doctor + снятия 2026-08-06…08)]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md

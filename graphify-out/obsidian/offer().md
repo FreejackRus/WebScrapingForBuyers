@@ -1,17 +1,17 @@
 ---
-source_file: "apps/search/src/domain/offer-assessment.test.ts"
+source_file: "apps/search/src/domain/origin-intent.test.ts"
 type: "code"
-community: "packages_contracts_dist_index_product"
-location: "L19"
+community: "offer-assessment.ts"
+location: "L7"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index_product
+  - community/offer-assessmentts
 ---
 
 # offer()
 
 ## Connections
-- [[offer-assessment.test.ts]] - `contains` [EXTRACTED]
+- [[origin-intent.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index_product
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

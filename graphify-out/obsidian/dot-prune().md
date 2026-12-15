@@ -2,7 +2,7 @@
 source_file: "apps/search/src/application/search-service.ts"
 type: "code"
 community: "search-service.ts"
-location: "L422"
+location: "L445"
 tags:
   - graphify/code
   - graphify/EXTRACTED

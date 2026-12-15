@@ -110,7 +110,7 @@ tags:
 - [[wb_questions()]] - `contains` [EXTRACTED]
 - [[wb_reviews()]] - `contains` [EXTRACTED]
 - [[wb_root_info()]] - `contains` [EXTRACTED]
-- [[wb_search()_1]] - `contains` [EXTRACTED]
+- [[wb_search()]] - `contains` [EXTRACTED]
 - [[wb_selfcheck()]] - `contains` [EXTRACTED]
 - [[wb_seller()]] - `contains` [EXTRACTED]
 

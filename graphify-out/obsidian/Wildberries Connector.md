@@ -12,7 +12,7 @@ tags:
 # Wildberries Connector
 
 ## Connections
-- [[DSH activation_11]] - `contains` [EXTRACTED]
+- [[DSH activation]] - `contains` [EXTRACTED]
 - [[Gotchas]] - `contains` [EXTRACTED]
 - [[Sources of truth]] - `contains` [EXTRACTED]
 - [[ToS note]] - `contains` [EXTRACTED]

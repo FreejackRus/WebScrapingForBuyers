@@ -26,7 +26,6 @@ tags:
 - [[dropWeakMatchesWhenStrongerExist()]] - `imports` [EXTRACTED]
 - [[item()_1]] - `indirect_call` [INFERRED]
 - [[offer()_15]] - `contains` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_searchsnapshot]] - `imports` [EXTRACTED]
@@ -34,6 +33,7 @@ tags:
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 - [[resetSafetyCounters()]] - `calls` [EXTRACTED]
 - [[snapshot()_1]] - `contains` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[toExplanationRow()]] - `imports` [EXTRACTED]
 - [[wbReal]] - `contains` [EXTRACTED]
 

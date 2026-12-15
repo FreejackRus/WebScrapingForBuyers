@@ -1,18 +1,17 @@
 ---
-source_file: "apps/search/src/application/quality-eval.ts"
+source_file: "apps/gateway/src/user-cache.ts"
 type: "code"
-community: "quality-eval.ts"
-location: "L140"
+community: "resilience.test.ts"
+location: "L15"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/quality-evalts
+  - community/resiliencetestts
 ---
 
 # .constructor()
 
 ## Connections
-- [[dot-load()]] - `calls` [EXTRACTED]
-- [[QualityEvaluator]] - `method` [EXTRACTED]
+- [[UserCache]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/quality-evalts
+#graphify/code #graphify/EXTRACTED #community/resiliencetestts

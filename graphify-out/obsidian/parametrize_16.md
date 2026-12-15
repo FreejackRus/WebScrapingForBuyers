@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "parametrize"
+community: "test_main.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/parametrize
+  - community/test_mainpy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_a_malformed_host_falls_back_to_loopback()]] - `references` [EXTRACTED]
-- [[test_a_nonsense_port_falls_back_to_the_default()]] - `references` [EXTRACTED]
-- [[test_loopback_hosts_are_recognised()]] - `references` [EXTRACTED]
-- [[test_setup_hint_names_the_shell_script_elsewhere()]] - `references` [EXTRACTED]
-- [[test_the_valid_port_range_is_inclusive()]] - `references` [EXTRACTED]
+- [[test_help_does_not_start_the_server()]] - `references` [EXTRACTED]
+- [[test_operator_subcommands_forward_their_arguments()]] - `references` [EXTRACTED]
+- [[test_unknown_argument_exits_with_error()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/parametrize
+#graphify/code #graphify/EXTRACTED #community/test_mainpy

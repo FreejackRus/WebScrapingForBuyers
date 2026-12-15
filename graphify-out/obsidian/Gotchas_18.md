@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/skills/avito-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "raise_tool_error"
-location: "L47"
+community: "Citilink Connector"
+location: "L65"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/Citilink_Connector
 ---
 
 # Gotchas
 
 ## Connections
-- [[Avito Connector_1]] - `contains` [EXTRACTED]
+- [[Citilink Connector]] - `contains` [EXTRACTED]
+- [[citilink_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/raise_tool_error
+#graphify/document #graphify/EXTRACTED #community/Citilink_Connector

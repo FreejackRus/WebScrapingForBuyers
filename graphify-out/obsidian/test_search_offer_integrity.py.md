@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_search_offer_integrity.py"
 type: "code"
-community: "test_card_verification_records.py"
+community: "test_search_offer_integrity.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/test_search_offer_integritypy
 ---
 
 # test_search_offer_integrity.py
@@ -28,4 +28,4 @@ tags:
 - [[wb_connectormodels_output.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connector__init__.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/test_search_offer_integritypy

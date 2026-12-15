@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[A throwing extractor must surface its Cyrillic message, not a decode error.]] - `rationale_for` [EXTRACTED]
-- [[_extract()_11]] - `calls` [EXTRACTED]
+- [[_extract()_9]] - `calls` [EXTRACTED]
 - [[test_domtest_utf8.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/pytest

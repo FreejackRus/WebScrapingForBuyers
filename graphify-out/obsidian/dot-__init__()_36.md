@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/errors.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/vision_policy.py"
 type: "code"
-community: "TransportDownError"
-location: "L75"
+community: "ImageDelivery"
+location: "L43"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/TransportDownError
+  - community/ImageDelivery
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_29]] - `calls` [EXTRACTED]
-- [[UpstreamTimeoutError]] - `method` [EXTRACTED]
+- [[ImageDelivery]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/TransportDownError
+#graphify/code #graphify/EXTRACTED #community/ImageDelivery

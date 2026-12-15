@@ -1,16 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "raw_browser"
+community: "offline_cdp_probe"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raw_browser
+  - community/offline_cdp_probe
 ---
 
 # fixture
 
 ## Connections
-- [[raw_browser()]] - `references` [EXTRACTED]
+- [[offline_cdp_probe()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/raw_browser
+#graphify/code #graphify/EXTRACTED #community/offline_cdp_probe

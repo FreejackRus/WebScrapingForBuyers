@@ -12,6 +12,6 @@ tags:
 # Live source status at release time (operator machine, residential RU IP,
 
 ## Connections
-- [[Verification]] - `contains` [EXTRACTED]
+- [[Verification_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/220__2026-09-11

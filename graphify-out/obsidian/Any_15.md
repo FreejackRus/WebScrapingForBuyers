@@ -1,23 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "_sync_curl_get"
+community: "test_output_schema.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_sync_curl_get
+  - community/test_output_schemapy
 ---
 
 # Any
 
 ## Connections
-- [[_first_image_url()]] - `references` [EXTRACTED]
-- [[_open_curl_session()]] - `references` [EXTRACTED]
-- [[_parse_search_items()]] - `references` [EXTRACTED]
-- [[_posted_at()]] - `references` [EXTRACTED]
-- [[_read_capped_response()]] - `references` [EXTRACTED]
-- [[_session_xhr_get()]] - `references` [EXTRACTED]
-- [[_try_firewall_pow()]] - `references` [EXTRACTED]
-- [[_warmup_avito_session()]] - `references` [EXTRACTED]
+- [[compact_output_schema()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_sync_curl_get
+#graphify/code #graphify/EXTRACTED #community/test_output_schemapy

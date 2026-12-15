@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/skills/detmir-connector/SKILL.md"
 type: "document"
-community: "detmir_categories"
+community: "Detsky Mir Connector"
 location: "L40"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/detmir_categories
+  - community/Detsky_Mir_Connector
 ---
 
 # There is no text search — this is important
@@ -15,4 +15,4 @@ tags:
 - [[Detsky Mir Connector_1]] - `contains` [EXTRACTED]
 - [[detmir_categories()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/detmir_categories
+#graphify/document #graphify/EXTRACTED #community/Detsky_Mir_Connector

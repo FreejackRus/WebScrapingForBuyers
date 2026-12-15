@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/price-anomaly.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # price-anomaly.ts
@@ -21,4 +21,4 @@ tags:
 - [[price-anomaly.test.ts]] - `imports_from` [EXTRACTED]
 - [[search-service.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/search-servicets

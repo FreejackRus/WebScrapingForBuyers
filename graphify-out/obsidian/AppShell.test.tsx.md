@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/composition/layer/AppShell.test.tsx"
 type: "code"
-community: "useUserStore"
+community: "react"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/react
 ---
 
 # AppShell.test.tsx
@@ -17,4 +17,4 @@ tags:
 - [[react-dom]] - `imports_from` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/react

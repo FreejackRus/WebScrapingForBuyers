@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_process.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/test_ci_concurrency.py"
 type: "code"
-community: "test_process.py"
-location: "L24"
+community: "test_ci_concurrency.py"
+location: "L100"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_processpy
+  - community/test_ci_concurrencypy
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeProc]] - `method` [EXTRACTED]
+- [[_Reader]] - `method` [EXTRACTED]
+- [[_tokenize()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_processpy
+#graphify/code #graphify/EXTRACTED #community/test_ci_concurrencypy

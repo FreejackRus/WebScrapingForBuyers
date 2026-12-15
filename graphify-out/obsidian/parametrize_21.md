@@ -1,18 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "test_challenge_recovery_reads_browser_again_and_caches_only_success"
+community: "pathlib"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_challenge_recovery_reads_browser_again_and_caches_only_success
+  - community/pathlib
 ---
 
 # parametrize
 
 ## Connections
-- [[test_card_rejects_input_without_an_item_id()]] - `references` [EXTRACTED]
-- [[test_challenge_recovery_reads_browser_again_and_caches_only_success()]] - `references` [EXTRACTED]
-- [[test_extract_item_id_refuses_off_host_input()]] - `references` [EXTRACTED]
+- [[test_successful_collection_returns_selected_count()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_challenge_recovery_reads_browser_again_and_caches_only_success
+#graphify/code #graphify/EXTRACTED #community/pathlib

@@ -10,9 +10,9 @@ members: 5
 **Members:** 5 nodes
 
 ## Members
+- [[vllm-migration]] - document - docs/releases/vllm-migration.md
 - [[Контур]] - document - docs/releases/vllm-migration.md
 - [[Переход Price Radar на vLLM]] - document - docs/releases/vllm-migration.md
-- [[Порядок выпуска]] - document - docs/releases/vllm-migration.md
 - [[Проверки]] - document - docs/releases/vllm-migration.md
 - [[Фактический выпуск 2026-10-12]] - document - docs/releases/vllm-migration.md
 
@@ -27,4 +27,4 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes
-- [[Переход Price Radar на vLLM]] - degree 5, connects to 1 community
+- [[vllm-migration]] - degree 2, connects to 1 community

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "code"
-community: "raise_tool_error"
+community: "chrome_cdp.py"
 location: "L495"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/chrome_cdppy
 ---
 
 # probe_session()
@@ -21,6 +21,6 @@ tags:
 - [[chrome_cdp.py]] - `contains` [EXTRACTED]
 - [[cmd_doctor()]] - `calls` [INFERRED]
 - [[get_browser()]] - `calls` [EXTRACTED]
-- [[Добавлено_17]] - `references` [INFERRED]
+- [[Добавлено_18]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/raise_tool_error
+#graphify/code #graphify/EXTRACTED #community/chrome_cdppy

@@ -1,8 +1,8 @@
 ---
-source_file: "apps/gateway/src/gateway.test.ts"
+source_file: "apps/gateway/src/chat-context.test.ts"
 type: "code"
 community: "gateway/src/app.ts"
-location: "L6"
+location: "L3"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,6 +12,6 @@ tags:
 # apps
 
 ## Connections
-- [[gateway.test.ts]] - `contains` [EXTRACTED]
+- [[chat-context.test.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/gateway/src/appts

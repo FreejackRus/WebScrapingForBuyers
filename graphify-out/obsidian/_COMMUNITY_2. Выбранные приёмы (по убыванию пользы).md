@@ -33,7 +33,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 2 edges to [[_COMMUNITY_validateGroundedNarration]]
 - 1 edge to [[_COMMUNITY_CLAUDE]]
-- 1 edge to [[_COMMUNITY_packages_contracts_dist_index_product]]
+- 1 edge to [[_COMMUNITY_offer-assessment.ts]]
 
 ## Top bridge nodes
 - [[2.2 Карточка модели группировка предложений по артикулу]] - degree 3, connects to 2 communities

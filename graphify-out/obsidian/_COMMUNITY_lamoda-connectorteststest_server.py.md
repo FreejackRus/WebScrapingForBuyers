@@ -42,7 +42,7 @@ SORT file.name ASC
 ## Connections to other communities
 - 6 edges to [[_COMMUNITY__patch_graphql_response]]
 - 4 edges to [[_COMMUNITY_test_selfcheck_graphql_down_is_inconclusive]]
-- 2 edges to [[_COMMUNITY_transport__init__.py]]
+- 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_test_the_graphql_request_carries_a_referer_for_the_sku]]
 - 1 edge to [[_COMMUNITY_test_a_graphql_error_block_is_reported_verbatim]]
 - 1 edge to [[_COMMUNITY_test_a_non_200_carries_a_body_preview]]
@@ -50,9 +50,9 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY__no_cache_1]]
 - 1 edge to [[_COMMUNITY_test_card_rejects_input_without_a_sku]]
 - 1 edge to [[_COMMUNITY_test_the_card_reads_either_old_price_name]]
-- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_shape_reference.py]]
-- 1 edge to [[_COMMUNITY_json]]
+- 1 edge to [[_COMMUNITY_lamoda-connectorteststest_search_extractor_live_dom.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
+- 1 edge to [[_COMMUNITY_transport__init__.py]]
 
 ## Top bridge nodes
 - [[lamoda-connectorteststest_server.py]] - degree 37, connects to 13 communities

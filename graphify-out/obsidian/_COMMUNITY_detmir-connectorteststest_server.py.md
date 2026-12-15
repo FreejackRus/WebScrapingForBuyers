@@ -62,10 +62,10 @@ SORT file.name ASC
 - 1 edge to [[_COMMUNITY_test_parse_product_survives_a_non_dict_input]]
 - 1 edge to [[_COMMUNITY_test_no_search_tool_is_exposed]]
 - 1 edge to [[_COMMUNITY_detmir-connectorteststest_parser_live.py]]
-- 1 edge to [[_COMMUNITY_test_distribution_contract.py]]
+- 1 edge to [[_COMMUNITY_e2e_stdio_check.py]]
+- 1 edge to [[_COMMUNITY_chrome_cdp.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_pathlib]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
 
 ## Top bridge nodes
 - [[detmir-connectorteststest_server.py]] - degree 51, connects to 13 communities

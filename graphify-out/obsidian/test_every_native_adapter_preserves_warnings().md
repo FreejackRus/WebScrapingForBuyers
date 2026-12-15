@@ -1,19 +1,19 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_source_warnings.py"
 type: "code"
-community: "test_card_verification_records.py"
+community: "test_source_warnings.py"
 location: "L26"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_verification_recordspy
+  - community/test_source_warningspy
 ---
 
 # test_every_native_adapter_preserves_warnings()
 
 ## Connections
-- [[parametrize_8]] - `references` [EXTRACTED]
-- [[search()_4]] - `indirect_call` [INFERRED]
+- [[parametrize_20]] - `references` [EXTRACTED]
+- [[search()]] - `indirect_call` [INFERRED]
 - [[test_source_warnings.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_verification_recordspy
+#graphify/code #graphify/EXTRACTED #community/test_source_warningspy

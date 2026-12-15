@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/domain/origin-intent.ts"
 type: "code"
-community: "packages_contracts_dist_index"
+community: "offer-assessment.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/offer-assessmentts
 ---
 
 # origin-intent.ts
@@ -22,4 +22,4 @@ tags:
 - [[packages_contracts_dist_index_offer]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_product]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/code #graphify/EXTRACTED #community/offer-assessmentts

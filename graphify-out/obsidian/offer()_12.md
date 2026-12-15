@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/src/application/procurement-dialogue.test.ts"
+source_file: "apps/search/src/domain/price-anomaly.test.ts"
 type: "code"
-community: "procurement-dialogue.ts"
+community: "search-service.ts"
 location: "L6"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/procurement-dialoguets
+  - community/search-servicets
 ---
 
 # offer()
 
 ## Connections
-- [[procurement-dialogue.test.ts]] - `contains` [EXTRACTED]
+- [[price-anomaly.test.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/procurement-dialoguets
+#graphify/code #graphify/EXTRACTED #community/search-servicets

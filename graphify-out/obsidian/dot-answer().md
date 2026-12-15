@@ -1,12 +1,12 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/src/infrastructure/structured-narrator.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L515"
+community: "structured-narrator.ts"
+location: "L419"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/structured-narratorts
 ---
 
 # .answer()
@@ -15,12 +15,11 @@ tags:
 - [[dot-narrateWithRussianRetry()]] - `calls` [EXTRACTED]
 - [[CopilotChatAnswer]] - `references` [EXTRACTED]
 - [[CopilotChatInput]] - `references` [EXTRACTED]
-- [[OllamaAnalysisNarrator]] - `method` [EXTRACTED]
+- [[StructuredNarrator]] - `method` [EXTRACTED]
 - [[clip()]] - `calls` [EXTRACTED]
 - [[historyPayload()]] - `calls` [EXTRACTED]
 - [[parseAnswer()]] - `indirect_call` [INFERRED]
-- [[recording()]] - `calls` [INFERRED]
 - [[trustedContextPayload()]] - `calls` [EXTRACTED]
 - [[validateReturnedIds()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/structured-narratorts

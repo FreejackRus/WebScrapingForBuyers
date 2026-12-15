@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "code"
-community: "dns_selfcheck"
+community: "json"
 location: "L519"
 tags:
   - graphify/code
   - graphify/INFERRED
-  - community/dns_selfcheck
+  - community/json
 ---
 
 # dns_selfcheck()
@@ -17,8 +17,8 @@ tags:
 - [[DNS — proof-of-work challenge]] - `references` [INFERRED]
 - [[DnsSelfcheckResponse]] - `uses` [INFERRED]
 - [[Structural drift canary for DNS-Shop (tri-state). Renders one live search page…]] - `rationale_for` [EXTRACTED]
-- [[Tools available_18]] - `references` [INFERRED]
-- [[Tools available_19]] - `references` [INFERRED]
+- [[Tools available_4]] - `references` [INFERRED]
+- [[Tools available_16]] - `references` [INFERRED]
 - [[TransportDownError]] - `uses` [INFERRED]
 - [[_dns_selfcheck_impl()]] - `calls` [EXTRACTED]
 - [[dns_connectorserver.py]] - `contains` [EXTRACTED]
@@ -26,4 +26,4 @@ tags:
 - [[raise_tool_error()]] - `calls` [EXTRACTED]
 - [[Вердикт conditional go]] - `references` [INFERRED]
 
-#graphify/code #graphify/INFERRED #community/dns_selfcheck
+#graphify/code #graphify/INFERRED #community/json

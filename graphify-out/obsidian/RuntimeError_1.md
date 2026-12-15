@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "domtest.py"
+community: "_check_final_host"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/domtestpy
+  - community/_check_final_host
 ---
 
 # RuntimeError
 
 ## Connections
-- [[JsdomUnavailable]] - `inherits` [EXTRACTED]
+- [[NavBlocked]] - `inherits` [EXTRACTED]
+- [[NavigationPolicyError]] - `inherits` [EXTRACTED]
+- [[_CdpConnectTimeout]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/domtestpy
+#graphify/code #graphify/EXTRACTED #community/_check_final_host

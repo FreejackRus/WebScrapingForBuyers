@@ -1,20 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/server.py"
 type: "code"
-community: "_fetch_search"
-location: "L147"
+community: "taobao_connector/server.py"
+location: "L112"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_fetch_search
+  - community/taobao_connector/serverpy
 ---
 
 # _polite_wait()
 
 ## Connections
-- [[Space this source's requests out, and back off if it refused us.]] - `rationale_for` [EXTRACTED]
-- [[_fetch_card()]] - `calls` [EXTRACTED]
-- [[_fetch_search()]] - `calls` [EXTRACTED]
-- [[cian_connectorserver.py]] - `contains` [EXTRACTED]
+- [[Space this source's requests out, and back off if it refused us. Reads…_5]] - `rationale_for` [EXTRACTED]
+- [[_cdp_render()_1]] - `calls` [EXTRACTED]
+- [[taobao_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_fetch_search
+#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy

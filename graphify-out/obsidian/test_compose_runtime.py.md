@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_compose_runtime.py"
 type: "code"
-community: "transport/__init__.py"
+community: "test_handoff_liveness_consistency.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transport/__init__py
+  - community/test_handoff_liveness_consistencypy
 ---
 
 # test_compose_runtime.py
@@ -22,4 +22,4 @@ tags:
 - [[unittest_mock]] - `imports_from` [EXTRACTED]
 - [[yaml]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/test_handoff_liveness_consistencypy

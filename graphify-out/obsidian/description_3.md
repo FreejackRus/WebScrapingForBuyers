@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/server.json"
+source_file: ""
 type: "code"
-community: "server.json"
-location: "L4"
+community: "avito_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/serverjson
+  - community/avito_connector/serverpy
 ---
 
 # description
 
 ## Connections
-- [[server.json]] - `contains` [EXTRACTED]
+- [[avito_card()]] - `references` [EXTRACTED]
+- [[avito_search()_1]] - `references` [EXTRACTED]
+- [[avito_seller()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/serverjson
+#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy

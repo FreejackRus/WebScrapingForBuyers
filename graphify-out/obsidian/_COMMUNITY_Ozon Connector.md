@@ -1,24 +1,23 @@
 ---
 type: community
-cohesion: 0.22
-members: 9
+cohesion: 0.25
+members: 8
 ---
 
 # Ozon Connector
 
-**Cohesion:** 0.22 - loosely connected
-**Members:** 9 nodes
+**Cohesion:** 0.25 - loosely connected
+**Members:** 8 nodes
 
 ## Members
-- [[Gotchas_19]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Ozon Connector_1]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Prerequisite_1]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Source-of-truth caveat_1]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Sources of truth_3]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Tools available_11]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[When to use_17]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[Workflow_5]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
-- [[ru-marketplace-mcpskillsozon-connectorSKILL]] - document - mcp-servers/ru-marketplace-mcp/skills/ozon-connector/SKILL.md
+- [[Gotchas_7]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[Ozon Connector_1]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[Prerequisite_1]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[Source-of-truth caveat_1]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[Sources of truth_2]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[When to use_6]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[Workflow_4]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
+- [[dshskillsozon-connectorSKILL]] - document - mcp-servers/ru-marketplace-mcp/dsh/skills/ozon-connector/SKILL.md
 
 ## Live Query (requires Dataview plugin)
 
@@ -29,9 +28,7 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 1 edge to [[_COMMUNITY_success]]
-- 1 edge to [[_COMMUNITY_ozon_connectorserver.py]]
-- 1 edge to [[_COMMUNITY_compare_prices]]
+- 1 edge to [[_COMMUNITY_marketplace_sources]]
 
 ## Top bridge nodes
-- [[Tools available_11]] - degree 3, connects to 2 communities
-- [[Ozon Connector_1]] - degree 9, connects to 1 community
+- [[Ozon Connector_1]] - degree 9, connects to 2 communities

@@ -16,7 +16,7 @@ tags:
 - [[dot-askJson()]] - `method` [EXTRACTED]
 - [[dot-filterRelevance()_1]] - `method` [EXTRACTED]
 - [[dot-summarize()_1]] - `method` [EXTRACTED]
-- [[OllamaAnalysisNarrator]] - `implements` [EXTRACTED]
+- [[StructuredNarrator]] - `implements` [EXTRACTED]
 - [[ai-tools.test.ts]] - `imports` [EXTRACTED]
 - [[ai-tools.ts]] - `imports` [EXTRACTED]
 - [[analysis-narrator.ts]] - `contains` [EXTRACTED]
@@ -28,6 +28,6 @@ tags:
 - [[conversation.test.ts]] - `imports` [EXTRACTED]
 - [[grounded-narrator.test.ts]] - `imports` [EXTRACTED]
 - [[grounded-narrator.ts]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/analysis-narratorts

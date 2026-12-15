@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/runtime.py"
 type: "code"
-community: "run_server"
+community: "TransportConfig"
 location: "L108"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/TransportConfig
 ---
 
 # .is_loopback()
@@ -15,4 +15,4 @@ tags:
 - [[TransportConfig]] - `method` [EXTRACTED]
 - [[True when the HTTP bind host is reachable only from this machine.]] - `rationale_for` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/TransportConfig

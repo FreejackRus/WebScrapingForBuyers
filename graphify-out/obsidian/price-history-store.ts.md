@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/history/price-history-store.ts"
 type: "code"
-community: "watchlist-checker.ts"
+community: "citilink-agent.mjs"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/watchlist-checkerts
+  - community/citilink-agentmjs
 ---
 
 # price-history-store.ts
@@ -26,4 +26,4 @@ tags:
 - [[searchsrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[searchsrchttproutes.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts
+#graphify/code #graphify/EXTRACTED #community/citilink-agentmjs

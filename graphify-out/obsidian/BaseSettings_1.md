@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "functools"
+community: "avito_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/avito_connector/settingspy
 ---
 
 # BaseSettings
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[AvitoSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/avito_connector/settingspy

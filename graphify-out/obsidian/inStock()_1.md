@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[eval-search.mjs]] - `contains` [EXTRACTED]
-- [[run()_5]] - `indirect_call` [INFERRED]
+- [[run()_6]] - `indirect_call` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/eval-searchmjs

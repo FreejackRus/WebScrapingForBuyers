@@ -12,10 +12,10 @@ tags:
 # Taobao Connector
 
 ## Connections
-- [[DSH activation_23]] - `contains` [EXTRACTED]
-- [[Gotchas_23]] - `contains` [EXTRACTED]
-- [[Tools available_15]] - `contains` [EXTRACTED]
-- [[When to use_21]] - `contains` [EXTRACTED]
+- [[DSH activation_14]] - `contains` [EXTRACTED]
+- [[Gotchas_26]] - `contains` [EXTRACTED]
+- [[Tools available_18]] - `contains` [EXTRACTED]
+- [[When to use_24]] - `contains` [EXTRACTED]
 - [[ru-marketplace-mcpskillstaobao-connectorSKILL]] - `contains` [EXTRACTED]
 - [[sign()]] - `references` [INFERRED]
 

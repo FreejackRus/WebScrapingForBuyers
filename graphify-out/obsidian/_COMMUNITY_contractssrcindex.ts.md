@@ -1,13 +1,13 @@
 ---
 type: community
 cohesion: 0.04
-members: 51
+members: 52
 ---
 
 # contracts/src/index.ts
 
 **Cohesion:** 0.04 - loosely connected
-**Members:** 51 nodes
+**Members:** 52 nodes
 
 ## Members
 - [[2026-09-23 — live autocomplete из поисковиков]] - document - docs/PROJECT_CONTEXT.md
@@ -47,6 +47,7 @@ members: 51
 - [[SearchSourcesResponse]] - code - packages/contracts/src/index.ts
 - [[SessionUser]] - code - packages/contracts/src/index.ts
 - [[SourceCheck]] - code - packages/contracts/src/index.ts
+- [[SourceCheckOutcome]] - code - packages/contracts/src/index.ts
 - [[SourceHealth]] - code - packages/contracts/src/index.ts
 - [[SourceHealthReport]] - code - packages/contracts/src/index.ts
 - [[SourceState]] - code - packages/contracts/src/index.ts
@@ -72,8 +73,10 @@ SORT file.name ASC
 ## Connections to other communities
 - 3 edges to [[_COMMUNITY_CLAUDE]]
 - 2 edges to [[_COMMUNITY_Итерации]]
+- 1 edge to [[_COMMUNITY_searchsrcapp.ts]]
 
 ## Top bridge nodes
-- [[contractssrcindex.ts]] - degree 51, connects to 1 community
+- [[contractssrcindex.ts]] - degree 52, connects to 1 community
+- [[hasCurrentOfferData()]] - degree 3, connects to 1 community
 - [[2026-09-23 — live autocomplete из поисковиков]] - degree 2, connects to 1 community
 - [[2026-10-04 — история поиска пользователя]] - degree 2, connects to 1 community

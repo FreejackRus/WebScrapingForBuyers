@@ -1,20 +1,18 @@
 ---
-source_file: "apps/search/src/application/search-service.ts"
+source_file: "apps/search/src/infrastructure/sources/fallback-source-adapter.ts"
 type: "code"
-community: "card-verifiers.ts"
-location: "L93"
+community: "packages_contracts_dist_index"
+location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/card-verifiersts
+  - community/packages_contracts_dist_index
 ---
 
 # .constructor()
 
 ## Connections
-- [[CardVerifier]] - `references` [EXTRACTED]
-- [[PriceHistoryStore]] - `references` [EXTRACTED]
-- [[SearchService]] - `method` [EXTRACTED]
+- [[FallbackSourceAdapter]] - `method` [EXTRACTED]
 - [[SourceAdapter]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

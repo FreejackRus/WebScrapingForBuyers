@@ -1,20 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "avito_connector/server.py"
+community: "citilink_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/avito_connector/serverpy
+  - community/citilink_connector/serverpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[AvitoCardResponse]] - `inherits` [EXTRACTED]
-- [[AvitoSearchItemOut]] - `inherits` [EXTRACTED]
-- [[AvitoSearchResponse]] - `inherits` [EXTRACTED]
-- [[AvitoSellerOut]] - `inherits` [EXTRACTED]
-- [[AvitoSellerResponse]] - `inherits` [EXTRACTED]
+- [[CitilinkCardResponse]] - `inherits` [EXTRACTED]
+- [[CitilinkSearchItemOut]] - `inherits` [EXTRACTED]
+- [[CitilinkSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/avito_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

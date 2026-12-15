@@ -1,17 +1,17 @@
 ---
 type: community
 cohesion: 0.11
-members: 42
+members: 43
 ---
 
 # ProductIdentity
 
 **Cohesion:** 0.11 - loosely connected
-**Members:** 42 nodes
+**Members:** 43 nodes
 
 ## Members
-- [[Any_27]] - code
-- [[BaseModel_16]] - code
+- [[Any_26]] - code
+- [[BaseModel_14]] - code
 - [[Build identity evidence from typed upstream fields only. Free-form titles are…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[Conservative product and offer identity helpers.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[IdentityMatch]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
@@ -21,6 +21,7 @@ members: 42
 - [[ProductIdentity]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[Provenance for a time-varying marketplace offer.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[Return a valid GTIN-8121314, or empty for missinginvalid input.]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
+- [[WP1 — Evidence model]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_V2.0.0.md
 - [[_field()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[_text()_1]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[_variants()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
@@ -31,7 +32,7 @@ members: 42
 - [[normalize_identifier()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[normalize_model()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
 - [[normalize_mpn()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/identity.py
-- [[parametrize_38]] - code
+- [[parametrize_37]] - code
 - [[test_colour_alias_and_case_keep_variant_identity()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_identity.py
 - [[test_gtin_is_normalized_and_check_digit_validated()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_identity.py
 - [[test_gtin_mismatch_cannot_be_overruled_by_same_title()]] - code - mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_identity.py
@@ -61,17 +62,19 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 8 edges to [[_COMMUNITY_json]]
-- 5 edges to [[_COMMUNITY_test_card_verification_records.py]]
+- 7 edges to [[_COMMUNITY_json]]
 - 3 edges to [[_COMMUNITY_compare_connectormodels_output.py]]
-- 3 edges to [[_COMMUNITY_compare_verify_offer]]
+- 3 edges to [[_COMMUNITY_compare_prices]]
+- 3 edges to [[_COMMUNITY_test_card_verification_records.py]]
 - 2 edges to [[_COMMUNITY_MarketOffer]]
-- 2 edges to [[_COMMUNITY_v2.0 work packages]]
+- 2 edges to [[_COMMUNITY_types]]
+- 1 edge to [[_COMMUNITY_v2.0 work packages]]
+- 1 edge to [[_COMMUNITY_pydantic]]
 - 1 edge to [[_COMMUNITY_pytest]]
 
 ## Top bridge nodes
 - [[ProductIdentity]] - degree 25, connects to 6 communities
-- [[identity.py]] - degree 23, connects to 3 communities
-- [[OfferEvidence]] - degree 6, connects to 3 communities
+- [[identity.py]] - degree 23, connects to 5 communities
 - [[match_product_identity()]] - degree 22, connects to 2 communities
 - [[identity_from_mapping()]] - degree 14, connects to 2 communities
+- [[OfferEvidence]] - degree 6, connects to 2 communities

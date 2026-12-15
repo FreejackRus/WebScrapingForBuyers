@@ -37,14 +37,13 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY__FakeResponse]]
 - 3 edges to [[_COMMUNITY_fake_fetch]]
 - 2 edges to [[_COMMUNITY_test_search_rejects_a_malformed_location_id]]
+- 2 edges to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_test_search_maps_non_json_to_parser_drift]]
 - 1 edge to [[_COMMUNITY_test_fetch_debug_never_leaks_tier1_exception_secrets]]
 - 1 edge to [[_COMMUNITY__no_cache_2]]
 - 1 edge to [[_COMMUNITY_test_selfcheck_maps_a_block_to_inconclusive_never_drift]]
-- 1 edge to [[_COMMUNITY_json]]
 - 1 edge to [[_COMMUNITY_pytest]]
 - 1 edge to [[_COMMUNITY_shape_signature]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
 
 ## Top bridge nodes
-- [[avito-connectorteststest_server.py]] - degree 39, connects to 12 communities
+- [[avito-connectorteststest_server.py]] - degree 39, connects to 11 communities

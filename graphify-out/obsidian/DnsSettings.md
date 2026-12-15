@@ -12,8 +12,8 @@ tags:
 # DnsSettings
 
 ## Connections
-- [[BaseSettings_4]] - `inherits` [EXTRACTED]
+- [[BaseSettings_6]] - `inherits` [EXTRACTED]
 - [[dns_connectorsettings.py]] - `contains` [EXTRACTED]
-- [[get_settings()_5]] - `calls` [EXTRACTED]
+- [[get_settings()_6]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/functools

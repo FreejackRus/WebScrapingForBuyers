@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/store/history.test.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # analysis/store/history.test.ts
@@ -14,8 +14,8 @@ tags:
 ## Connections
 - [[ChatMessage]] - `imports` [EXTRACTED]
 - [[analysisstoreindex.ts]] - `imports_from` [EXTRACTED]
-- [[chatHistory()_1]] - `imports` [EXTRACTED]
+- [[chatHistory()]] - `imports` [EXTRACTED]
 - [[message()]] - `contains` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

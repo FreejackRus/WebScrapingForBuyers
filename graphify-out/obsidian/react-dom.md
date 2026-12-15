@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/package.json"
 type: "concept"
-community: "useUserStore"
+community: "packages_contracts_dist_index"
 location: "L17"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/packages_contracts_dist_index
 ---
 
 # react-dom
@@ -26,4 +26,4 @@ tags:
 - [[webpackage.json]] - `imports` [EXTRACTED]
 - [[workspaceuiindex.test.tsx]] - `imports_from` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/useUserStore
+#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index

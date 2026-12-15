@@ -12,7 +12,7 @@ tags:
 # test_run_one_selfcheck_reads_dict_and_model_responses()
 
 ## Connections
-- [[parametrize_33]] - `references` [EXTRACTED]
+- [[parametrize_29]] - `references` [EXTRACTED]
 - [[selfcheck()]] - `indirect_call` [INFERRED]
 - [[test_cli.py]] - `contains` [EXTRACTED]
 

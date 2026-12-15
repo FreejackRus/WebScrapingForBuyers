@@ -1,12 +1,12 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/lamoda-connector/src/lamoda_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "rationale"
-community: "lamoda_connector/server.py"
-location: "L242"
+community: "json"
+location: "L324"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/lamoda_connector/serverpy
+  - community/json
 ---
 
 # Map one extracted tile onto the wire shape, parsing prices in Python. Accepts…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_search_item_from_tile()_3]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/lamoda_connector/serverpy
+#graphify/rationale #graphify/EXTRACTED #community/json

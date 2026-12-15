@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
 type: "rationale"
-community: "raise_tool_error"
-location: "L551"
+community: "chrome_cdp.py"
+location: "L553"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/raise_tool_error
+  - community/chrome_cdppy
 ---
 
 # Count page targets via the CDP HTTP endpoint (no websocket needed).
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[_raw_page_count()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/raise_tool_error
+#graphify/rationale #graphify/EXTRACTED #community/chrome_cdppy

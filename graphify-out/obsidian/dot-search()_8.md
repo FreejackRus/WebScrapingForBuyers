@@ -1,27 +1,18 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
+source_file: "apps/search/src/app.test.ts"
 type: "code"
-community: "mcp-marketplace-adapter.ts"
-location: "L347"
+community: "packages_contracts_dist_index"
+location: "L336"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-marketplace-adapterts
+  - community/packages_contracts_dist_index
 ---
 
 # .search()
 
 ## Connections
-- [[dot-collect()]] - `calls` [EXTRACTED]
-- [[dot-retryArticle()]] - `calls` [EXTRACTED]
-- [[McpMarketplaceAdapter]] - `method` [EXTRACTED]
-- [[assessOffer()]] - `calls` [EXTRACTED]
-- [[isOfferInItScope()]] - `calls` [EXTRACTED]
-- [[isUnrequestedConsumablePart()]] - `calls` [EXTRACTED]
-- [[mergeUniqueOffers()]] - `calls` [EXTRACTED]
-- [[preferRelevantOffers()]] - `calls` [EXTRACTED]
-- [[presentMarketplaceError()]] - `calls` [EXTRACTED]
-- [[wildcardArticleOf()]] - `calls` [EXTRACTED]
-- [[withRawFound()]] - `calls` [EXTRACTED]
+- [[dot-search()_8]] - `calls` [EXTRACTED]
+- [[RealTestSource]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

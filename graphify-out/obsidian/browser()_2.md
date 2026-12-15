@@ -1,19 +1,24 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_browser_handoff.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/compare-connector/tests/test_browser_handoff.py"
 type: "code"
-community: "browser"
-location: "L19"
+community: "taobao"
+location: "L20"
 tags:
   - graphify/code
-  - graphify/EXTRACTED
-  - community/browser
+  - graphify/INFERRED
+  - community/taobao
 ---
 
 # browser()
 
 ## Connections
-- [[fixture_20]] - `references` [EXTRACTED]
-- [[mcp-coreteststest_browser_handoff.py]] - `contains` [EXTRACTED]
-- [[open_page()_3]] - `indirect_call` [INFERRED]
+- [[TTLCache]] - `uses` [INFERRED]
+- [[compare-connectorteststest_browser_handoff.py]] - `contains` [EXTRACTED]
+- [[current_url()]] - `indirect_call` [INFERRED]
+- [[evaluate()_3]] - `contains` [EXTRACTED]
+- [[fixture_13]] - `references` [EXTRACTED]
+- [[open_page()_1]] - `indirect_call` [INFERRED]
+- [[reveal()]] - `indirect_call` [INFERRED]
+- [[taobao()]] - `indirect_call` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/browser
+#graphify/code #graphify/INFERRED #community/taobao

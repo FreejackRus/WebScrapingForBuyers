@@ -12,7 +12,7 @@ tags:
 # _as_dict()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Return ``value`` when it is a dict, else an empty dict. SSR fields drift…]] - `rationale_for` [EXTRACTED]
 - [[_empty_product_shell()]] - `calls` [EXTRACTED]
 - [[_rating_from_snippets()]] - `calls` [EXTRACTED]

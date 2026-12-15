@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/lamoda-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/citilink-connector/SKILL.md"
 type: "document"
-community: "Lamoda Connector"
-location: "L18"
+community: "Citilink Connector"
+location: "L17"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Lamoda_Connector
+  - community/Citilink_Connector
 ---
 
 # Tools available
 
 ## Connections
-- [[Lamoda Connector]] - `contains` [EXTRACTED]
-- [[lamoda_selfcheck()]] - `references` [INFERRED]
+- [[Citilink Connector]] - `contains` [EXTRACTED]
+- [[citilink_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/Lamoda_Connector
+#graphify/document #graphify/EXTRACTED #community/Citilink_Connector

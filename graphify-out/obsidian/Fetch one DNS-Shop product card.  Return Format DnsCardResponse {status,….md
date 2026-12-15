@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/dns-connector/src/dns_connector/server.py"
 type: "rationale"
-community: "dns_card"
+community: "json"
 location: "L448"
 tags:
   - graphify/rationale
   - graphify/EXTRACTED
-  - community/dns_card
+  - community/json
 ---
 
 # Fetch one DNS-Shop product card. ## Return Format DnsCardResponse: {status,…
@@ -14,4 +14,4 @@ tags:
 ## Connections
 - [[dns_card()]] - `rationale_for` [EXTRACTED]
 
-#graphify/rationale #graphify/EXTRACTED #community/dns_card
+#graphify/rationale #graphify/EXTRACTED #community/json

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/marketplace-connector/src/marketplace_connector/cli.py"
 type: "code"
-community: "cmd_doctor"
+community: "json"
 location: "L307"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/cmd_doctor
+  - community/json
 ---
 
 # _run_one_selfcheck()
@@ -18,4 +18,4 @@ tags:
 - [[cli.py]] - `contains` [EXTRACTED]
 - [[cmd_doctor()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/cmd_doctor
+#graphify/code #graphify/EXTRACTED #community/json

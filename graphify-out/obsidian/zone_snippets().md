@@ -12,7 +12,7 @@ tags:
 # zone_snippets()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Raw ``data-zone-data`` payloads of the SERP's productSnippet zones. Document…]] - `rationale_for` [EXTRACTED]
 - [[_iter_tags()]] - `calls` [EXTRACTED]
 - [[parse_zone_items()]] - `calls` [EXTRACTED]

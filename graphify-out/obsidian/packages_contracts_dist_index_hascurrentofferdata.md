@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "packages_contracts_dist_index"
+community: "search-service.ts"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/packages_contracts_dist_index
+  - community/search-servicets
 ---
 
 # packages_contracts_dist_index_hascurrentofferdata
@@ -17,7 +17,9 @@ tags:
 - [[price-history.ts]] - `imports` [EXTRACTED]
 - [[procurement-dialogue.ts]] - `imports` [EXTRACTED]
 - [[procurement-rank.ts]] - `imports` [EXTRACTED]
+- [[quality-eval.ts]] - `imports` [EXTRACTED]
 - [[search-service.ts]] - `imports` [EXTRACTED]
+- [[source-monitor.ts]] - `imports` [EXTRACTED]
 - [[watch-compare.ts]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/packages_contracts_dist_index
+#graphify/concept #graphify/EXTRACTED #community/search-servicets

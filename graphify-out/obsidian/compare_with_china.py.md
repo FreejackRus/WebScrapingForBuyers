@@ -15,7 +15,7 @@ tags:
 - [[Compare a product across Russian marketplaces and Taobao side by side. uv run…]] - `rationale_for` [EXTRACTED]
 - [[asyncio]] - `imports` [EXTRACTED]
 - [[compare_connectorserver.py]] - `imports_from` [EXTRACTED]
-- [[main()_28]] - `contains` [EXTRACTED]
+- [[main()_8]] - `contains` [EXTRACTED]
 - [[sys]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/json

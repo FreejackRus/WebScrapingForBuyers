@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/src/infrastructure/vllm-analysis-narrator.ts"
+source_file: "apps/search/src/infrastructure/sources/storefront-distributor-adapter.ts"
 type: "code"
-community: "analysis/package.json"
-location: "L25"
+community: "storefront-distributor-adapter.ts"
+location: "L256"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/packagejson
+  - community/storefront-distributor-adapterts
 ---
 
 # .constructor()
 
 ## Connections
-- [[VllmAnalysisNarrator]] - `method` [EXTRACTED]
+- [[StorefrontDistributorAdapter]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/packagejson
+#graphify/code #graphify/EXTRACTED #community/storefront-distributor-adapterts

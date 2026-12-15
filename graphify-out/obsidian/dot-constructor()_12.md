@@ -1,17 +1,18 @@
 ---
-source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
+source_file: "apps/search/src/infrastructure/sources/blocked-source-cooldown-adapter.ts"
 type: "code"
-community: "mcp-marketplace-adapter.ts"
-location: "L340"
+community: "packages_contracts_dist_index"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp-marketplace-adapterts
+  - community/packages_contracts_dist_index
 ---
 
 # .constructor()
 
 ## Connections
-- [[McpMarketplaceAdapter]] - `method` [EXTRACTED]
+- [[BlockedSourceCooldownAdapter]] - `method` [EXTRACTED]
+- [[SourceAdapter]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts
+#graphify/code #graphify/EXTRACTED #community/packages_contracts_dist_index

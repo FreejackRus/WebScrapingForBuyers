@@ -30,7 +30,6 @@ tags:
 - [[conversation.test.ts]] - `imports_from` [EXTRACTED]
 - [[grounded-narrator.test.ts]] - `imports_from` [EXTRACTED]
 - [[grounded-narrator.ts]] - `imports_from` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index]] - `imports_from` [EXTRACTED]
 - [[packages_contracts_dist_index_chatintent]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_chatturn]] - `imports` [EXTRACTED]
@@ -39,5 +38,6 @@ tags:
 - [[packages_contracts_dist_index_product]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_searchsnapshot]] - `imports` [EXTRACTED]
 - [[packages_contracts_dist_index_userrole]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports_from` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/analysis-narratorts

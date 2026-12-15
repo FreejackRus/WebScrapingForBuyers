@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[dot-search()_2]] - `calls` [EXTRACTED]
 - [[b2b-distributor-adapter.ts]] - `imports` [EXTRACTED]
-- [[matchKind()]] - `calls` [EXTRACTED]
+- [[matchKind()_1]] - `calls` [EXTRACTED]
 - [[netlab-client.test.ts]] - `imports` [EXTRACTED]
 - [[netlab-client.ts]] - `contains` [EXTRACTED]
 - [[netlabAuthenticate()]] - `calls` [EXTRACTED]

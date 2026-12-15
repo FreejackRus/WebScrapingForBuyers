@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "ru-marketplace-mcp"
+community: "Configuration"
 location: "L959"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/ru-marketplace-mcp
+  - community/Configuration
 ---
 
 # Configuration
@@ -21,4 +21,4 @@ tags:
 - [[stdio()]] - `references` [INFERRED]
 - [[taobao()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/ru-marketplace-mcp
+#graphify/document #graphify/INFERRED #community/Configuration

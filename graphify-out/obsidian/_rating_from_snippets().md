@@ -12,7 +12,7 @@ tags:
 # _rating_from_snippets()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[_as_dict()]] - `calls` [EXTRACTED]
 - [[_first_dict()]] - `calls` [EXTRACTED]
 - [[parse_card()]] - `calls` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "concept"
-community: "json"
+community: "ozon_connector/server.py"
 tags:
   - graphify/concept
   - graphify/EXTRACTED
-  - community/json
+  - community/ozon_connector/serverpy
 ---
 
 # datetime
@@ -28,4 +28,4 @@ tags:
 - [[wb_connectorserver.py]] - `imports` [EXTRACTED]
 - [[yandex_connectorserver.py]] - `imports` [EXTRACTED]
 
-#graphify/concept #graphify/EXTRACTED #community/json
+#graphify/concept #graphify/EXTRACTED #community/ozon_connector/serverpy

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "aliexpress_selfcheck"
+community: "detmir_connector/server.py"
 location: "L446"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - community/detmir_connector/serverpy
 ---
 
 # Traps and refusals worth their own section
@@ -17,4 +17,4 @@ tags:
 - [[The Ozon seller-details refusal (v1.1.0)]] - `contains` [EXTRACTED]
 - [[The Wildberries search trap]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/EXTRACTED #community/detmir_connector/serverpy

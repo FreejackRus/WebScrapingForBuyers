@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_card_rejects_input_without_a_sku"
+community: "test_cli.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_card_rejects_input_without_a_sku
+  - community/test_clipy
 ---
 
 # parametrize
 
 ## Connections
-- [[test_card_rejects_input_without_a_sku()]] - `references` [EXTRACTED]
+- [[test_install_rejects_extra_arguments_and_unknown_flags()]] - `references` [EXTRACTED]
+- [[test_invalid_doctor_arguments_fail_before_any_checks()]] - `references` [EXTRACTED]
+- [[test_run_one_selfcheck_reads_dict_and_model_responses()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_card_rejects_input_without_a_sku
+#graphify/code #graphify/EXTRACTED #community/test_clipy

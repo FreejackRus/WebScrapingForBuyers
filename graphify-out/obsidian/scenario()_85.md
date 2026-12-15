@@ -1,19 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_helpers.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
 type: "code"
-community: "test_helpers.py"
-location: "L739"
+community: "test_ozon_search_reports_actionable_cdp_block"
+location: "L420"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_helperspy
+  - graphify/EXTRACTED
+  - community/test_ozon_search_reports_actionable_cdp_block
 ---
 
 # scenario()
 
 ## Connections
-- [[fake_safe_get_text()_2]] - `indirect_call` [INFERRED]
-- [[no_wait()_2]] - `indirect_call` [INFERRED]
-- [[test_wb_search_handles_v9_shape_drift_by_falling_back()]] - `contains` [EXTRACTED]
+- [[blocked_fetch()]] - `indirect_call` [INFERRED]
+- [[test_ozon_search_reports_actionable_cdp_block()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_helperspy
+#graphify/code #graphify/EXTRACTED #community/test_ozon_search_reports_actionable_cdp_block

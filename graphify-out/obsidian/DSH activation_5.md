@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/dns-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/megamarket-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L62"
+community: "DNS-Shop Connector"
+location: "L60"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/DNS-Shop_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[DNS-Shop Connector]] - `contains` [EXTRACTED]
+- [[Megamarket Connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/DNS-Shop_Connector

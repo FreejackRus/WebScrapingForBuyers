@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/watchlist.ts"
 type: "code"
-community: "gateway/src/app.ts"
+community: "WatchlistStore"
 location: "L11"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/gateway/src/appts
+  - community/WatchlistStore
 ---
 
 # NewWatch
@@ -15,4 +15,4 @@ tags:
 - [[gatewaysrcapp.ts]] - `imports` [EXTRACTED]
 - [[watchlist.ts]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/gateway/src/appts
+#graphify/code #graphify/EXTRACTED #community/WatchlistStore

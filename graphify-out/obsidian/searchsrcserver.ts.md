@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/server.ts"
 type: "code"
-community: "identity/src/app.ts"
+community: "packages_service_kit_dist_index"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/identity/src/appts
+  - community/packages_service_kit_dist_index
 ---
 
 # search/src/server.ts
@@ -17,4 +17,4 @@ tags:
 - [[packages_service_kit_dist_index_listenservice]] - `imports` [EXTRACTED]
 - [[searchsrcapp.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/identity/src/appts
+#graphify/code #graphify/EXTRACTED #community/packages_service_kit_dist_index

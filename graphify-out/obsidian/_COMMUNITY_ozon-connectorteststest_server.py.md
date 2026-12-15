@@ -44,22 +44,22 @@ SORT file.name ASC
 
 ## Connections to other communities
 - 7 edges to [[_COMMUNITY__run]]
-- 6 edges to [[_COMMUNITY_json]]
+- 5 edges to [[_COMMUNITY_json]]
 - 4 edges to [[_COMMUNITY_test_ozon_selfcheck_includes_runtime_identity]]
 - 4 edges to [[_COMMUNITY__patch_tier1]]
 - 2 edges to [[_COMMUNITY_test_cache_is_keyed_by_canonical_path_not_raw_input]]
 - 2 edges to [[_COMMUNITY_test_cdp_fetch_json_times_out_open_page_and_releases_lock]]
+- 2 edges to [[_COMMUNITY_pathlib]]
 - 1 edge to [[_COMMUNITY_test_fetch_composer_reports_cdp_navigation_block_as_blocked]]
 - 1 edge to [[_COMMUNITY_test_fetch_composer_times_out_blocking_curl_and_falls_back_to_cdp]]
 - 1 edge to [[_COMMUNITY_test_sync_curl_get_closes_non_context_manager_response]]
 - 1 edge to [[_COMMUNITY_test_fetch_composer_does_not_cache_a_block]]
 - 1 edge to [[_COMMUNITY_test_ozon_search_reports_actionable_cdp_block]]
 - 1 edge to [[_COMMUNITY_test_tier1_proxy_is_passed_as_an_argument_not_an_env_var]]
-- 1 edge to [[_COMMUNITY_test_search_parser_live.py]]
-- 1 edge to [[_COMMUNITY_test_distribution_contract.py]]
+- 1 edge to [[_COMMUNITY_e2e_stdio_check.py]]
 - 1 edge to [[_COMMUNITY_pytest]]
-- 1 edge to [[_COMMUNITY_transport__init__.py]]
-- 1 edge to [[_COMMUNITY_pathlib]]
+- 1 edge to [[_COMMUNITY_pydantic]]
+- 1 edge to [[_COMMUNITY_ozon_connectorserver.py]]
 
 ## Top bridge nodes
 - [[ozon-connectorteststest_server.py]] - degree 55, connects to 17 communities

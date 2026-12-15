@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/avito-connector/tests/test_server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/http_tier.py"
 type: "code"
-community: "_FakeResponse"
-location: "L444"
+community: "transport/__init__.py"
+location: "L92"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/_FakeResponse
+  - community/transport/__init__py
 ---
 
 # .__init__()
 
 ## Connections
-- [[_FakeResponse]] - `method` [EXTRACTED]
+- [[dot-__init__()_5]] - `calls` [EXTRACTED]
+- [[BodyTooLargeError]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/_FakeResponse
+#graphify/code #graphify/EXTRACTED #community/transport/__init__py

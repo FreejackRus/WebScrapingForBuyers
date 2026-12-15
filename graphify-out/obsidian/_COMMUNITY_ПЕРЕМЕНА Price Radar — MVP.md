@@ -25,7 +25,8 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 2 edges to [[_COMMUNITY_SourceAdapter]]
+- 1 edge to [[_COMMUNITY_packages_contracts_dist_index]]
+- 1 edge to [[_COMMUNITY_searchsrcapp.ts]]
 - 1 edge to [[_COMMUNITY_README]]
 
 ## Top bridge nodes

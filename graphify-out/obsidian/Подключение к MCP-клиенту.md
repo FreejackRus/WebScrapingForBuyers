@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/README.md"
 type: "document"
-community: "ru-marketplace-mcp"
+community: "marketplace_sources"
 location: "L87"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/ru-marketplace-mcp
+  - community/marketplace_sources
 ---
 
 # Подключение к MCP-клиенту
@@ -16,4 +16,4 @@ tags:
 - [[ru-marketplace-mcp_1]] - `contains` [EXTRACTED]
 - [[Только нужные площадки `MARKETPLACE_SOURCES`]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/ru-marketplace-mcp
+#graphify/document #graphify/EXTRACTED #community/marketplace_sources

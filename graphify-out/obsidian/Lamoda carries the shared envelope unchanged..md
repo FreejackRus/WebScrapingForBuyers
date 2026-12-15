@@ -12,6 +12,6 @@ tags:
 # Lamoda carries the shared envelope unchanged.
 
 ## Connections
-- [[MetaOut_10]] - `rationale_for` [EXTRACTED]
+- [[MetaOut_8]] - `rationale_for` [EXTRACTED]
 
 #graphify/rationale #graphify/EXTRACTED #community/lamoda_connector/serverpy

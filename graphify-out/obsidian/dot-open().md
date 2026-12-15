@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/mcp-marketplace-adapter.ts"
 type: "code"
-community: "card-verifiers.ts"
+community: "mcp-marketplace-adapter.ts"
 location: "L312"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/card-verifiersts
+  - community/mcp-marketplace-adapterts
 ---
 
 # .open()
@@ -15,4 +15,4 @@ tags:
 - [[dot-connect()]] - `calls` [EXTRACTED]
 - [[MarketplaceMcpClient]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/card-verifiersts
+#graphify/code #graphify/EXTRACTED #community/mcp-marketplace-adapterts

@@ -34,12 +34,13 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 4 edges to [[_COMMUNITY_chrome_cdp.py]]
+- 3 edges to [[_COMMUNITY_chrome_cdp.py]]
 - 2 edges to [[_COMMUNITY_PageLike]]
-- 2 edges to [[_COMMUNITY__sync_curl_get]]
+- 2 edges to [[_COMMUNITY__parse_search_items]]
+- 1 edge to [[_COMMUNITY__check_final_host]]
 
 ## Top bridge nodes
-- [[_RawCdpPage]] - degree 13, connects to 2 communities
+- [[_RawCdpPage]] - degree 13, connects to 3 communities
 - [[dot-close()_2]] - degree 4, connects to 1 community
 - [[dot-evaluate()_1]] - degree 4, connects to 1 community
 - [[_evaluate_expression()]] - degree 3, connects to 1 community

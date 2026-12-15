@@ -1,17 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.2.0.md"
+source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "[2.2.0] — 2026-09-11"
-location: "L33"
+community: "Fixed"
+location: "L1814"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/220__2026-09-11
+  - community/Fixed
 ---
 
 # Changed
 
 ## Connections
-- [[v2.2.0]] - `contains` [EXTRACTED]
+- [[MarketOffer]] - `references` [INFERRED]
+- [[1.2.0 — 2026-07-28 (English)]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/220__2026-09-11
+#graphify/document #graphify/EXTRACTED #community/Fixed

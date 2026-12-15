@@ -1,17 +1,17 @@
 ---
-source_file: "apps/analysis/src/domain/narration-error.ts"
+source_file: "apps/search/src/infrastructure/sources/card-verifiers.ts"
 type: "code"
-community: "ollama-analysis-narrator.ts"
-location: "L20"
+community: "card-verifiers.ts"
+location: "L132"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ollama-analysis-narratorts
+  - community/card-verifiersts
 ---
 
 # .constructor()
 
 ## Connections
-- [[NarrationError]] - `method` [EXTRACTED]
+- [[StorefrontCardVerifier]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ollama-analysis-narratorts
+#graphify/code #graphify/EXTRACTED #community/card-verifiersts

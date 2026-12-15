@@ -1,18 +1,21 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/package.json"
+source_file: "apps/identity/package.json"
 type: "code"
-community: "ru-marketplace-mcp/package.json"
-location: "L7"
+community: "identity/package.json"
+location: "L13"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ru-marketplace-mcp/packagejson
+  - community/identity/packagejson
 ---
 
 # dependencies
 
 ## Connections
-- [[jsdom]] - `contains` [EXTRACTED]
-- [[ru-marketplace-mcppackage.json]] - `contains` [EXTRACTED]
+- [[@fastifycookie]] - `contains` [EXTRACTED]
+- [[@peremenacontracts_6]] - `contains` [EXTRACTED]
+- [[@peremenaservice-kit_6]] - `contains` [EXTRACTED]
+- [[fastify_6]] - `contains` [EXTRACTED]
+- [[identitypackage.json]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ru-marketplace-mcp/packagejson
+#graphify/code #graphify/EXTRACTED #community/identity/packagejson

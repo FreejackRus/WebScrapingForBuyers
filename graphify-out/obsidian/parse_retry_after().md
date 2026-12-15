@@ -12,14 +12,14 @@ tags:
 # parse_retry_after()
 
 ## Connections
-- [[Fixed_20]] - `references` [INFERRED]
+- [[Fixed_18]] - `references` [INFERRED]
 - [[Parse a Retry-After header into a delay in seconds, or None. The header is…]] - `rationale_for` [EXTRACTED]
 - [[http.py]] - `contains` [EXTRACTED]
 - [[mcp_core__init__.py]] - `imports` [EXTRACTED]
 - [[test_parse_retry_after_absent_or_junk_is_none()]] - `calls` [EXTRACTED]
 - [[test_parse_retry_after_never_returns_a_non_finite_or_negative_delay()]] - `calls` [EXTRACTED]
 - [[test_parse_retry_after_reads_seconds()]] - `calls` [EXTRACTED]
-- [[Исправлено_15]] - `references` [INFERRED]
+- [[Исправлено_13]] - `references` [INFERRED]
 - [[Ключевые изменения выпуска]] - `references` [INFERRED]
 
 #graphify/code #graphify/EXTRACTED #community/Fixed

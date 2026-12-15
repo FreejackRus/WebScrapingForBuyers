@@ -1,17 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
+source_file: "mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v2.1.0.md"
 type: "document"
-community: "Changelog"
-location: "L861"
+community: "_check_final_host"
+location: "L5"
 tags:
   - graphify/document
-  - graphify/EXTRACTED
-  - community/Changelog
+  - graphify/INFERRED
+  - community/_check_final_host
 ---
 
 # Added
 
 ## Connections
-- [[1.5.1 — 2026-08-16]] - `contains` [EXTRACTED]
+- [[_check_final_host()]] - `references` [INFERRED]
+- [[compare_prices()]] - `references` [INFERRED]
+- [[v2.1.0]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Changelog
+#graphify/document #graphify/INFERRED #community/_check_final_host

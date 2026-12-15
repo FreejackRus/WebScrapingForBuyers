@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/work/v2-research/security.md"
 type: "document"
-community: "chrome_cdp.py"
+community: "v2.0.0 Security / privacy research"
 location: "L34"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/chrome_cdppy
+  - community/v200_Security_/_privacy_research
 ---
 
 # S1 — MPStats error redaction bypass (confirmed)
@@ -15,4 +15,4 @@ tags:
 - [[TransportDownError]] - `references` [INFERRED]
 - [[v2.0.0 Security  privacy research]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/chrome_cdppy
+#graphify/document #graphify/EXTRACTED #community/v200_Security_/_privacy_research

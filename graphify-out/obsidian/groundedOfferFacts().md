@@ -15,7 +15,7 @@ tags:
 - [[grounded-narration.test.ts]] - `imports` [EXTRACTED]
 - [[grounded-narration.ts]] - `contains` [EXTRACTED]
 - [[isExtractive()]] - `calls` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `imports` [EXTRACTED]
+- [[structured-narrator.ts]] - `imports` [EXTRACTED]
 - [[trustedContextPayload()]] - `calls` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/grounded-narrationts

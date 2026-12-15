@@ -1,17 +1,17 @@
 ---
-source_file: "apps/gateway/src/resilience.test.ts"
+source_file: "mcp-servers/ru-marketplace-mcp/server.json"
 type: "code"
-community: "resilience.test.ts"
-location: "L12"
+community: "server.json"
+location: "L16"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/resiliencetestts
+  - community/serverjson
 ---
 
 # servers
 
 ## Connections
-- [[resilience.test.ts]] - `contains` [EXTRACTED]
+- [[io.modelcontextprotocol.registrypublisher-provided]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/resiliencetestts
+#graphify/code #graphify/EXTRACTED #community/serverjson

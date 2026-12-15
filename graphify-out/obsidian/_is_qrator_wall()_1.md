@@ -12,7 +12,7 @@ tags:
 # _is_qrator_wall()
 
 ## Connections
-- [[Any_17]] - `references` [EXTRACTED]
+- [[Any_30]] - `references` [EXTRACTED]
 - [[dns_connectorserver.py]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/json

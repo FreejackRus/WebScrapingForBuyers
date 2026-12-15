@@ -1,17 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "megamarket_connector/server.py"
+community: "json"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/json
 ---
 
 # min_length
 
 ## Connections
-- [[megamarket_card()]] - `references` [EXTRACTED]
-- [[megamarket_search()_1]] - `references` [EXTRACTED]
+- [[dns_card()]] - `references` [EXTRACTED]
+- [[dns_search()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/json

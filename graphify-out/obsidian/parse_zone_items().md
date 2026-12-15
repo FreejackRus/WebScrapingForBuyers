@@ -12,7 +12,7 @@ tags:
 # parse_zone_items()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Search rows from the first-screen snippet payloads (no collections needed).…]] - `rationale_for` [EXTRACTED]
 - [[_absolute_url()]] - `calls` [EXTRACTED]
 - [[_additional_price()]] - `calls` [EXTRACTED]

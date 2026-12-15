@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/server.py"
 type: "code"
-community: "citilink_card"
+community: "citilink_connector/server.py"
 location: "L105"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/citilink_card
+  - community/citilink_connector/serverpy
 ---
 
 # _polite_wait()
@@ -16,4 +16,4 @@ tags:
 - [[_cdp_render()]] - `calls` [EXTRACTED]
 - [[citilink_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/citilink_card
+#graphify/code #graphify/EXTRACTED #community/citilink_connector/serverpy

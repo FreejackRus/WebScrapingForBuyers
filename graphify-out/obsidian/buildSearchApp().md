@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/app.ts"
 type: "code"
-community: "SourceAdapter"
+community: "search/src/app.ts"
 location: "L25"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/search/src/appts
 ---
 
 # buildSearchApp()
@@ -30,4 +30,4 @@ tags:
 - [[searchRoutes()]] - `indirect_call` [INFERRED]
 - [[Подключение реального источника]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/search/src/appts

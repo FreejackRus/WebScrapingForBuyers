@@ -12,6 +12,6 @@ tags:
 # Phase 2 — Recon
 
 ## Connections
-- [[Workflow_2]] - `contains` [EXTRACTED]
+- [[Workflow_1]] - `contains` [EXTRACTED]
 
 #graphify/document #graphify/EXTRACTED #community/Prototyping_Variants

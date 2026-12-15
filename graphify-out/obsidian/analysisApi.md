@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/entities/analysis/api/index.ts"
 type: "code"
-community: "offers/ui/index.tsx"
+community: "useUserStore"
 location: "L5"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/offers/ui/indextsx
+  - community/useUserStore
 ---
 
 # analysisApi
@@ -19,4 +19,4 @@ tags:
 - [[offer-carduiindex.tsx]] - `imports` [EXTRACTED]
 - [[offersuiindex.tsx]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/offers/ui/indextsx
+#graphify/code #graphify/EXTRACTED #community/useUserStore

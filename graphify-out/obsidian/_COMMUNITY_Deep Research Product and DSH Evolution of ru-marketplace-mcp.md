@@ -1,13 +1,13 @@
 ---
 type: community
-cohesion: 0.13
-members: 15
+cohesion: 0.12
+members: 16
 ---
 
 # Deep Research: Product and DSH Evolution of ru-marketplace-mcp
 
-**Cohesion:** 0.13 - loosely connected
-**Members:** 15 nodes
+**Cohesion:** 0.12 - loosely connected
+**Members:** 16 nodes
 
 ## Members
 - [[1. Status Quo Confidence High]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
@@ -21,6 +21,7 @@ members: 15
 - [[Executive Summary]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
 - [[Methodology]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
 - [[Source Extracts]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
+- [[TL;DR]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
 - [[1 Model Context Protocol Tools]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
 - [[2 Repository release and runtime surface]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
 - [[3 Architecture and tests]] - document - mcp-servers/ru-marketplace-mcp/docs/research/DEEP_RESEARCH_MARKETPLACE_MCP.md
@@ -34,9 +35,10 @@ SORT file.name ASC
 ```
 
 ## Connections to other communities
-- 3 edges to [[_COMMUNITY_compare_prices]]
+- 3 edges to [[_COMMUNITY_marketplace_sources]]
+- 1 edge to [[_COMMUNITY_compare_prices]]
 
 ## Top bridge nodes
-- [[Deep Research Product and DSH Evolution of ru-marketplace-mcp]] - degree 11, connects to 1 community
+- [[TL;DR]] - degree 3, connects to 2 communities
 - [[4. Implemented Action Plan]] - degree 2, connects to 1 community
 - [[Executive Summary]] - degree 2, connects to 1 community

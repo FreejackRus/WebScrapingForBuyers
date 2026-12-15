@@ -12,9 +12,9 @@ tags:
 # NetlabPriceFeedAdapter
 
 ## Connections
-- [[dot-articlesFor()]] - `method` [EXTRACTED]
-- [[dot-constructor()_9]] - `method` [EXTRACTED]
-- [[dot-load()_2]] - `method` [EXTRACTED]
+- [[dot-articlesFor()_1]] - `method` [EXTRACTED]
+- [[dot-constructor()_7]] - `method` [EXTRACTED]
+- [[dot-load()_1]] - `method` [EXTRACTED]
 - [[dot-search()_4]] - `method` [EXTRACTED]
 - [[SourceAdapter]] - `implements` [EXTRACTED]
 - [[b2b-distributor-adapter.test.ts]] - `imports` [EXTRACTED]

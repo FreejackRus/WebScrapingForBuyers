@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_handoff_liveness_consistency.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_review_regressions.py"
 type: "code"
-community: "transport/__init__.py"
-location: "L24"
+community: "test_review_regressions.py"
+location: "L18"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/transport/__init__py
+  - community/test_review_regressionspy
 ---
 
 # browser()
 
 ## Connections
-- [[fixture_21]] - `references` [EXTRACTED]
+- [[fixture_19]] - `references` [EXTRACTED]
 - [[open_page()_4]] - `indirect_call` [INFERRED]
-- [[test_handoff_liveness_consistency.py]] - `contains` [EXTRACTED]
+- [[test_review_regressions.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/transport/__init__py
+#graphify/code #graphify/EXTRACTED #community/test_review_regressionspy

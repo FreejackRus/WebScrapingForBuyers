@@ -1,18 +1,18 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/yandex-connector/src/yandex_connector/server.py"
 type: "code"
-community: "json"
+community: "pydantic"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/json
+  - community/pydantic
 ---
 
 # yandex_connector/server.py
 
 ## Connections
-- [[MetaOut_9]] - `imports` [EXTRACTED]
+- [[MetaOut_7]] - `imports` [EXTRACTED]
 - [[Yandex Market MCP connector. Yandex Market exposes no usable JSON API —…]] - `rationale_for` [EXTRACTED]
 - [[YandexCardResponse]] - `imports` [EXTRACTED]
 - [[YandexProduct]] - `imports` [EXTRACTED]
@@ -25,7 +25,7 @@ tags:
 - [[_fetch_html_cdp()]] - `contains` [EXTRACTED]
 - [[_guard_parse_status()]] - `contains` [EXTRACTED]
 - [[_guard_values_drift()]] - `contains` [EXTRACTED]
-- [[_proxy()_3]] - `contains` [EXTRACTED]
+- [[_proxy()_4]] - `contains` [EXTRACTED]
 - [[_to_product()]] - `contains` [EXTRACTED]
 - [[asyncio]] - `imports` [EXTRACTED]
 - [[browser_handoff.py]] - `imports_from` [EXTRACTED]
@@ -53,7 +53,7 @@ tags:
 - [[yandex_connector__init__.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connectormodels_output.py]] - `imports_from` [EXTRACTED]
 - [[yandex_connectorsettings.py]] - `imports_from` [EXTRACTED]
-- [[yandex_search()]] - `contains` [EXTRACTED]
+- [[yandex_search()_1]] - `contains` [EXTRACTED]
 - [[yandex_selfcheck()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/json
+#graphify/code #graphify/EXTRACTED #community/pydantic

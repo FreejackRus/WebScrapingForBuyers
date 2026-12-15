@@ -1,12 +1,12 @@
 ---
 source_file: "apps/search/src/infrastructure/sources/demo-source-adapter.ts"
 type: "code"
-community: "SourceAdapter"
+community: "storefront-distributor-adapter.ts"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/SourceAdapter
+  - community/storefront-distributor-adapterts
 ---
 
 # demo-source-adapter.ts
@@ -26,4 +26,4 @@ tags:
 - [[searchsrcapp.ts]] - `imports_from` [EXTRACTED]
 - [[source-adapter.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/SourceAdapter
+#graphify/code #graphify/EXTRACTED #community/storefront-distributor-adapterts

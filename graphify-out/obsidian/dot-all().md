@@ -1,12 +1,12 @@
 ---
 source_file: "apps/gateway/src/watchlist.ts"
 type: "code"
-community: "WatchlistStore"
+community: "watchlist-checker.ts"
 location: "L63"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/WatchlistStore
+  - community/watchlist-checkerts
 ---
 
 # .all()
@@ -15,4 +15,4 @@ tags:
 - [[WatchlistStore]] - `method` [EXTRACTED]
 - [[startWatchlistScheduler()]] - `calls` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/WatchlistStore
+#graphify/code #graphify/EXTRACTED #community/watchlist-checkerts

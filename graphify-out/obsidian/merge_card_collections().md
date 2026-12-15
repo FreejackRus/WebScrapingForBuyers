@@ -12,7 +12,7 @@ tags:
 # merge_card_collections()
 
 ## Connections
-- [[Any_26]] - `references` [EXTRACTED]
+- [[Any_25]] - `references` [EXTRACTED]
 - [[Merge every top-level collection patch on a product page. A populated entry is…]] - `rationale_for` [EXTRACTED]
 - [[_is_empty()]] - `calls` [EXTRACTED]
 - [[_iter_patches()]] - `calls` [EXTRACTED]

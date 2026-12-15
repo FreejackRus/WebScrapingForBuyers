@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/docs/ANTI_BOT.md"
 type: "document"
-community: "aliexpress_selfcheck"
+community: "Anti-bot reality, source by source"
 location: "L564"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/aliexpress_selfcheck
+  - community/Anti-bot_reality_source_by_source
 ---
 
 # AliExpress (added 2026-08-20)
@@ -15,4 +15,4 @@ tags:
 - [[Anti-bot reality, source by source]] - `contains` [EXTRACTED]
 - [[aliexpress_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/EXTRACTED #community/aliexpress_selfcheck
+#graphify/document #graphify/EXTRACTED #community/Anti-bot_reality_source_by_source

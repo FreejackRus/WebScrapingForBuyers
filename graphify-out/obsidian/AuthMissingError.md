@@ -12,7 +12,7 @@ tags:
 # AuthMissingError
 
 ## Connections
-- [[dot-__init__()_27]] - `method` [EXTRACTED]
+- [[dot-__init__()_26]] - `method` [EXTRACTED]
 - [[ConnectorError]] - `inherits` [EXTRACTED]
 - [[classify_http_error()]] - `calls` [EXTRACTED]
 - [[errors.py]] - `contains` [EXTRACTED]

@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "ozon_connector/server.py"
+community: "process.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/ozon_connector/serverpy
+  - community/processpy
 ---
 
 # TimeoutError
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[_SyncCallTimeout]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/ozon_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/processpy

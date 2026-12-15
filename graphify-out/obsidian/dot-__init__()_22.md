@@ -1,18 +1,18 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/transport/browser_handoff.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/stdio_probe.py"
 type: "code"
-community: "Внешние подходы: native vision, challenge UX, browser-резильентность"
-location: "L52"
+community: "StdioProbe"
+location: "L29"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/Внешние_подходы_native_vision_challenge_UX_browser-резильентность
+  - community/StdioProbe
 ---
 
 # .__init__()
 
 ## Connections
-- [[dot-__init__()_22]] - `calls` [EXTRACTED]
-- [[HandoffBusyError]] - `method` [EXTRACTED]
+- [[dot-_start_readers()]] - `calls` [EXTRACTED]
+- [[StdioProbe]] - `method` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/Внешние_подходы_native_vision_challenge_UX_browser-резильентность
+#graphify/code #graphify/EXTRACTED #community/StdioProbe

@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/src/wb_connector/settings.py"
 type: "code"
-community: "functools"
+community: "wb_connector/settings.py"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/wb_connector/settingspy
 ---
 
 # wb_connector/settings.py
@@ -23,4 +23,4 @@ tags:
 - [[wb-connectorteststest_settings_secrets.py]] - `imports_from` [EXTRACTED]
 - [[wb_connectorserver.py]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/wb_connector/settingspy

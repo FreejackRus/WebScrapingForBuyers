@@ -16,7 +16,7 @@ tags:
 - [[StorefrontCardVerifier]] - `calls` [EXTRACTED]
 - [[card-verifiers.ts]] - `imports_from` [EXTRACTED]
 - [[ozonCardFacts()]] - `imports` [EXTRACTED]
-- [[payload]] - `contains` [EXTRACTED]
+- [[payload_1]] - `contains` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 - [[schemaOrgCardFacts()]] - `calls` [EXTRACTED]
 

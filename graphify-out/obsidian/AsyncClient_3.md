@@ -1,16 +1,18 @@
 ---
 source_file: ""
 type: "code"
-community: "test_http_tier.py"
+community: "TransportDownError"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/test_http_tierpy
+  - community/TransportDownError
 ---
 
 # AsyncClient
 
 ## Connections
-- [[make_client()_1]] - `references` [EXTRACTED]
+- [[build_client()]] - `references` [EXTRACTED]
+- [[get_text_budgeted()]] - `references` [EXTRACTED]
+- [[get_text_with_retries()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/test_http_tierpy
+#graphify/code #graphify/EXTRACTED #community/TransportDownError

@@ -1,18 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/taobao-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/aliexpress-connector/SKILL.md"
 type: "document"
-community: "Taobao Connector"
-location: "L18"
+community: "AliExpress connector"
+location: "L16"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Taobao_Connector
+  - community/AliExpress_connector
 ---
 
 # Tools available
 
 ## Connections
-- [[Taobao Connector]] - `contains` [EXTRACTED]
-- [[taobao_selfcheck()]] - `references` [INFERRED]
+- [[AliExpress connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Taobao_Connector
+#graphify/document #graphify/EXTRACTED #community/AliExpress_connector

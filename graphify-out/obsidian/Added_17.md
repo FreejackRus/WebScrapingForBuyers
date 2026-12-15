@@ -1,12 +1,12 @@
 ---
 source_file: "mcp-servers/ru-marketplace-mcp/CHANGELOG.md"
 type: "document"
-community: "raise_tool_error"
+community: "lamoda_connector/server.py"
 location: "L1767"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/raise_tool_error
+  - community/lamoda_connector/serverpy
 ---
 
 # Added
@@ -25,4 +25,4 @@ tags:
 - [[taobao_card()]] - `references` [INFERRED]
 - [[taobao_selfcheck()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/raise_tool_error
+#graphify/document #graphify/INFERRED #community/lamoda_connector/serverpy

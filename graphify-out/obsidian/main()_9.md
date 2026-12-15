@@ -1,19 +1,22 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/cian-connector/src/cian_connector/__main__.py"
+source_file: "mcp-servers/ru-marketplace-mcp/scripts/e2e_stdio_check_docker.py"
 type: "code"
-community: "run_server"
-location: "L20"
+community: "test_stdio_probe.py"
+location: "L79"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/run_server
+  - community/test_stdio_probepy
 ---
 
 # main()
 
 ## Connections
-- [[Run the server on the transport selected by the environment (stdio default)._2]] - `rationale_for` [EXTRACTED]
-- [[cian_connector__main__.py]] - `contains` [EXTRACTED]
-- [[run_server()]] - `calls` [INFERRED]
+- [[e2e_stdio_check_docker.py]] - `contains` [EXTRACTED]
+- [[probe()_1]] - `calls` [EXTRACTED]
+- [[test_docker_probe_rejects_call_errors()]] - `calls` [EXTRACTED]
+- [[test_docker_probe_rejects_wrong_or_missing_versions()]] - `calls` [EXTRACTED]
+- [[test_docker_probe_requires_expected_version_before_starting()]] - `calls` [EXTRACTED]
+- [[test_docker_timeout_attempts_container_removal()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/run_server
+#graphify/code #graphify/EXTRACTED #community/test_stdio_probepy

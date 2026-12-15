@@ -1,26 +1,17 @@
 ---
 source_file: ""
 type: "code"
-community: "resilience.py"
+community: "firewall_pow.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/resiliencepy
+  - community/firewall_powpy
 ---
 
 # Any
 
 ## Connections
-- [[_type_tag()]] - `references` [EXTRACTED]
-- [[_walk_shape()]] - `references` [EXTRACTED]
-- [[coerce_int()]] - `references` [EXTRACTED]
-- [[coerce_price()]] - `references` [EXTRACTED]
-- [[coerce_rating()]] - `references` [EXTRACTED]
-- [[deep_first()]] - `references` [EXTRACTED]
-- [[first_present()]] - `references` [EXTRACTED]
-- [[flatten_text()]] - `references` [EXTRACTED]
-- [[price_from_texts()]] - `references` [EXTRACTED]
-- [[selfcheck_entry()]] - `references` [EXTRACTED]
-- [[shape_signature()]] - `references` [EXTRACTED]
+- [[challenge_jwt_from_get_body()]] - `references` [EXTRACTED]
+- [[verified_from_verify_body()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/resiliencepy
+#graphify/code #graphify/EXTRACTED #community/firewall_powpy

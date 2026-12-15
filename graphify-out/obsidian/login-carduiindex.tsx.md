@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/widgets/user/login-card/ui/index.tsx"
 type: "code"
-community: "useUserStore"
+community: "system-health/ui/index.tsx"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/useUserStore
+  - community/system-health/ui/indextsx
 ---
 
 # login-card/ui/index.tsx
@@ -20,4 +20,4 @@ tags:
 - [[react]] - `imports_from` [EXTRACTED]
 - [[useLogin()]] - `imports` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/useUserStore
+#graphify/code #graphify/EXTRACTED #community/system-health/ui/indextsx

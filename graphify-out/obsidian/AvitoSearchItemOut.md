@@ -12,7 +12,7 @@ tags:
 # AvitoSearchItemOut
 
 ## Connections
-- [[BaseModel_3]] - `inherits` [EXTRACTED]
+- [[BaseModel_2]] - `inherits` [EXTRACTED]
 - [[_items()_2]] - `uses` [INFERRED]
 - [[avito_connectormodels_output.py]] - `contains` [EXTRACTED]
 - [[avito_connectorserver.py]] - `imports` [EXTRACTED]

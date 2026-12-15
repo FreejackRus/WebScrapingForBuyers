@@ -1,12 +1,12 @@
 ---
 source_file: "apps/analysis/src/application/analyze.ts"
 type: "code"
-community: "compare-models.ts"
+community: "analysis/src/app.ts"
 location: "L679"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare-modelsts
+  - community/analysis/src/appts
 ---
 
 # answerCopilot()
@@ -26,4 +26,4 @@ tags:
 - [[sanitizeAnalysisResult()]] - `calls` [EXTRACTED]
 - [[Прежняя модель (2026-09-29 — 2026-10-05)]] - `references` [INFERRED]
 
-#graphify/code #graphify/EXTRACTED #community/compare-modelsts
+#graphify/code #graphify/EXTRACTED #community/analysis/src/appts

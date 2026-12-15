@@ -1,18 +1,21 @@
 ---
 source_file: ""
 type: "code"
-community: "megamarket_connector/server.py"
+community: "cian_connector/server.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/megamarket_connector/serverpy
+  - community/cian_connector/serverpy
 ---
 
 # BaseModel
 
 ## Connections
-- [[MegamarketCardResponse]] - `inherits` [EXTRACTED]
-- [[MegamarketSearchItemOut]] - `inherits` [EXTRACTED]
-- [[MegamarketSearchResponse]] - `inherits` [EXTRACTED]
+- [[CianAgentOut]] - `inherits` [EXTRACTED]
+- [[CianCardResponse]] - `inherits` [EXTRACTED]
+- [[CianMetroOut]] - `inherits` [EXTRACTED]
+- [[CianPriceChangeOut]] - `inherits` [EXTRACTED]
+- [[CianSearchItemOut]] - `inherits` [EXTRACTED]
+- [[CianSearchResponse]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/megamarket_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/cian_connector/serverpy

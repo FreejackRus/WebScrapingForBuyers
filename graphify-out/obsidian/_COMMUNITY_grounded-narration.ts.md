@@ -36,12 +36,12 @@ SORT file.name ASC
 ## Connections to other communities
 - 5 edges to [[_COMMUNITY_packages_contracts_dist_index]]
 - 3 edges to [[_COMMUNITY_analysis-narrator.ts]]
-- 3 edges to [[_COMMUNITY_ollama-analysis-narrator.ts]]
+- 3 edges to [[_COMMUNITY_structured-narrator.ts]]
 - 2 edges to [[_COMMUNITY_validateGroundedNarration]]
-- 1 edge to [[_COMMUNITY_SourceAdapter]]
+- 1 edge to [[_COMMUNITY_offersuiindex.tsx]]
 - 1 edge to [[_COMMUNITY_analyze.ts]]
 
 ## Top bridge nodes
-- [[grounded-narration.ts]] - degree 22, connects to 5 communities
+- [[grounded-narration.ts]] - degree 22, connects to 6 communities
 - [[groundedNarrationProblem()]] - degree 8, connects to 3 communities
 - [[groundedOfferFacts()]] - degree 5, connects to 2 communities

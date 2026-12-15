@@ -1,21 +1,20 @@
 ---
-source_file: "apps/analysis/scripts/compare-models.ts"
+source_file: "scripts/backup-state.py"
 type: "code"
-community: "compare-models.ts"
-location: "L181"
+community: "backup-state.py"
+location: "L90"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/compare-modelsts
+  - community/backup-statepy
 ---
 
 # main()
 
 ## Connections
-- [[compare-models.ts]] - `contains` [EXTRACTED]
-- [[cyrillicShare()]] - `calls` [EXTRACTED]
-- [[evaluate()_1]] - `calls` [EXTRACTED]
-- [[hasInfraLeak()]] - `calls` [EXTRACTED]
-- [[percentile()]] - `calls` [EXTRACTED]
+- [[backup-state.py]] - `contains` [EXTRACTED]
+- [[capture()_14]] - `calls` [EXTRACTED]
+- [[restore()]] - `calls` [EXTRACTED]
+- [[verified()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/compare-modelsts
+#graphify/code #graphify/EXTRACTED #community/backup-statepy

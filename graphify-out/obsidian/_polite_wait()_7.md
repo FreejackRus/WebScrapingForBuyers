@@ -1,19 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/taobao-connector/src/taobao_connector/server.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/megamarket-connector/src/megamarket_connector/server.py"
 type: "code"
-community: "taobao_connector/server.py"
-location: "L112"
+community: "log_event"
+location: "L126"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/taobao_connector/serverpy
+  - community/log_event
 ---
 
 # _polite_wait()
 
 ## Connections
-- [[Space this source's requests out, and back off if it refused us. Reads…_6]] - `rationale_for` [EXTRACTED]
-- [[_cdp_render()_2]] - `calls` [EXTRACTED]
-- [[taobao_connectorserver.py]] - `contains` [EXTRACTED]
+- [[Space this source's requests out, and back off if it refused us. Reads…_7]] - `rationale_for` [EXTRACTED]
+- [[_attempt()_3]] - `calls` [EXTRACTED]
+- [[_final_catalog_url()]] - `calls` [EXTRACTED]
+- [[megamarket_connectorserver.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/taobao_connector/serverpy
+#graphify/code #graphify/EXTRACTED #community/log_event

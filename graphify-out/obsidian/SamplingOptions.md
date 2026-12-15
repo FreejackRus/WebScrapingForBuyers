@@ -1,8 +1,8 @@
 ---
-source_file: "apps/analysis/src/infrastructure/ollama-analysis-narrator.ts"
+source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
 community: "compare-models.ts"
-location: "L332"
+location: "L22"
 tags:
   - graphify/code
   - graphify/EXTRACTED
@@ -12,7 +12,6 @@ tags:
 # SamplingOptions
 
 ## Connections
-- [[compare-models.ts]] - `imports` [EXTRACTED]
-- [[ollama-analysis-narrator.ts]] - `contains` [EXTRACTED]
+- [[compare-models.ts]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/compare-modelsts

@@ -11,10 +11,10 @@ members: 24
 
 ## Members
 - [[Adapt ``ozon_search`` results. This adapter was previously written blind — Ozon…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
-- [[Added_16]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Added_15]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Coerce a marketplace price into a float, or ``None`` when there isn't one.…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
 - [[Coerce a ratingreview count, tolerating 24 086 отзывов-style text. Parity…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
-- [[Fixed_20]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Fixed_18]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Other_1]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Parse a Retry-After header into a delay in seconds, or None. The header is…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/mcp-core/src/mcp_core/http.py
 - [[Read Ozon's stock hint, e.g. осталось 3 шт. Only a positive statement counts…]] - rationale - mcp-servers/ru-marketplace-mcp/packages/compare-connector/src/compare_connector/server.py
@@ -30,8 +30,8 @@ members: 24
 - [[test_parse_retry_after_absent_or_junk_is_none()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_http.py
 - [[test_parse_retry_after_never_returns_a_non_finite_or_negative_delay()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_http.py
 - [[test_parse_retry_after_reads_seconds()]] - code - mcp-servers/ru-marketplace-mcp/packages/mcp-core/tests/test_http.py
-- [[Добавлено_15]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
-- [[Исправлено_15]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Добавлено_13]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
+- [[Исправлено_13]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 - [[Ключевые изменения выпуска]] - document - mcp-servers/ru-marketplace-mcp/docs/releases/RELEASE_NOTES_v1.4.0.md
 - [[Прочее_1]] - document - mcp-servers/ru-marketplace-mcp/CHANGELOG.md
 
@@ -49,15 +49,15 @@ SORT file.name ASC
 - 3 edges to [[_COMMUNITY_resilience.py]]
 - 3 edges to [[_COMMUNITY_TransportDownError]]
 - 2 edges to [[_COMMUNITY_MarketOffer]]
-- 2 edges to [[_COMMUNITY_test_live_payload_contract.py]]
+- 2 edges to [[_COMMUNITY__posted_at]]
 - 1 edge to [[_COMMUNITY_ssr.py]]
 - 1 edge to [[_COMMUNITY_Any]]
 - 1 edge to [[_COMMUNITY_Changelog]]
 - 1 edge to [[_COMMUNITY_RELEASE NOTES — v1.4.0 (2026-08-08)]]
 
 ## Top bridge nodes
-- [[Fixed_20]] - degree 11, connects to 6 communities
+- [[Fixed_18]] - degree 11, connects to 6 communities
 - [[Ключевые изменения выпуска]] - degree 8, connects to 5 communities
-- [[Исправлено_15]] - degree 5, connects to 3 communities
+- [[Исправлено_13]] - degree 5, connects to 3 communities
 - [[_search_ozon()]] - degree 7, connects to 2 communities
 - [[parse_retry_after()]] - degree 9, connects to 1 community

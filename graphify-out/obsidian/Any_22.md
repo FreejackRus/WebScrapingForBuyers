@@ -1,19 +1,16 @@
 ---
 source_file: ""
 type: "code"
-community: "PageLike"
+community: "process.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/PageLike
+  - community/processpy
 ---
 
 # Any
 
 ## Connections
-- [[dot-evaluate()_2]] - `references` [EXTRACTED]
-- [[dot-evaluate()_1]] - `references` [EXTRACTED]
-- [[_handoff_jpeg()]] - `references` [EXTRACTED]
-- [[capture_owned_viewport()]] - `references` [EXTRACTED]
+- [[worker_process_kwargs()]] - `references` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/PageLike
+#graphify/code #graphify/EXTRACTED #community/processpy

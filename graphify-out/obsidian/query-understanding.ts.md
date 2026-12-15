@@ -14,7 +14,7 @@ tags:
 ## Connections
 - [[brandsIn()]] - `imports` [EXTRACTED]
 - [[canonicalBrand()]] - `imports` [EXTRACTED]
-- [[compact()_2]] - `contains` [EXTRACTED]
+- [[compact()_1]] - `contains` [EXTRACTED]
 - [[inferCategory()]] - `imports` [EXTRACTED]
 - [[mergeUnderstanding()]] - `contains` [EXTRACTED]
 - [[needsUnderstanding()]] - `contains` [EXTRACTED]

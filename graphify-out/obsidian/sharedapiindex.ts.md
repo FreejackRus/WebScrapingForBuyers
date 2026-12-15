@@ -1,12 +1,12 @@
 ---
 source_file: "apps/web/src/shared/api/index.ts"
 type: "code"
-community: "analysis/store/index.ts"
+community: "useUserStore"
 location: "L1"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/analysis/store/indexts
+  - community/useUserStore
 ---
 
 # shared/api/index.ts
@@ -24,4 +24,4 @@ tags:
 - [[userapiindex.ts]] - `imports_from` [EXTRACTED]
 - [[watchlistapiindex.ts]] - `imports_from` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/analysis/store/indexts
+#graphify/code #graphify/EXTRACTED #community/useUserStore

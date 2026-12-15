@@ -12,7 +12,7 @@ tags:
 # ozon()
 
 ## Connections
-- [[offer()_5]] - `calls` [EXTRACTED]
+- [[offer()_4]] - `calls` [EXTRACTED]
 - [[test_relevance_warnings_reach_the_response()]] - `contains` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/offer

@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[netlab-client.ts]] - `imports_from` [EXTRACTED]
-- [[product_1]] - `contains` [EXTRACTED]
+- [[product_2]] - `contains` [EXTRACTED]
 - [[ref_vitest]] - `imports_from` [EXTRACTED]
 - [[searchNetlab()]] - `imports` [EXTRACTED]
 

@@ -1,20 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/detmir-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/dns-connector/SKILL.md"
 type: "document"
-community: "compare_prices"
-location: "L98"
+community: "DNS-Shop Connector"
+location: "L62"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/compare_prices
+  - community/DNS-Shop_Connector
 ---
 
 # DSH activation
 
 ## Connections
-- [[Detsky Mir Connector]] - `contains` [EXTRACTED]
+- [[DNS-Shop Connector]] - `contains` [EXTRACTED]
 - [[compare_prices()]] - `references` [INFERRED]
 - [[compare_sources()]] - `references` [INFERRED]
 - [[marketplace_sources()]] - `references` [INFERRED]
 
-#graphify/document #graphify/INFERRED #community/compare_prices
+#graphify/document #graphify/INFERRED #community/DNS-Shop_Connector

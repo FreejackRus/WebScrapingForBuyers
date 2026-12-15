@@ -1,11 +1,11 @@
 ---
 source_file: ""
 type: "code"
-community: "functools"
+community: "yandex_connector/settings.py"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/yandex_connector/settingspy
 ---
 
 # BaseSettings
@@ -13,4 +13,4 @@ tags:
 ## Connections
 - [[YandexSettings]] - `inherits` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/yandex_connector/settingspy

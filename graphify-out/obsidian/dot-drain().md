@@ -13,7 +13,7 @@ tags:
 
 ## Connections
 - [[dot-flush()]] - `calls` [EXTRACTED]
-- [[dot-schedule()_1]] - `calls` [EXTRACTED]
+- [[dot-schedule()]] - `calls` [EXTRACTED]
 - [[dot-write()]] - `calls` [EXTRACTED]
 - [[WatchlistStore]] - `method` [EXTRACTED]
 

@@ -1,18 +1,21 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/scripts/routing_eval.py"
+source_file: "apps/analysis/scripts/compare-models.ts"
 type: "code"
-community: "mcp_wire.py"
-location: "L77"
+community: "compare-models.ts"
+location: "L179"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/mcp_wirepy
+  - community/compare-modelsts
 ---
 
 # main()
 
 ## Connections
-- [[evaluate()]] - `calls` [EXTRACTED]
-- [[routing_eval.py]] - `contains` [EXTRACTED]
+- [[compare-models.ts]] - `contains` [EXTRACTED]
+- [[cyrillicShare()]] - `calls` [EXTRACTED]
+- [[evaluate()_1]] - `calls` [EXTRACTED]
+- [[hasInfraLeak()]] - `calls` [EXTRACTED]
+- [[percentile()]] - `calls` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/mcp_wirepy
+#graphify/code #graphify/EXTRACTED #community/compare-modelsts

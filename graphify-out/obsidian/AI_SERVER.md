@@ -12,6 +12,7 @@ tags:
 # AI_SERVER.md
 
 ## Connections
+- [[DEEPSEEK_HARNESS]] - `references` [EXTRACTED]
 - [[README]] - `references` [EXTRACTED]
 - [[vllm-migration]] - `references` [EXTRACTED]
 - [[Сервер локальной LLM]] - `contains` [EXTRACTED]

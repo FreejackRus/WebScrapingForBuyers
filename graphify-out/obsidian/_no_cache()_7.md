@@ -13,6 +13,6 @@ tags:
 
 ## Connections
 - [[aliexpress-connectorteststest_server.py]] - `contains` [EXTRACTED]
-- [[fixture_25]] - `references` [EXTRACTED]
+- [[fixture_23]] - `references` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/aliexpress-connector/tests/test_serverpy

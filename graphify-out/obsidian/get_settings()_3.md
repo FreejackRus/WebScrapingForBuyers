@@ -1,19 +1,20 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/citilink-connector/src/citilink_connector/settings.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/src/ozon_connector/settings.py"
 type: "code"
-community: "functools"
-location: "L29"
+community: "ozon_connector/settings.py"
+location: "L73"
 tags:
   - graphify/code
   - graphify/EXTRACTED
-  - community/functools
+  - community/ozon_connector/settingspy
 ---
 
 # get_settings()
 
 ## Connections
-- [[CitilinkSettings]] - `calls` [EXTRACTED]
-- [[citilink_connectorserver.py]] - `imports` [EXTRACTED]
-- [[citilink_connectorsettings.py]] - `contains` [EXTRACTED]
+- [[OzonSettings]] - `calls` [EXTRACTED]
+- [[_ozon_selfcheck_impl()]] - `calls` [EXTRACTED]
+- [[ozon_connectorserver.py]] - `imports` [EXTRACTED]
+- [[ozon_connectorsettings.py]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/EXTRACTED #community/functools
+#graphify/code #graphify/EXTRACTED #community/ozon_connector/settingspy

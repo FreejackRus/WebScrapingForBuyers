@@ -12,7 +12,7 @@ tags:
 # IdentityMatch
 
 ## Connections
-- [[BaseModel_16]] - `inherits` [EXTRACTED]
+- [[BaseModel_14]] - `inherits` [EXTRACTED]
 - [[identity.py]] - `contains` [EXTRACTED]
 - [[match_product_identity()]] - `calls` [EXTRACTED]
 

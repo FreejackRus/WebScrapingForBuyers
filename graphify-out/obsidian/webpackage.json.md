@@ -27,6 +27,6 @@ tags:
 - [[typescript_11]] - `imports` [EXTRACTED]
 - [[version_9]] - `contains` [EXTRACTED]
 - [[vite_1]] - `imports` [EXTRACTED]
-- [[zustand_1]] - `imports` [EXTRACTED]
+- [[zustand]] - `imports` [EXTRACTED]
 
 #graphify/code #graphify/EXTRACTED #community/web/packagejson

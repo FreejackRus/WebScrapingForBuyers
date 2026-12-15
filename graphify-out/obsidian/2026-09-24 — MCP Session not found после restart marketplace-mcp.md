@@ -1,12 +1,12 @@
 ---
 source_file: "docs/PROJECT_CONTEXT.md"
 type: "document"
-community: "dns_card"
-location: "L742"
+community: "mcp-marketplace-adapter.ts"
+location: "L743"
 tags:
   - graphify/document
   - graphify/INFERRED
-  - community/dns_card
+  - community/mcp-marketplace-adapterts
 ---
 
 # 2026-09-24 — MCP Session not found после restart marketplace-mcp
@@ -17,4 +17,4 @@ tags:
 - [[dns_search()]] - `references` [INFERRED]
 - [[Итерации]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/INFERRED #community/dns_card
+#graphify/document #graphify/INFERRED #community/mcp-marketplace-adapterts

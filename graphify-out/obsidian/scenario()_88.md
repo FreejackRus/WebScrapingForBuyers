@@ -1,19 +1,19 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/packages/wb-connector/tests/test_storefront_search.py"
+source_file: "mcp-servers/ru-marketplace-mcp/packages/ozon-connector/tests/test_server.py"
 type: "code"
-community: "test_wb_search_storefront_does_not_fall_back_to_search_goods"
-location: "L114"
+community: "test_tier1_proxy_is_passed_as_an_argument_not_an_env_var"
+location: "L903"
 tags:
   - graphify/code
-  - graphify/INFERRED
-  - community/test_wb_search_storefront_does_not_fall_back_to_search_goods
+  - graphify/EXTRACTED
+  - community/test_tier1_proxy_is_passed_as_an_argument_not_an_env_var
 ---
 
 # scenario()
 
 ## Connections
-- [[failing_storefront()]] - `indirect_call` [INFERRED]
-- [[legacy()]] - `indirect_call` [INFERRED]
-- [[test_wb_search_storefront_does_not_fall_back_to_search_goods()]] - `contains` [EXTRACTED]
+- [[_patch_tier1()]] - `calls` [EXTRACTED]
+- [[capturing_get()]] - `indirect_call` [INFERRED]
+- [[test_tier1_proxy_is_passed_as_an_argument_not_an_env_var()]] - `contains` [EXTRACTED]
 
-#graphify/code #graphify/INFERRED #community/test_wb_search_storefront_does_not_fall_back_to_search_goods
+#graphify/code #graphify/EXTRACTED #community/test_tier1_proxy_is_passed_as_an_argument_not_an_env_var

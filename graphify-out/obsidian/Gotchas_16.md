@@ -1,17 +1,17 @@
 ---
-source_file: "mcp-servers/ru-marketplace-mcp/dsh/skills/cian-connector/SKILL.md"
+source_file: "mcp-servers/ru-marketplace-mcp/skills/megamarket-connector/SKILL.md"
 type: "document"
-community: "Cian Connector"
-location: "L122"
+community: "Megamarket Connector"
+location: "L27"
 tags:
   - graphify/document
   - graphify/EXTRACTED
-  - community/Cian_Connector
+  - community/Megamarket_Connector
 ---
 
 # Gotchas
 
 ## Connections
-- [[Cian Connector_1]] - `contains` [EXTRACTED]
+- [[Megamarket Connector_1]] - `contains` [EXTRACTED]
 
-#graphify/document #graphify/EXTRACTED #community/Cian_Connector
+#graphify/document #graphify/EXTRACTED #community/Megamarket_Connector
