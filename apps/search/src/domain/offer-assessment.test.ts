@@ -36,6 +36,21 @@ function offer(title: string, overrides: Partial<Offer> = {}): Offer {
 }
 
 describe("offer assessment", () => {
+  it("distinguishes the standalone console from an accessory named after the model", () => {
+    const console = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
+    for (const title of ["Lenovo Legion Go, черный чехол", "Для платы расширения жесткого диска Lenovo Legion Go SSD Аксессуар", "Lenovo Legion Go защитное стекло", "Lenovo Legion Go S 512 ГБ"]) {
+      expect(assessOffer(console, offer(title), console.name), title).toBeNull();
+    }
+    expect(assessOffer(console, offer("Консоль Lenovo Legion Go 512 ГБ с чехлом"), console.name)?.assessment?.group).toBe("match");
+  });
+
+  it("does not present a refill bottle as a cartridge", () => {
+    const query = "картридж 5120";
+    const cartridge = product({ name: query, brand: "—", mpn: "", model: "5120", category: "Печать" });
+    expect(assessOffer(cartridge, offer("Cactus CS-RK-TL-5120 Тонер черный флакон 100гр. (в компл. чип)"), query)).toBeNull();
+    expect(assessOffer(cartridge, offer("Pantum Тонер-картридж TL-5120"), query)).not.toBeNull();
+  });
+
   it.each(["1 ТБ 2 ТБ", "1TB/2TB", "1/2 ТБ", "1/2/4 ТБ", "2 ТБ, 1 ТБ, 2TB"])("asks to check the price of an SSD with options %s", (variants) => {
     const ssd = product({ name: "Samsung 990 PRO 2 ТБ", brand: "Samsung", model: "990 PRO", category: "SSD", mpn: "" });
     const row = assessOffer(ssd, offer(`SSD Samsung 990 PRO ${variants} NVMe`), ssd.name);
