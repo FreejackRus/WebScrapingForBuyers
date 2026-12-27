@@ -39,6 +39,8 @@ export interface Offer {
   /** Deterministic query assessment. Seller claims are not authenticity verification. */
   assessment?: {
     group: "match" | "needs_review";
+    /** A seller-described compatible part, not a confirmed original item. */
+    compatible?: boolean;
     /** Manager-readable explanations; no connector or model internals. */
     reasons: string[];
   };
@@ -83,10 +85,20 @@ export function hasCurrentOfferData(offer: Pick<Offer, "freshness">): boolean {
   return offer.freshness === undefined || offer.freshness === "collected";
 }
 
+export type OfferMatchGroup = "match" | "model" | "review" | "compatible" | "alternative";
+
+export function offerMatchGroup(offer: Offer): OfferMatchGroup {
+  if (offer.assessment?.group === "needs_review" || offer.match === "doubtful") return "review";
+  if (offer.assessment?.compatible) return "compatible";
+  if (offer.match === "analog") return "alternative";
+  return offer.match === "exact" ? "match" : "model";
+}
+
 export function isCurrentComparableOffer(offer: Offer): boolean {
   return !offer.demo && hasCurrentOfferData(offer)
-    && (offer.match === "exact" || offer.match === "probable")
-    && offer.assessment?.group !== "needs_review" && !offer.priceAnomaly
+    && (offer.match === "exact" || (offer.match === "probable" && offer.assessment?.group === "match"))
+    && !offer.assessment?.compatible && offer.assessment?.group !== "needs_review" && !offer.priceAnomaly
+    && offer.verification?.status !== "mismatch" && offer.verification?.status !== "unavailable"
     && Number.isFinite(offer.price) && offer.price > 0;
 }
 
@@ -142,6 +154,7 @@ export interface OfferCitation {
 }
 
 export interface OfferTableFilter {
+  matchGroup?: OfferMatchGroup;
   packaging?: "BOX" | "OEM";
   conditions?: ProductCondition[];
   realOnly?: boolean;
@@ -389,9 +402,20 @@ export interface QualityFailedQuery {
 export interface QualityResult {
   at: string;
   cases: number;
+  /** Historical score including zeroes for cases without marketplace rows. */
   marketplacePrecision: number;
+  /** Mean top-3 precision on non-empty marketplace results. Null if none returned. */
+  marketplacePrecisionOnResults?: number | null;
+  /** Fraction of all queries returning at least one marketplace row. */
+  marketplaceCoverage?: number;
+  marketplaceCases?: number;
+  distributorOnly?: number;
   distributorPrecision: number | null;
+  /** All cases with no rows. New reports split these into errors and emptyWithoutErrors. */
   empty: number;
+  /** No rows and a failed search, unavailable source or unfinished collection. */
+  errors?: number;
+  emptyWithoutErrors?: number;
   inStockShare: number;
   perfect: number;
   failedQueries: QualityFailedQuery[];

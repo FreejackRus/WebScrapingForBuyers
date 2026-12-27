@@ -1,4 +1,4 @@
-import { hasCurrentOfferData, offerAvailabilityStatus, type AnalysisResult, type AnalyzeRequest, type Offer, type OfferTableFilter, type ProductCondition, type SearchSnapshot } from "@peremena/contracts";
+import { hasCurrentOfferData, offerAvailabilityStatus, offerMatchGroup, type AnalysisResult, type AnalyzeRequest, type Offer, type OfferTableFilter, type ProductCondition, type SearchSnapshot } from "@peremena/contracts";
 import { extractSearchQuery, parseMaxPrice, parseSources, wantsInStock } from "./prompt-intent.js";
 
 type Context = AnalyzeRequest["context"];
@@ -13,7 +13,8 @@ export function explicitSearchQuery(prompt: string): string | undefined {
   return query.length >= 2 && query.length <= 200 ? query : undefined;
 }
 export function filterOffers(offers: Offer[], filter: OfferTableFilter = {}): Offer[] {
-  return offers.filter(o => o.assessment?.group !== "needs_review" && o.priceAnomaly !== "too_low")
+  return offers.filter(o => offerMatchGroup(o) !== "review" && o.priceAnomaly !== "too_low")
+    .filter(o => !filter.matchGroup || offerMatchGroup(o) === filter.matchGroup)
     .filter(o => !filter.realOnly || !o.demo)
     .filter(o => !filter.modelKeys?.length || (o.modelKey !== undefined && filter.modelKeys.includes(o.modelKey)))
     .filter(o => !filter.sources?.length || filter.sources.some(s => o.source.toLocaleLowerCase("ru").includes(s.toLocaleLowerCase("ru"))))
@@ -181,6 +182,10 @@ function cpuSearchConditions(query: string): {query:string;filter:OfferTableFilt
 }
 function currentDialogueSummary(snapshot: SearchSnapshot, filter: OfferTableFilter = {}): string {
   const conditions: string[] = [];
+  if (filter.matchGroup) conditions.push({
+    match: "точное совпадение", model: "по модели", review: "требуется проверка",
+    compatible: "совместимый товар", alternative: "альтернативная модель",
+  }[filter.matchGroup]);
   if (filter.packaging) conditions.push(packagingLabel(filter.packaging));
   if (filter.maxPrice !== undefined) conditions.push(`до ${filter.maxPrice.toLocaleString("ru-RU")} ₽`);
   if (filter.inStockOnly) conditions.push("только подтверждённое наличие");

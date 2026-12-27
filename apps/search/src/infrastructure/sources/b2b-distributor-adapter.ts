@@ -184,10 +184,7 @@ export function createDistributorSourcesFromEnv(): SourceAdapter[] {
         if (process.env.NETLAB_TRANSPORT?.trim().toLowerCase() === "api") {
           return envFilled(["NETLAB_API_LOGIN", "NETLAB_API_PASSWORD"]) ? new NetlabSourceAdapter() : undefined;
         }
-        const feed = new NetlabPriceFeedAdapter(netlabFeedOptionsFromEnv());
-        // Warm the hourly price list so the first search does not wait for the download.
-        if (process.env.NODE_ENV === "production") void feed.load().catch(() => undefined);
-        return feed;
+        return new NetlabPriceFeedAdapter(netlabFeedOptionsFromEnv());
       }
       if (spec.kind === "srvtrade" || spec.kind === "servermall") {
         return new StorefrontDistributorAdapter(spec.kind);

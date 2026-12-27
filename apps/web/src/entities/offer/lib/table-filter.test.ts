@@ -1,4 +1,5 @@
 import type { Offer } from "@peremena/contracts";
+import { isCurrentComparableOffer } from "@peremena/contracts";
 import { describe, expect, it } from "vitest";
 
 import { applyTableFilter, sortOffers } from "./index";
@@ -20,6 +21,22 @@ function offer(id: string, availability: string): Offer {
     demo: false,
   };
 }
+
+it("filters by match group without promoting uncertain or compatible rows to best price", () => {
+  const first: Offer = { ...offer("match", "В наличии"), assessment: { group: "match", reasons: [] } };
+  const rows: Offer[] = [
+    first,
+    { ...first, id: "review", assessment: { group: "needs_review", reasons: [] } },
+    { ...first, id: "compatible", match: "analog", assessment: { group: "match", compatible: true, reasons: [] } },
+    { ...first, id: "alternative", match: "analog" },
+  ];
+  for (const matchGroup of ["match", "review", "compatible", "alternative"] as const) {
+    expect(applyTableFilter(rows, { matchGroup }).map(o => o.id)).toEqual([matchGroup]);
+  }
+  expect(rows.filter(isCurrentComparableOffer)).toEqual([first]);
+  expect(isCurrentComparableOffer({ ...offer("legacy", "В наличии"), match: "probable" })).toBe(false);
+  expect(isCurrentComparableOffer({ ...first, assessment: { group: "match", compatible: true, reasons: [] } })).toBe(false);
+});
 
 describe("applyTableFilter · inStockOnly", () => {
   it("keeps only confirmed stock", () => {

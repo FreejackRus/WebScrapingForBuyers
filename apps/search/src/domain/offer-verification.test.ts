@@ -1,4 +1,4 @@
-import type { Offer } from "@peremena/contracts";
+import { isCurrentComparableOffer, offerMatchGroup, type Offer } from "@peremena/contracts";
 import { describe, expect, it } from "vitest";
 
 import { applyCardFacts } from "./offer-verification.js";
@@ -13,6 +13,23 @@ const row = {
 const at = "2026-10-12T12:00:00.000Z";
 
 describe("applyCardFacts", () => {
+  it.each([["совместимый", "compatible"], ["аналог", "alternative"]])("respects %s identified on the card", (origin, group) => {
+    const name = "Картридж Pantum TL-5120";
+    const listing: Offer = { ...row, title: name, match: "exact", assessment: { group: "match", reasons: [] } };
+    const result = applyCardFacts(listing, { title: name + ", " + origin, price: 500, available: true }, productFromQuery(name), name, at);
+    expect(offerMatchGroup(result)).toBe(group);
+    expect(isCurrentComparableOffer(result)).toBe(false);
+  });
+  it.each([
+    ["Samsung 990 PRO 1TB/2TB", ""],
+    ["Samsung 990 PRO 2TB", "Варианты 1/2 ТБ"],
+  ])("does not copy a price for several capacities from %s %s", (title, specs) => {
+    const name = "Samsung 990 PRO 2ТБ";
+    const listing: Offer = { ...row, title: name, price: 20000, assessment: { group: "match", reasons: ["Объём совпадает"] } };
+    const result = applyCardFacts(listing, { title, specs, price: 10000, available: true }, productFromQuery(name), name, at);
+    expect(result).toMatchObject({ price: 20000, assessment: { group: "needs_review" }, verification: { status: "partial" } });
+    expect(result.assessment?.reasons.join(" ")).toContain("несколько объёмов");
+  });
   it("confirms a price within 3%", () => {
     expect(applyCardFacts(row, { title: row.title, price: 23_900, available: true }, product, query, at).verification?.status).toBe("confirmed");
   });

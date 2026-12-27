@@ -1,7 +1,7 @@
 import type { QualityResult, SourceHealth } from "@peremena/contracts";
 import { describe, expect, it } from "vitest";
 
-import { adminAlerts, narrationSummary, percent, sourceTone, trendPoints } from "./index";
+import { adminAlerts, narrationSummary, percent, qualityBreakdown, sourceTone, trendPoints } from "./index";
 
 const result = (precision: number, alerts: string[] = []): QualityResult => ({
   at: "2026-10-01T00:00:00.000Z", cases: 30, marketplacePrecision: precision, distributorPrecision: null,
@@ -13,6 +13,15 @@ const health = (ok: boolean, consecutiveFailures: number): SourceHealth => ({
 });
 
 describe("system health lib", () => {
+  it("does not turn a missing report into a zero and separates coverage from precision", () => {
+    expect(qualityBreakdown(result(0.6))).toBeUndefined();
+    const text = qualityBreakdown({ ...result(0.6), marketplacePrecisionOnResults: 0.9, marketplaceCoverage: 2/3,
+      marketplaceCases: 20, distributorOnly: 3, empty: 7, errors: 5, emptyWithoutErrors: 2 });
+    expect(text).toContain("20 из 30");
+    expect(text).toContain("90%");
+    expect(text).toContain("67%");
+    expect(text).toContain("со сбоями — 5");
+  });
   it("joins source and latest quality alerts", () => {
     expect(
       adminAlerts(

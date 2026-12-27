@@ -2,7 +2,7 @@ import { assessOffer } from "../../domain/offer-assessment.js";
 import { productFromQuery } from "../../domain/product-from-query.js";
 import { deflateRawSync } from "node:zlib";
 
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 
 import {
   NetlabPriceFeedAdapter,
@@ -110,6 +110,14 @@ describe("NETLAB price feed parsing", () => {
 });
 
 describe("NetlabPriceFeedAdapter", () => {
+  it("allows a named console without digits through the article prefilter", () => {
+    const item = parseNetlabOffer(XML.slice(XML.indexOf('<offer id="1001188"'), XML.indexOf("</offer>")))!;
+    const query = productFromQuery("Lenovo Legion Go");
+    const console = { ...item, pn: "83L0000BL", name: "Lenovo Legion Go 1 ТБ", model: "Legion Go", category: "Игровые консоли" };
+    expect(isNetlabCandidate(console, query)).toBe(true);
+    expect(isNetlabCandidate({ ...console, name: "Lenovo Legion 7", model: "Legion 7" }, query)).toBe(false);
+  });
+
   it("downloads once, converts USD by the file rate and matches by part number", async () => {
     const fetchImpl = vi.fn(async () => new Response(new Uint8Array(zipOf("Price.xml", cp1251(XML)))));
     const adapter = new NetlabPriceFeedAdapter({ fetchImpl: fetchImpl as unknown as typeof fetch, column: "B" });
@@ -166,6 +174,81 @@ it.each(["12400F", "i5-12400F", "процессор 12400F"])("finds the CPU in 
 it("uses NETLAB's product type to exclude complete systems with the requested CPU", () => {
   const pc = parseNetlabOffer('<offer id="10"><name>NORBEL i5-12400F / 16GB / SSD</name><RussianName>[Компьютер] NORBEL i5-12400F</RussianName><priceR>100</priceR>')!;
   expect(isNetlabCandidate(pc, productFromQuery("12400F"))).toBe(false);
+});
+
+describe("NETLAB background refresh", () => {
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  const minute = 60_000;
+  const response = (xml = XML) => new Response(new Uint8Array(zipOf("Price.xml", cp1251(xml))));
+
+  it("does not turn a long TTL into a 1 ms polling loop", async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValueOnce(response());
+    const adapter = new NetlabPriceFeedAdapter({ fetchImpl, ttlMs: 30 * 24 * 60 * minute });
+    adapter.start();
+    await adapter.load();
+    await vi.advanceTimersByTimeAsync(minute);
+    adapter.stop();
+    expect(fetchImpl).toHaveBeenCalledOnce();
+  });
+
+  it("serves the current list during prefetch, marks expired rows after timeout and recovers", async () => {
+    vi.useFakeTimers({ now: Date.parse("2026-10-07T13:03:00Z") });
+    const fetchImpl = vi.fn<typeof fetch>()
+      .mockResolvedValueOnce(response())
+      .mockImplementationOnce((_url, init) => new Promise((_resolve, reject) => {
+        init!.signal!.addEventListener("abort", () => reject(new Error("timeout")));
+      }))
+      .mockResolvedValueOnce(response(XML.replace("92.6", "105")));
+    const adapter = new NetlabPriceFeedAdapter({ fetchImpl });
+    adapter.start();
+    adapter.start();
+    const first = await adapter.load();
+    expect(fetchImpl).toHaveBeenCalledOnce();
+    await vi.advanceTimersByTimeAsync(59 * minute);
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(await adapter.load()).toBe(first);
+    expect((await adapter.search(cartridge))[0]?.freshness).toBeUndefined();
+    await vi.advanceTimersByTimeAsync(minute);
+    expect(fetchImpl.mock.calls[1]?.[1]?.signal?.aborted).toBe(true);
+    expect((await adapter.search(cartridge))[0]).toMatchObject({
+      freshness: "fallback",
+      fetchedAt: "2026-10-07T13:03:00.000Z",
+    });
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    await vi.advanceTimersByTimeAsync(minute);
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+    await vi.waitFor(async () => {
+      const [offer] = await adapter.search(cartridge);
+      expect(offer?.price).toBe(Math.round(105 * 85.71));
+      expect(offer?.freshness).toBeUndefined();
+    });
+    adapter.stop();
+    await vi.advanceTimersByTimeAsync(65 * minute);
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+  });
+
+  it("retries after a cold-start failure and cancels an active download on shutdown", async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn<typeof fetch>()
+      .mockResolvedValueOnce(new Response("down", { status: 503 }))
+      .mockImplementationOnce((_url, init) => new Promise((_resolve, reject) => {
+        init!.signal!.addEventListener("abort", () => reject(new Error("stopped")));
+      }));
+    const adapter = new NetlabPriceFeedAdapter({ fetchImpl });
+    adapter.start();
+    await expect(adapter.load()).rejects.toThrow("503");
+    await vi.advanceTimersByTimeAsync(minute);
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    adapter.stop();
+    expect(fetchImpl.mock.calls[1]?.[1]?.signal?.aborted).toBe(true);
+    await vi.advanceTimersByTimeAsync(65 * minute);
+    expect(fetchImpl).toHaveBeenCalledTimes(2);
+    expect(vi.getTimerCount()).toBe(0);
+  });
 });
 
 describe("NETLAB price list age", () => {

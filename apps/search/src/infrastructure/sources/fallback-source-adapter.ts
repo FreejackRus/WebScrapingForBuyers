@@ -72,6 +72,9 @@ export function mergeSourceFallbacks(groups: SourceAdapter[][]): SourceAdapter[]
   }
   return [...byName].map(([name, adapters]) => {
     const source = adapters.length === 1 ? adapters[0]! : new FallbackSourceAdapter(name, adapters);
+    if (name === "Ozon") {
+      return new BlockedSourceCooldownAdapter(source, (message) => /\b(?:403|429|cdp_blocked)\b/iu.test(message));
+    }
     return name === "Ситилинк"
       ? new BlockedSourceCooldownAdapter(source, (message) => /\b429\b|rate[- ]limit|лимит запросов/iu.test(message))
       : source;

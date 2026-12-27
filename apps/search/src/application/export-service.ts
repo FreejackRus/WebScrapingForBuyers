@@ -1,6 +1,6 @@
 import ExcelJS from "exceljs";
 
-import { offerChannel, type SearchSnapshot } from "@peremena/contracts";
+import { offerChannel, offerMatchGroup, type SearchSnapshot } from "@peremena/contracts";
 
 export async function exportSearch(snapshot: SearchSnapshot): Promise<Buffer> {
   const workbook = new ExcelJS.Workbook();
@@ -45,7 +45,7 @@ export async function exportSearch(snapshot: SearchSnapshot): Promise<Buffer> {
       channel: offerChannel(offer) === "distributor" ? "Дистрибутор" : "Маркетплейс",
       demo: offer.demo ? "Да" : "Нет",
       assessmentGroup:
-        offer.assessment?.group === "needs_review"
+        offerMatchGroup(offer) === "review"
           ? "Требует уточнения"
           : offer.assessment?.group === "match"
             ? "Основная группа"

@@ -1,10 +1,11 @@
-import { hasCurrentOfferData, offerAvailabilityStatus, type Offer, type OfferTableFilter } from "@peremena/contracts";
+import { hasCurrentOfferData, isCurrentComparableOffer, offerAvailabilityStatus, offerMatchGroup, type Offer, type OfferMatchGroup, type OfferTableFilter } from "@peremena/contracts";
 
-export const matchLabels = {
-  exact: "Точное",
-  probable: "Вероятное",
-  analog: "Аналог",
-  doubtful: "Сомнительное",
+export const matchGroupLabels: Record<OfferMatchGroup, string> = {
+  match: "Точное совпадение",
+  model: "По модели",
+  review: "Требуется проверка",
+  compatible: "Совместимый товар",
+  alternative: "Альтернативная модель",
 };
 
 /** Shown next to a price search marked as implausibly low. */
@@ -53,6 +54,7 @@ export interface OfferSort {
 export function applyTableFilter(offers: Offer[], filter?: OfferTableFilter) {
   if (!filter) return offers;
   return offers.filter((offer) => {
+    if (filter.matchGroup && offerMatchGroup(offer) !== filter.matchGroup) return false;
     if (filter.packaging && !new RegExp(`(?:^|[^a-z0-9])${filter.packaging}(?=$|[^a-z0-9])`,"iu").test(offer.title)) return false;
     if (filter.realOnly && offer.demo) return false;
     if (filter.modelKeys?.length && !(offer.modelKey && filter.modelKeys.includes(offer.modelKey))) return false;
@@ -99,7 +101,7 @@ export interface ModelGroup {
 export function modelGroups(offers: Offer[]): ModelGroup[] {
   const groups = new Map<string, ModelGroup>();
   for (const offer of offers) {
-    if (!offer.modelKey || offer.demo || offer.priceAnomaly === "too_low" || offer.assessment?.group === "needs_review") continue;
+    if (!offer.modelKey || !isCurrentComparableOffer(offer)) continue;
     const price = offer.unitPrice ?? offer.price;
     const group = groups.get(offer.modelKey);
     if (group) {
@@ -175,7 +177,7 @@ export function offerGroupKey(offer: Offer): string {
     .replace(/[^a-zа-я0-9]+/giu, " ")
     .trim();
   const identity = offer.comparisonKey ?? `${words}|${offer.condition}|${offer.region ?? ""}|${offer.mpn ?? ""}`;
-  return `${identity}|${offer.freshness ?? "collected"}`;
+  return `${identity}|${offer.freshness ?? "collected"}|${offerMatchGroup(offer)}`;
 }
 
 /** Groups an already ordered list; the first row of each item leads its group, so order is kept. */

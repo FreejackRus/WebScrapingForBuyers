@@ -20,6 +20,8 @@ export interface QualityCase {
 export interface CaseScore {
   query: string;
   total: number;
+  marketplaceRows: number;
+  collectionFailed?: boolean;
   precision: number;
   distributorRows: number;
   distributorPrecision?: number;
@@ -53,6 +55,7 @@ export function scoreCase(testCase: QualityCase, offers: Offer[]): CaseScore {
   return {
     query: testCase.query,
     total: offers.length,
+    marketplaceRows: top.length,
     precision: top.length ? hits / top.length : 0,
     distributorRows: topDistributors.length,
     ...(topDistributors.length ? { distributorPrecision: distributorHits / topDistributors.length } : {}),
@@ -67,6 +70,9 @@ export function summarize(scores: CaseScore[], at: string, previous?: QualityRes
   const avg = (pick: (score: CaseScore) => number, list = scores) =>
     list.length ? list.reduce((sum, score) => sum + pick(score), 0) / list.length : 0;
   const withDistributors = scores.filter((score) => score.distributorRows > 0);
+  const withMarketplaces = scores.filter((score) => score.marketplaceRows > 0);
+  const empty = scores.filter((score) => score.total === 0);
+  const errors = empty.filter((score) => score.collectionFailed).length;
   const failedQueries: QualityFailedQuery[] = scores
     .filter((score) => score.precision < 1)
     .map((score) => ({ query: score.query, precision: round3(score.precision), top: score.top }));
@@ -74,8 +80,14 @@ export function summarize(scores: CaseScore[], at: string, previous?: QualityRes
     at,
     cases: scores.length,
     marketplacePrecision: round3(avg((score) => score.precision)),
+    marketplacePrecisionOnResults: withMarketplaces.length ? round3(avg((score) => score.precision, withMarketplaces)) : null,
+    marketplaceCases: withMarketplaces.length,
+    marketplaceCoverage: scores.length ? round3(withMarketplaces.length / scores.length) : 0,
+    distributorOnly: scores.length - withMarketplaces.length - empty.length,
     distributorPrecision: withDistributors.length ? round3(avg((score) => score.distributorPrecision ?? 0, withDistributors)) : null,
-    empty: scores.filter((score) => score.total === 0).length,
+    empty: empty.length,
+    errors,
+    emptyWithoutErrors: empty.length - errors,
     inStockShare: round3(avg((score) => score.topInStock / TOP)),
     perfect: scores.filter((score) => score.precision === 1).length,
     failedQueries,
@@ -90,7 +102,7 @@ export function qualityAlerts(previous: QualityResult | undefined, current: Qual
   const drop = previous.marketplacePrecision - current.marketplacePrecision;
   if (drop >= PRECISION_DROP - 1e-9) {
     const pct = (value: number) => `${Math.round(value * 100)}%`;
-    alerts.push(`Качество поиска упало: точность маркетплейсов ${pct(previous.marketplacePrecision)} → ${pct(current.marketplacePrecision)}`);
+    alerts.push(`Снизился общий балл маркетплейсов с учётом пустых выдач ${pct(previous.marketplacePrecision)} → ${pct(current.marketplacePrecision)}`);
   }
   if (current.empty - previous.empty >= EMPTY_GROWTH) {
     alerts.push(`Качество поиска упало: пустых выдач ${previous.empty} → ${current.empty}`);
@@ -196,8 +208,9 @@ export class QualityEvaluator {
       const started = this.now();
       const firstMatch = new Map<string, number>();
       let sources: SourceState[] = [];
-      const observe = want ? (offers: Offer[], currentSources: SourceState[]) => {
+      const observe = (offers: Offer[], currentSources: SourceState[]) => {
         sources = currentSources;
+        if (!want) return;
         const elapsed = Math.max(0, this.now() - started);
         for (const offer of offers) {
           // Adapters can copy the requested MPN into a row. Use evidence in the observed title.
@@ -206,9 +219,11 @@ export class QualityEvaluator {
             firstMatch.set(offer.source, elapsed);
           }
         }
-      } : undefined;
-      const offers = await this.runner(testCase.query, observe).catch(() => [] as Offer[]);
-      scores.push(scoreCase(testCase, offers));
+      };
+      const offers = await this.runner(testCase.query, observe).catch(() => undefined);
+      const score = scoreCase(testCase, offers ?? []);
+      score.collectionFailed = !offers || sources.some((source) => source.status !== "done");
+      scores.push(score);
       if (want) articleQueries.push({
         query: testCase.query,
         sources: sources.map(({ source, outcome }) => ({

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import type { Offer } from "@peremena/contracts";
+import { offerMatchGroup, type Offer } from "@peremena/contracts";
 
 import { groupSameOffers, nextOfferSort, sortOffers } from "entities/offer";
 import type { OfferSort, OfferSortColumn } from "entities/offer";
@@ -22,8 +22,8 @@ function readPageSize(): number {
 
 export function buildOfferTablePage(offers: Offer[], sort: OfferSort | undefined, page: number, pageSize: number = OFFER_PAGE_SIZE) {
   const sorted = sortOffers(offers, sort);
-  const reviewRows = sorted.filter((offer) => offer.assessment?.group === "needs_review");
-  const primaryRows = sorted.filter((offer) => offer.assessment?.group !== "needs_review");
+  const reviewRows = sorted.filter((offer) => offerMatchGroup(offer) === "review");
+  const primaryRows = sorted.filter((offer) => offerMatchGroup(offer) !== "review");
   // One line per item: the same listing from several sellers folds under its best row.
   const groups = groupSameOffers(primaryRows);
   const pageCount = Math.max(1, Math.ceil(groups.length / pageSize));

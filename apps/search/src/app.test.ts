@@ -51,6 +51,31 @@ afterEach(async () => {
 });
 
 describe("search", () => {
+  it("only starts the production NETLAB feed for the real app and cancels it on close", async () => {
+    vi.stubEnv("NODE_ENV", "production");
+    vi.stubEnv("DISTRIBUTOR_SOURCES", "netlab");
+    vi.stubEnv("NETLAB_TRANSPORT", "");
+    vi.stubEnv("SOURCE_MONITOR_MINUTES", "0");
+    vi.stubEnv("QUALITY_EVAL_DAYS", "0");
+    const fetchImpl = vi.fn<typeof fetch>((_url, init) => new Promise((_resolve, reject) => {
+      init?.signal?.addEventListener("abort", () => reject(new Error("closed")));
+    }));
+    vi.stubGlobal("fetch", fetchImpl);
+    try {
+      const injected = buildSearchApp({ sources: [new TestSource()] });
+      await injected.ready();
+      await injected.close();
+      expect(fetchImpl).not.toHaveBeenCalled();
+      const app = buildSearchApp();
+      await app.ready();
+      await app.close();
+      expect(fetchImpl).toHaveBeenCalledOnce();
+      expect(fetchImpl.mock.calls[0]?.[1]?.signal?.aborted).toBe(true);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
+
   it("suggests live products from search engines", async () => {
     vi.stubGlobal(
       "fetch",
@@ -157,6 +182,11 @@ describe("search", () => {
   it.each([
     ["302N494021", "302N494021"],
     ["302K994020", "302K994020"],
+    ["Kyocera 302N494021", "302N494021"],
+    ["TL-5120 оригинальный", "TL-5120"],
+    ["Samsung 990 PRO 2ТБ", "990 PRO"],
+    ["RTX 4060 8GB", "RTX 4060"],
+    ["Lenovo Legion Go", "Legion Go"],
     ["12400F", "12400F"],
     ["i5-12400F", "i5-12400F"],
     ["процессор 12400F", "12400F"],

@@ -16,6 +16,7 @@ from mcp_core.transport import chrome_cdp
 @pytest.fixture
 def raw_browser(monkeypatch):
     state = SimpleNamespace(fail=None, cleanup=None, sent=[], entered=[], exited=[], attaching=asyncio.Event())
+    state.retry_info = {}
 
     class Socket:
         def __init__(self, kind):
@@ -27,6 +28,8 @@ def raw_browser(monkeypatch):
             method = message["method"]
             state.sent.append((self.kind, method, message["params"]))
             if method == "Target.closeTarget":
+                if state.cleanup == "disconnect" and self.kind == "browser":
+                    raise OSError("browser socket lost")
                 if state.cleanup == "error":
                     raise OSError("cleanup failed")
                 if state.cleanup == "hang":
@@ -34,6 +37,8 @@ def raw_browser(monkeypatch):
             if method == "Page.enable" and state.fail == "enable":
                 raise OSError("enable failed")
             result = {"targetId": "owned"} if method == "Target.createTarget" else {}
+            if method == "Target.getTargetInfo":
+                result = {"targetInfo": state.retry_info}
             await self.responses.put(json.dumps({"id": message["id"], "result": result}))
             if method == "Page.navigate":
                 await self.responses.put(
@@ -58,6 +63,8 @@ def raw_browser(monkeypatch):
         assert options["open_timeout"] == chrome_cdp._RAW_CONNECT_TIMEOUT_S
         assert options.get("ping_interval", 20) == 3
         kind = "browser" if url.endswith("/browser") else "page"
+        if kind == "browser" and "browser" in state.entered:
+            kind = "retry"
         if kind == "page":
             assert "browser" not in state.exited
             if state.fail == "connect":
@@ -111,6 +118,45 @@ async def test_raw_target_closed_once_on_success(raw_browser):
         assert not any(entry[1] == "Target.closeTarget" for entry in raw_browser.sent)
     assert_owned_target_closed(raw_browser)
     assert raw_browser.exited == ["page", "browser"]
+
+
+@pytest.mark.parametrize(
+    ("target", "can_close"),
+    [
+        ({"targetId": "owned", "type": "page"}, True),
+        ({"targetId": "foreign", "type": "page"}, False),
+        ({"targetId": "owned", "type": "iframe"}, False),
+        ({}, False),
+    ],
+)
+async def test_raw_reconnect_checks_the_original_target_before_retry(raw_browser, target, can_close):
+    raw_browser.cleanup = "disconnect"
+    raw_browser.retry_info = target
+    async with chrome_cdp._raw_cdp_page("https://example.com", 0):
+        pass
+
+    owned = {"targetId": "owned"}
+    expected = [("browser", "Target.closeTarget", owned), ("retry", "Target.getTargetInfo", owned)]
+    if can_close:
+        expected.append(("retry", "Target.closeTarget", owned))
+    assert [
+        entry for entry in raw_browser.sent if entry[1] in ("Target.closeTarget", "Target.getTargetInfo")
+    ] == expected
+    assert raw_browser.exited == ["page", "retry", "browser"]
+
+
+@pytest.mark.parametrize("cleanup", ["error", "hang"])
+async def test_raw_close_retry_is_bounded_and_preserves_body_error(raw_browser, monkeypatch, cleanup):
+    raw_browser.cleanup = cleanup
+    raw_browser.retry_info = {"targetId": "owned", "type": "page"}
+    monkeypatch.setattr(chrome_cdp, "_RAW_CONNECT_TIMEOUT_S", 0.02)
+    original = RuntimeError("body failed")
+    with pytest.raises(RuntimeError) as caught:
+        async with asyncio.timeout(1), chrome_cdp._raw_cdp_page("https://example.com", 0):
+            raise original
+    assert caught.value is original
+    assert raw_browser.entered == ["browser", "page", "retry"]
+    assert [entry[0] for entry in raw_browser.sent if entry[1] == "Target.closeTarget"] == ["browser", "retry"]
 
 
 @pytest.mark.parametrize("cleanup", ["error", "hang"])

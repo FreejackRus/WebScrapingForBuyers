@@ -31,6 +31,24 @@ const offer: Offer = {
 };
 
 describe("FallbackSourceAdapter", () => {
+  it("pauses Ozon after a confirmed block and probes it again after the pause", async () => {
+    vi.useFakeTimers();
+    try {
+      const probe = vi.fn<SourceAdapter["search"]>()
+        .mockRejectedValueOnce(new Error("Ozon returned HTTP 403 (cdp_blocked)"))
+        .mockResolvedValue([]);
+      const [source] = mergeSourceFallbacks([[{ name: "Ozon", search: probe }]]);
+      await expect(source!.search(product)).rejects.toThrow("403");
+      await expect(source!.search(product)).rejects.toThrow("временно недоступен");
+      expect(probe).toHaveBeenCalledTimes(1);
+      vi.advanceTimersByTime(15 * 60_000);
+      await expect(source!.search(product)).resolves.toEqual([]);
+      expect(probe).toHaveBeenCalledTimes(2);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("shares the Citilink cooldown across callers after the office agent reports a limit", async () => {
     const office = vi.fn<SourceAdapter["search"]>().mockRejectedValue(new Error("Ситилинк: офисный агент ответил 502 — HTTP 429"));
     const mcp = vi.fn<SourceAdapter["search"]>().mockResolvedValue([]);

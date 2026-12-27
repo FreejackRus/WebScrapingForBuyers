@@ -7,10 +7,10 @@ function prefersReducedMotion(): boolean {
   return typeof window !== "undefined" && window.matchMedia?.("(prefers-reduced-motion: reduce)").matches === true;
 }
 
-import { offerAvailabilityStatus, offerChannel, type Offer } from "@peremena/contracts";
+import { offerAvailabilityStatus, offerChannel, offerMatchGroup, type Offer } from "@peremena/contracts";
 
 import { findWatch, useWatchlistStore } from "entities/watchlist";
-import { conditionLabels, matchLabels, PRICE_ANOMALY_HINT, PRICE_ANOMALY_LABEL, verificationLabels } from "entities/offer";
+import { conditionLabels, matchGroupLabels, PRICE_ANOMALY_HINT, PRICE_ANOMALY_LABEL, verificationLabels } from "entities/offer";
 import { analysisApi } from "entities/analysis";
 import { useSearchStore } from "entities/search";
 import { useOfferCard } from "features/search";
@@ -147,7 +147,7 @@ export function OfferCard() {
           </div>
           <div>
             <dt>Совпадение</dt>
-            <dd>{matchLabels[offer.match]}</dd>
+            <dd>{matchGroupLabels[offerMatchGroup(offer)]}</dd>
           </div>
           <div>
             <dt>Состояние</dt>

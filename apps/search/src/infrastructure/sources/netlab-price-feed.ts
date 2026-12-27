@@ -16,12 +16,13 @@ import { preferRelevantOffers } from "./mcp-marketplace-adapter.js";
  * http://www.netlab.ru/products/NL_XML_Price.doc.
  *
  * No credentials: the partner REST API stays available via NETLAB_TRANSPORT=api.
- * The file is downloaded at most once per NETLAB_PRICE_TTL_MIN (default 60) and
- * kept as a compact in-memory index; each search is a linear scan of it.
+ * The production server refreshes the in-memory index shortly before
+ * NETLAB_PRICE_TTL_MIN (default 60) expires. Each search scans the index.
  * Distributor rows are not capped: every matching price-list line is returned.
  */
 
 export const NETLAB_PRICE_URL_DEFAULT = "https://www.netlab.ru/products/pricexml.zip";
+const DOWNLOAD_TIMEOUT_MS = 60_000;
 export const NETLAB_PRICE_COLUMNS = ["R", "B", "C", "D", "E", "F"] as const;
 export type NetlabPriceColumn = (typeof NETLAB_PRICE_COLUMNS)[number];
 
@@ -225,7 +226,10 @@ export function isNetlabCandidate(item: NetlabFeedItem, product: Product): boole
   const haystack = normalizeCode(`${item.pn} ${item.name} ${item.model}`);
   if (mpn.length >= 4 && haystack.includes(mpn)) return true;
   const tokens = identityTokens(`${product.model} ${product.mpn}`);
-  if (tokens.length === 0) return false;
+  if (tokens.length === 0) {
+    const model = normalizeCode(product.model);
+    return expected === "Игровые консоли" && model.length >= 5 && haystack.includes(model);
+  }
   const words = new Set(identityTokens(`${item.pn} ${item.name} ${item.model}`));
   // Whole tokens only: «G102» must not match the switch «SG1024».
   return tokens.every((token) => words.has(token));
@@ -337,6 +341,9 @@ export class NetlabPriceFeedAdapter implements SourceAdapter {
   readonly name = "NETLAB";
   private feed: NetlabFeed | undefined;
   private loading: Promise<NetlabFeed> | undefined;
+  private running = false;
+  private timer: NodeJS.Timeout | undefined;
+  private controller: AbortController | undefined;
   private readonly url: string;
   private readonly column: NetlabPriceColumn;
   private readonly ttlMs: number;
@@ -351,21 +358,50 @@ export class NetlabPriceFeedAdapter implements SourceAdapter {
     this.now = options.now ?? Date.now;
   }
 
-  /** Fresh feed, or the previous one if a refresh fails (stale beats empty). */
+  start(): void {
+    if (this.running) return;
+    this.running = true;
+    void this.refresh().catch(() => undefined);
+  }
+
+  stop(): void {
+    this.running = false;
+    clearTimeout(this.timer);
+    this.controller?.abort();
+  }
+
+  private refresh(): Promise<NetlabFeed> {
+    if (this.loading) return this.loading;
+    clearTimeout(this.timer);
+    const controller = new AbortController();
+    this.controller = controller;
+    const timeout = setTimeout(() => controller.abort(), DOWNLOAD_TIMEOUT_MS).unref();
+    let delay = Math.min(this.ttlMs, 60_000); // Retry a failed download without waiting a full hour.
+    this.loading = downloadNetlabFeed(this.url, this.fetchImpl, controller.signal)
+      .then((feed) => {
+        controller.signal.throwIfAborted();
+        this.feed = { ...feed, loadedAt: this.now() };
+        delay = this.ttlMs - Math.min(DOWNLOAD_TIMEOUT_MS, this.ttlMs / 10);
+        return this.feed;
+      })
+      .finally(() => {
+        clearTimeout(timeout);
+        this.controller = undefined;
+        this.loading = undefined;
+        if (this.running) {
+          // Node replaces an overflowing timeout with 1 ms.
+          const waitMs = Math.min(delay, 2_147_483_647);
+          this.timer = setTimeout(() => void this.refresh().catch(() => undefined), waitMs).unref();
+        }
+      });
+    return this.loading;
+  }
+
+  /** While scheduled, serve the last complete list even if a refresh is still pending. */
   async load(): Promise<NetlabFeed> {
-    if (this.feed && this.now() - this.feed.loadedAt < this.ttlMs) return this.feed;
-    if (!this.loading) {
-      this.loading = downloadNetlabFeed(this.url, this.fetchImpl)
-        .then((feed) => {
-          this.feed = { ...feed, loadedAt: this.now() };
-          return this.feed;
-        })
-        .finally(() => {
-          this.loading = undefined;
-        });
-    }
+    if (this.feed && (this.running || this.now() - this.feed.loadedAt < this.ttlMs)) return this.feed;
     try {
-      return await this.loading;
+      return await this.refresh();
     } catch (error) {
       if (this.feed) return this.feed;
       throw error;
@@ -380,10 +416,13 @@ export class NetlabPriceFeedAdapter implements SourceAdapter {
 
   async search(product: Product): Promise<Offer[]> {
     const feed = await this.load();
+    const now = this.now();
+    const expired = now - feed.loadedAt >= this.ttlMs;
     return feed.items
       .filter((item) => isNetlabCandidate(item, product))
-      .map((item) => toNetlabOffer(item, product, feed, this.column))
+      .map((item) => toNetlabOffer(item, product, feed, this.column, now))
       .filter((offer): offer is Offer => offer !== undefined)
+      .map((offer) => expired ? { ...offer, freshness: "fallback" as const } : offer)
       .sort(preferRelevantOffers);
   }
 }

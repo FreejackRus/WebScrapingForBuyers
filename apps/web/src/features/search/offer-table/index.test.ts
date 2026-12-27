@@ -20,6 +20,10 @@ const baseOffer: Offer = {
 };
 
 describe("buildOfferTablePage", () => {
+  it("keeps doubtful source matches with offers needing review", () => {
+    const item: Offer = { ...baseOffer, match: "doubtful", assessment: { group: "match", reasons: [] } };
+    expect(buildOfferTablePage([item], undefined, 1).reviewRows).toEqual([item]);
+  });
   it("separates every review offer before paginating primary offers", () => {
     const reviewOffers = Array.from({ length: 8 }, (_, index) => ({
       ...baseOffer,

@@ -1,7 +1,8 @@
 import type { Offer, Product } from "@peremena/contracts";
 
 import { isUnrequestedConsumablePart } from "./consumable-parts.js";
-import { brandsIn, canonicalBrand } from "./product-from-query.js";
+import { expandCapacityChoices, hasExtraVariantSuffix } from "./marketplace-relevance.js";
+import { brandsIn, canonicalBrand, hasSeparatedArticle } from "./product-from-query.js";
 import { matchesWildcardArticle, wildcardArticleOf } from "./wildcard-article.js";
 
 type Assessment = NonNullable<Offer["assessment"]>;
@@ -88,7 +89,7 @@ function modelInArticle(haystack: string, model: string): boolean {
 function matchedIdentity(product: Product, title: string): "article" | "model" | undefined {
   const mpn = compact(product.mpn);
   const model = compact(product.model);
-  const expected = mpn && identityIn(title, product.mpn)
+  const expected = mpn && (identityIn(title, product.mpn) || hasSeparatedArticle(title, product.mpn))
     ? mpn
     : model && (identityIn(title, product.model) || tokensIn(title, product.model) || modelInArticle(title, product.model))
       ? model
@@ -187,17 +188,27 @@ function pageYield(value: string): number | undefined {
   return match ? Number(match[1]!.replace(/\s/g, "")) : undefined;
 }
 
-function assessConditions(query: string, fallback: string, title: string, reasons: string[]): "match" | "review" | "reject" {
+function assessConditions(query: string, product: Product, title: string, reasons: string[]): "match" | "review" | "reject" {
+  const fallback = selectedFacts(product);
   let state: "match" | "review" = "match";
-  const wantedCapacity = capacities(query).length > 0 ? capacities(query) : capacities(fallback);
+  const drive = product.category === "SSD" || product.category === "Жёсткие диски";
+  const typed = capacities(query);
+  const wantedCapacity = typed.length > 0 ? typed : capacities(fallback);
+  const offeredCapacity = capacities(drive ? expandCapacityChoices(title) : title);
+  // A 2 TB drive is also listed as 2000 GB. Keep RAM and other device capacities exact.
+  const size = (gb: number) => drive && gb % 1000 === 0 ? gb / 1000 * 1024 : gb;
+  const sizes = new Set(offeredCapacity.map(size));
+  if (drive && sizes.size > 1) {
+    reasons.push("В карточке несколько объёмов. Проверьте цену выбранного варианта");
+    state = "review";
+  }
   if (wantedCapacity.length > 0) {
-    const offeredCapacity = capacities(title);
     if (offeredCapacity.length === 0) {
       reasons.push("Объём не указан");
       state = "review";
-    } else if (wantedCapacity.some((value) => !offeredCapacity.includes(value))) {
+    } else if (wantedCapacity.some((value) => !sizes.has(size(value)))) {
       return "reject";
-    } else {
+    } else if (state === "match") {
       reasons.push("Объём совпадает");
     }
   }
@@ -261,6 +272,12 @@ export function assessOffer(
   if (wildcard && !matchesWildcardArticle(wildcard, `${offer.title} ${offer.mpn ?? ""}`)) return reject("identity");
   const identity = wildcard ? "article" : matchedIdentity(product, `${offer.title} ${offer.mpn ?? ""}`);
   if (!identity) return reject("identity");
+  if (product.category === "Игровые консоли") {
+    if (hasExtraVariantSuffix(product, offer.title.toLowerCase())) return reject("identity");
+    // A case can be named after the console. Keep bundles such as «консоль с чехлом».
+    const mainItem = offer.title.split(/\s+(?:с|в комплекте с|with)\s+|\s*\+\s*/iu, 1)[0]!;
+    if (ACCESSORY.test(mainItem) || /(?:стекл|кейс|аксессуар|наклейк|накладк|сумк|док[\s-]?станци|коннектор|геймпад|\b(?:case|cover|gamepad|dock|skin)\b)/iu.test(mainItem)) return reject("part");
+  }
   // A compatible model can also be copied into the part's article field.
   if (KEYBOARD_PART.test(offer.title) && !KEYBOARD_PART.test(query) && !KEYBOARD_PART.test(product.name)) {
     const partIndex = offer.title.search(KEYBOARD_PART);
@@ -295,6 +312,7 @@ export function assessOffer(
   // A drum unit is not the cartridge the buyer asked for.
   const head = offer.title.split(/\s+/).slice(0, 3).join(" ");
   if (DRUM_UNIT.test(head) && !DRUM_UNIT.test(query)) return reject("part");
+  if (/картридж/iu.test(query) && /тонер.*(?:флакон|бутылк|банка|порошок)/iu.test(offer.title) && !/картридж/iu.test(offer.title)) return reject("part");
 
   // «Кабель HDMI» is not an HDMI–DVI adapter: every interface in the title must be one the buyer named.
   if (product.category === "Кабели и адаптеры") {
@@ -339,8 +357,9 @@ export function assessOffer(
   const analog = !wantedOrigin && offeredOrigin === "compatible" && (offer.match === "exact" || offer.match === "probable");
   if (analog) reasons.push("Совместимый товар стороннего производителя");
 
-  const conditions = assessConditions(query, selectedFacts(product), offer.title, reasons);
+  const conditions = assessConditions(query, product, offer.title, reasons);
   if (conditions === "reject") return reject("specification");
   if (conditions === "review") group = "needs_review";
-  return { ...offer, ...(analog ? { match: "analog" as const } : {}), assessment: { group, reasons } };
+  const compatible = offeredOrigin === "compatible" && !/(?:^|\s)(?:аналог\p{L}*|replacement)(?=$|\s)/iu.test(offer.title);
+  return { ...offer, ...(analog ? { match: "analog" as const } : {}), assessment: { group, reasons, ...(compatible ? { compatible } : {}) } };
 }

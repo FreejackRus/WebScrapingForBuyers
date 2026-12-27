@@ -36,6 +36,60 @@ function offer(title: string, overrides: Partial<Offer> = {}): Offer {
 }
 
 describe("offer assessment", () => {
+  it("reviews a choice of capacities even without a requested size and recognizes an equivalent GB label", () => {
+    const drive = product({ name: "Samsung 990 PRO", category: "SSD", brand: "Samsung", model: "990 PRO", mpn: "" });
+    expect(assessOffer(drive, offer("Samsung 990 PRO 1ТБ 2ТБ"), drive.name)?.assessment?.group).toBe("needs_review");
+    expect(assessOffer(drive, offer("Samsung 990 PRO 2TB (2000 GB)"), drive.name + " 2ТБ")?.assessment?.group).toBe("match");
+  });
+
+  it("separates compatible consumables from general alternatives", () => {
+    const row = assessOffer(product(), offer("Картридж совместимый Pantum TL-5120"), product().name);
+    expect(row?.assessment?.compatible).toBe(true);
+    expect(row?.match).toBe("analog");
+  });
+
+  it.each(["стекло для экрана", "накладки на стики", "Gamepad", "зарядное устройство", "док станция", "запасная батарея", "защитный кейс"])("rejects a console name followed by %s", (title) => {
+    const device = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
+    expect(assessOffer(device, offer("Lenovo Legion Go " + title), device.name)).toBeNull();
+  });
+
+  it("distinguishes the standalone console from an accessory named after the model", () => {
+    const console = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
+    for (const title of ["Lenovo Legion Go, черный чехол", "Для платы расширения жесткого диска Lenovo Legion Go SSD Аксессуар", "Lenovo Legion Go защитное стекло", "Lenovo Legion Go S 512 ГБ"]) {
+      expect(assessOffer(console, offer(title), console.name), title).toBeNull();
+    }
+    expect(assessOffer(console, offer("Консоль Lenovo Legion Go 512 ГБ с чехлом"), console.name)?.assessment?.group).toBe("match");
+  });
+
+  it("does not present a refill bottle as a cartridge", () => {
+    const query = "картридж 5120";
+    const cartridge = product({ name: query, brand: "—", mpn: "", model: "5120", category: "Печать" });
+    expect(assessOffer(cartridge, offer("Cactus CS-RK-TL-5120 Тонер черный флакон 100гр. (в компл. чип)"), query)).toBeNull();
+    expect(assessOffer(cartridge, offer("Pantum Тонер-картридж TL-5120"), query)).not.toBeNull();
+  });
+
+  it.each(["1 ТБ 2 ТБ", "1TB/2TB", "1/2 ТБ", "1/2/4 ТБ", "2 ТБ, 1 ТБ, 2TB"])("asks to check the price of an SSD with options %s", (variants) => {
+    const ssd = product({ name: "Samsung 990 PRO 2 ТБ", brand: "Samsung", model: "990 PRO", category: "SSD", mpn: "" });
+    const row = assessOffer(ssd, offer(`SSD Samsung 990 PRO ${variants} NVMe`), ssd.name);
+    expect(row?.assessment?.group).toBe("needs_review");
+    expect(row?.assessment?.reasons.join(" ")).toContain("несколько объёмов");
+    expect(row?.assessment?.reasons).not.toContain("Объём совпадает");
+  });
+
+  it("distinguishes repeated SSD capacity, incompatible capacity and a laptop RAM + SSD configuration", () => {
+    const ssd = product({ name: "Samsung 990 PRO 2 ТБ", brand: "Samsung", model: "990 PRO", category: "SSD", mpn: "" });
+    expect(assessOffer(ssd, offer("SSD Samsung 990 PRO 2ТБ (2TB)"), ssd.name)?.assessment?.group).toBe("match");
+    expect(assessOffer(ssd, offer("SSD Samsung 990 PRO 1/4 ТБ"), ssd.name)).toBeNull();
+    const laptop = product({ name: "Lenovo ThinkPad T14 512 ГБ", category: "Ноутбуки", model: "ThinkPad T14", brand: "Lenovo", mpn: "" });
+    expect(assessOffer(laptop, offer("Lenovo ThinkPad T14 16 ГБ 512 ГБ"), laptop.name)?.assessment?.group).toBe("match");
+  });
+
+  it("matches separated Kyocera article blocks only with exact boundaries", () => {
+    const part = product({ name: "Kyocera 302N494021", brand: "Kyocera", model: "302N494021", mpn: "302N494021", category: "Каталог" });
+    expect(assessOffer(part, offer("Узел Kyocera 302N 494021"), part.name)?.assessment?.group).toBe("match");
+    expect(assessOffer(part, offer("Узел Kyocera 302N 494021X"), part.name)).toBeNull();
+  });
+
   it("matches an explicit original identity but does not claim authenticity", () => {
     const assessed = assessOffer(
       product(),

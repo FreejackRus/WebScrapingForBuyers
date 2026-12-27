@@ -40,6 +40,8 @@ describe("priceHistoryPoint", () => {
       offer({ price: 1000 }),
       offer({ price: 100, priceAnomaly: "too_low" }),
       offer({ price: 200, demo: true }),
+      offer({ price: 50, match: "analog" }),
+      offer({ price: 60, match: "doubtful" }),
       offer({ price: 300, assessment: { group: "needs_review" } as NonNullable<Offer["assessment"]> }),
       offer({ price: 1500, source: "NETLAB" }),
     ], "2026-10-02T00:00:00.000Z");

@@ -152,7 +152,7 @@ const CATEGORY_HINTS: CategoryHint[] = [
   { pattern: /(?:[1-5]0[5-9]0|[67][5-9]00)(?:\s*(?:ti|super|xt|xtx))?\s+\d{1,2}\s*(?:gb|гб)(?![a-zа-яё0-9])/u, category: "Видеокарты", weak: true },
   // SSD series that are sold without the word «SSD»: «990 pro 2тб», «870 evo».
   { pattern: /(?:9[789]0|8[67]0)\s*(?:pro|evo|plus)(?![a-z0-9])/u, category: "SSD", weak: true },
-  { pattern: /legion go(?:\s|$)|rog ally|steam deck|msi claw|портативн[а-яё]* (?:игров[а-яё]* )?(?:консол|приставк)|handheld gaming/u, category: "Игровые консоли" },
+  { pattern: /legion go(?![a-zа-яё0-9])|rog ally|steam deck|msi claw|портативн[а-яё]* (?:игров[а-яё]* )?(?:консол|приставк)|handheld gaming/u, category: "Игровые консоли" },
   { pattern: /чех(?:ол|л)|коврик|защитн[а-яё]* (?:стекло|плёнк|пленк)|подставк[а-яё]* для (?:ноутбук|телефон|планшет)|сумк[а-яё]* для ноутбук|рюкзак для ноутбук/u, category: "Аксессуары IT" },
   { pattern: /кабел|displayport|hdmi(?![a-z])|переходник|адаптер|type-c|usb-c|патч-корд|patch ?cord/u, category: "Кабели и адаптеры" },
   { pattern: /графическ[а-яё]* планшет|graphics tablet|wacom|xp-?pen/u, category: "Графические планшеты" },
@@ -179,7 +179,7 @@ const CATEGORY_HINTS: CategoryHint[] = [
   { pattern: /монитор|monitor/u, category: "Мониторы" },
   { pattern: /ноутбук|laptop|notebook|macbook|thinkpad|ideapad|latitude|inspiron|vivobook|zenbook/u, category: "Ноутбуки" },
   { pattern: /legion|nitro|omen(?![a-z])|predator/u, category: "Ноутбуки", weak: true },
-  { pattern: /планшет|ipad(?![a-z])|galaxy tab|matepad|mi pad|redmi pad|tablet/u, category: "Планшеты" },
+  { pattern: /планшет|ipad(?![a-z])|galaxy tab|matepad|mi pad|redmi pad|tablet|legion\s+y700(?![a-z0-9])/u, category: "Планшеты" },
   { pattern: /смартфон|телефон|iphone|galaxy [sazm]\d|галакси|pixel \d|redmi|poco(?![a-z])|honor(?![a-z])|realme/u, category: "Смартфоны" },
   { pattern: /системн[а-яё]* блок|десктоп|настольн[а-яё]* (?:пк|компьютер)|мини-?пк|моноблок|mac mini|nuc(?![a-z0-9])/u, category: "Компьютеры" },
   { pattern: /компьютер(?!н)/u, category: "Компьютеры" },
@@ -283,6 +283,13 @@ export function hasKnownBrand(text: string): boolean {
 /** The words of a query without brand names, Latin or Cyrillic ("самсунг", "логитек"). */
 export function withoutKnownBrands(text: string): string[] {
   return textTokens(text).filter((token) => !KNOWN_BRANDS.includes(token));
+}
+
+/** Part numbers like 302N494021 are also printed as two blocks, 302N-494021. */
+export function hasSeparatedArticle(text: string, mpn: string): boolean {
+  const parts = /^(\d{1,4}[a-z]{1,3})(\d{4,}[a-z0-9]*)$/i.exec(mpn);
+  if (!parts) return false;
+  return new RegExp("(?<![\\p{L}\\p{N}])" + parts[1] + "[\\s-]+" + parts[2] + "(?![\\p{L}\\p{N}])", "iu").test(text);
 }
 
 export function extractMpn(text: string): string {
