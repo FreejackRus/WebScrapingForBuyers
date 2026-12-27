@@ -110,6 +110,14 @@ describe("NETLAB price feed parsing", () => {
 });
 
 describe("NetlabPriceFeedAdapter", () => {
+  it("allows a named console without digits through the article prefilter", () => {
+    const item = parseNetlabOffer(XML.slice(XML.indexOf('<offer id="1001188"'), XML.indexOf("</offer>")))!;
+    const query = productFromQuery("Lenovo Legion Go");
+    const console = { ...item, pn: "83L0000BL", name: "Lenovo Legion Go 1 ТБ", model: "Legion Go", category: "Игровые консоли" };
+    expect(isNetlabCandidate(console, query)).toBe(true);
+    expect(isNetlabCandidate({ ...console, name: "Lenovo Legion 7", model: "Legion 7" }, query)).toBe(false);
+  });
+
   it("downloads once, converts USD by the file rate and matches by part number", async () => {
     const fetchImpl = vi.fn(async () => new Response(new Uint8Array(zipOf("Price.xml", cp1251(XML)))));
     const adapter = new NetlabPriceFeedAdapter({ fetchImpl: fetchImpl as unknown as typeof fetch, column: "B" });
