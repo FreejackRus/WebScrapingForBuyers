@@ -1,3 +1,5 @@
+import { fileURLToPath } from "node:url";
+
 import type { Offer, QualityResult } from "@peremena/contracts";
 import { describe, expect, it } from "vitest";
 
@@ -28,13 +30,54 @@ describe("quality eval", () => {
   it("summarizes and lists failed queries", () => {
     const result = summarize(
       [
-        { query: "a", total: 5, precision: 1, distributorRows: 0, topInStock: 3, top: [] },
-        { query: "b", total: 0, precision: 0, distributorRows: 0, topInStock: 0, top: [] },
+        { query: "a", total: 5, marketplaceRows: 3, precision: 1, distributorRows: 0, topInStock: 3, top: [] },
+        { query: "b", total: 0, marketplaceRows: 0, precision: 0, distributorRows: 0, topInStock: 0, top: [] },
       ],
       "now",
     );
     expect(result).toMatchObject({ cases: 2, marketplacePrecision: 0.5, empty: 1, perfect: 1, distributorPrecision: null, alerts: [] });
     expect(result.failedQueries.map((q) => q.query)).toEqual(["b"]);
+  });
+
+  it("reports marketplace coverage separately, including wrong results in the precision denominator", () => {
+    const c = { query: "ssd", top: "ssd" };
+    const scores = [
+      scoreCase(c, [offer("SSD", "Ozon", 1), offer("HDD", "Ozon", 2)]),
+      scoreCase(c, [offer("HDD", "Ozon", 1)]),
+      scoreCase(c, [1, 2, 3, 4].map((rank) => offer("SSD", "NETLAB", rank))),
+      scoreCase(c, []),
+    ];
+    expect(summarize(scores, "now")).toMatchObject({
+      marketplacePrecision: 0.125, marketplacePrecisionOnResults: 0.25,
+      marketplaceCases: 2, marketplaceCoverage: 0.5, distributorOnly: 1, empty: 1,
+    });
+    expect(summarize(scores.slice(2), "now")).toMatchObject({
+      marketplacePrecisionOnResults: null, marketplaceCoverage: 0, marketplaceCases: 0,
+    });
+  });
+
+  it("distinguishes empty responses from failed and unfinished searches, even for non-article cases", async () => {
+    const evaluator = new QualityEvaluator(
+      async (query, observe) => {
+        if (query === "failed") throw new Error("transport failed");
+        if (query === "unavailable") observe?.([], [{ source: "Ozon", status: "error", outcome: "unavailable" }]);
+        if (query === "slow") observe?.([], [{ source: "Ozon", status: "loading" }]);
+        if (query === "empty") {
+          observe?.([], [{ source: "Ozon", status: "loading" }]);
+          observe?.([], [{ source: "Ozon", status: "done", outcome: "nothing_found" }]);
+        }
+        if (query === "partial") {
+          observe?.([], [{ source: "Ozon", status: "error" }, { source: "Авито", status: "done" }]);
+          return [offer("SSD", "Авито", 1)];
+        }
+        return [];
+      },
+      () => ["failed", "unavailable", "slow", "empty", "partial"].map((query) => ({ query })),
+    );
+    await expect(evaluator.run()).resolves.toMatchObject({
+      cases: 5, marketplaceCases: 1, marketplacePrecision: 0.2, marketplacePrecisionOnResults: 1,
+      empty: 4, errors: 3, emptyWithoutErrors: 1,
+    });
   });
 
   it("alerts on a 5-point precision drop or 3 more empty results", () => {
@@ -85,8 +128,17 @@ describe("quality eval", () => {
     expect(nextRunDelay(base, week, now + 86_400_000, 600_000)).toBe(6 * 86_400_000);
   });
 
-  it("ships the repo cases", () => {
-    expect(loadQualityCases().length).toBeGreaterThanOrEqual(30);
+  it("keeps the weekly set small and the opt-in benchmark at 100 distinct queries", () => {
+    const weekly = loadQualityCases();
+    expect(weekly).toHaveLength(33);
+    const extra = loadQualityCases(fileURLToPath(new URL("../../../../eval/search-cases-extra.json", import.meta.url)));
+    const all = [...weekly, ...extra];
+    expect(all).toHaveLength(100);
+    expect(new Set(all.map(({ query }) => query.trim().toLowerCase())).size).toBe(100);
+    for (const c of extra) {
+      expect(c.top).toBeTruthy();
+      expect(scoreCase(c, [offer(c.query, "Ozon", 1)]).precision, c.query).toBe(1);
+    }
   });
 
   it("runs cases sequentially and keeps one run at a time", async () => {
