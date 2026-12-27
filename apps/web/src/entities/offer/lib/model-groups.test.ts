@@ -17,6 +17,14 @@ describe("modelGroups", () => {
     expect(groups).toEqual([{ key: "K380", count: 2, fromPrice: 900 }, { key: "K380S", count: 1, fromPrice: 1500 }]);
   });
 
+  it("keeps archive and compatible prices out of the model selector", () => {
+    const groups = modelGroups([
+      row("a", "K380", 1200, { match: "exact" }), row("b", "K380S", 1500, { match: "exact" }),
+      row("c", "K380", 100, { freshness: "fallback" }), row("d", "K380S", 150, { match: "analog" }),
+    ]);
+    expect(groups.map(group => group.fromPrice)).toEqual([1200, 1500]);
+  });
+
   it("shows nothing for a single model and ignores demo or anomalous rows", () => {
     expect(modelGroups([row("a", "K380", 1000), row("b", "K380S", 5, { priceAnomaly: "too_low" })])).toEqual([]);
   });

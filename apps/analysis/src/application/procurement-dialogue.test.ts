@@ -7,6 +7,14 @@ const offer = (id: string, title: string, price: number, availability = "скл�
 const snapshot: SearchSnapshot = {id:"s",query:"12400F",product:{id:"p",name:"Процессор Intel 12400F",model:"12400F",brand:"Intel",mpn:"",category:"Процессоры",characteristics:{}},status:"complete",sources:[{source:"NETLAB",status:"done"}],offers:[offer("oem","Intel i5-12400F OEM",12000),offer("box","Intel i5-12400F BOX",14500),offer("unknown","Intel i5-12400F BOX",13500,"Неизвестно")]};
 const narrator = () => ({name:"test",summarize:vi.fn(async()=>({summary:"Выдуманная цена 1 ₽, в наличии 999 шт.",warnings:[]})),answer:vi.fn(async()=>({summary:"Найдено 100 товаров",warnings:[],intent:"search" as const,searchQuery:"ошибочная модель"}))});
 describe("reliable procurement dialogue",()=>{
+ it("reports the match filter and never recommends an unconfirmed row", async () => {
+   const review: SearchSnapshot = { ...snapshot, offers: [{ ...snapshot.offers[0]!, match: "doubtful" }] };
+   const context = { tableFilter: { matchGroup: "review" as const } };
+   const why = await analyzeSnapshot(review, "почему этот?", undefined, { context });
+   expect(why.selectedOfferIds).toEqual([]);
+   const status = await analyzeSnapshot(review, "какие фильтры сейчас?", undefined, { context });
+   expect(status.summary).toMatch(/требуется проверка/iu);
+ });
  it("preserves the buyer's match filter when comparing prices", () => {
    const row = offer("matched", "Intel 12400F", 12500);
    const alternative: Offer = { ...row, match: "analog", id: "other" };

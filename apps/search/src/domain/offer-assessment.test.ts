@@ -48,7 +48,7 @@ describe("offer assessment", () => {
     expect(row?.match).toBe("analog");
   });
 
-  it.each(["стекло для экрана", "накладки на стики", "Gamepad"])("rejects a console name followed by %s", (title) => {
+  it.each(["стекло для экрана", "накладки на стики", "Gamepad", "зарядное устройство", "док станция", "запасная батарея", "защитный кейс"])("rejects a console name followed by %s", (title) => {
     const device = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
     expect(assessOffer(device, offer("Lenovo Legion Go " + title), device.name)).toBeNull();
   });
