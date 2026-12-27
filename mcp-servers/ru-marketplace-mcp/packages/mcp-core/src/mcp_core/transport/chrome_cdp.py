@@ -38,6 +38,7 @@ import asyncio
 import base64
 import binascii
 import json
+import logging
 import math
 import os
 import re
@@ -912,6 +913,38 @@ async def reveal_owned_page(page: PageLike) -> bool:
                 pass
 
 
+async def _close_raw_target(browser: _RawCdpPage, browser_ws: str, target_id: str) -> None:
+    """Retry a lost close once, only against the original browser and page."""
+    target = {"targetId": target_id}
+    timeout = min(_RAW_CONNECT_TIMEOUT_S, _TAB_OP_TIMEOUT_S)
+    try:
+        async with asyncio.timeout(timeout):
+            await browser._send("Target.closeTarget", target, timeout=timeout)
+        return
+    except Exception as exc:
+        first_error = type(exc).__name__
+
+    # A lost reply can also mean the tab is already gone. Never rediscover
+    # a different browser or select a replacement page by URL or position.
+    try:
+        async with (
+            asyncio.timeout(min(timeout, 2.0)),
+            _websockets.connect(
+                browser_ws,
+                max_size=_RAW_MAX_FRAME_BYTES,
+                open_timeout=_RAW_CONNECT_TIMEOUT_S,
+                close_timeout=1.0,
+                ping_interval=_RAW_PING_INTERVAL_S,
+            ) as ws,
+        ):
+            retry = _RawCdpPage(ws, "")
+            info = (await retry._send("Target.getTargetInfo", target)).get("targetInfo", {})
+            if info.get("targetId") == target_id and info.get("type") == "page":
+                await retry._send("Target.closeTarget", target)
+    except Exception as exc:
+        logging.getLogger(__name__).warning("CDP tab close unconfirmed (%s, %s)", first_error, type(exc).__name__)
+
+
 @asynccontextmanager
 async def _raw_cdp_page(url: str, wait_ms: int) -> AsyncIterator[_RawCdpPage]:
     """Open a tab over raw CDP, mirroring open_page's guarantees."""
@@ -978,13 +1011,7 @@ async def _raw_cdp_page(url: str, wait_ms: int) -> AsyncIterator[_RawCdpPage]:
                     await asyncio.to_thread(_hide_chrome_windows)
                 yield page
         finally:
-            try:
-                await asyncio.wait_for(
-                    browser._send("Target.closeTarget", {"targetId": target_id}, timeout=_RAW_CONNECT_TIMEOUT_S),
-                    timeout=_TAB_OP_TIMEOUT_S,
-                )
-            except Exception:
-                pass
+            await _close_raw_target(browser, browser_ws, target_id)
             # Closing the tab un-hides the app again; tuck it away between calls.
             if STEALTH and sys.platform in ("win32", "darwin"):
                 await asyncio.to_thread(_hide_chrome_windows)
