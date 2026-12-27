@@ -176,6 +176,17 @@ describe("NETLAB background refresh", () => {
   const minute = 60_000;
   const response = (xml = XML) => new Response(new Uint8Array(zipOf("Price.xml", cp1251(xml))));
 
+  it("does not turn a long TTL into a 1 ms polling loop", async () => {
+    vi.useFakeTimers();
+    const fetchImpl = vi.fn<typeof fetch>().mockResolvedValueOnce(response());
+    const adapter = new NetlabPriceFeedAdapter({ fetchImpl, ttlMs: 30 * 24 * 60 * minute });
+    adapter.start();
+    await adapter.load();
+    await vi.advanceTimersByTimeAsync(minute);
+    adapter.stop();
+    expect(fetchImpl).toHaveBeenCalledOnce();
+  });
+
   it("serves the current list during prefetch, marks expired rows after timeout and recovers", async () => {
     vi.useFakeTimers({ now: Date.parse("2026-10-07T13:03:00Z") });
     const fetchImpl = vi.fn<typeof fetch>()
