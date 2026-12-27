@@ -25,6 +25,18 @@ export function sourceTone(source: SourceHealth): SourceTone {
 
 export const percent = (value: number | null | undefined) => (value === null || value === undefined ? "—" : `${Math.round(value * 100)}%`);
 
+export function qualityBreakdown(result: QualityResult): string | undefined {
+  if (result.marketplaceCases === undefined) return undefined;
+  return [
+    `Маркетплейсы дали предложения по ${result.marketplaceCases} из ${result.cases} запросов (${percent(result.marketplaceCoverage)}).`,
+    `Точность в непустой выдаче — ${percent(result.marketplacePrecisionOnResults)}.`,
+    "Учитываются и архивные предложения, и карточки для проверки.",
+    result.distributorOnly !== undefined && `Только у дистрибьюторов — ${result.distributorOnly}.`,
+    result.errors !== undefined && result.emptyWithoutErrors !== undefined &&
+      `Пустых выдач со сбоями — ${result.errors}, без сбоев — ${result.emptyWithoutErrors}.`,
+  ].filter(Boolean).join(" ");
+}
+
 export function formatTime(iso?: string): string {
   if (!iso) return "—";
   const date = new Date(iso);

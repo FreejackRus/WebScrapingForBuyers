@@ -3,7 +3,7 @@ import { useCallback, useEffect, useState } from "react";
 
 import { useUserStore } from "entities/user";
 
-import { adminAlerts, formatTime, narrationSummary, percent, sourceTone, systemHealthApi, trendPoints } from "../lib";
+import { adminAlerts, formatTime, narrationSummary, percent, qualityBreakdown, sourceTone, systemHealthApi, trendPoints } from "../lib";
 
 const toneLabel = { ok: "Работает", warn: "Сбой", error: "Не отвечает", unknown: "Нет данных" } as const;
 
@@ -55,6 +55,7 @@ export function SystemHealthPanel() {
   const [starting, setStarting] = useState(false);
   const results = quality?.results ?? [];
   const last = results.at(-1);
+  const breakdown = last && qualityBreakdown(last);
   const running = quality?.running === true;
 
   const runQuality = async () => {
@@ -151,12 +152,13 @@ export function SystemHealthPanel() {
       {last ? (
         <div className="quality-summary">
           <p>
-            Замер от {formatTime(last.at)}: точность маркетплейсов <b>{percent(last.marketplacePrecision)}</b>, дистрибьюторов{" "}
-            <b>{percent(last.distributorPrecision)}</b>, без ошибок {last.perfect} из {last.cases}, пустых выдач {last.empty}, в
-            наличии {percent(last.inStockShare)}.
+            Замер от {formatTime(last.at)}. Общий балл маркетплейсов с учётом пустых выдач — <b>{percent(last.marketplacePrecision)}</b>.
+            {" "}Точность дистрибьюторов — <b>{percent(last.distributorPrecision)}</b>.
+            {" "}Без ошибок в топ-3 маркетплейсов — {last.perfect} из {last.cases}. Пустых выдач — {last.empty}. В наличии — {percent(last.inStockShare)}.
           </p>
+          {breakdown && <p>{breakdown}</p>}
           {results.length > 1 && (
-            <svg className="quality-trend" viewBox="-4 -4 168 48" width="168" height="48" role="img" aria-label="Динамика точности маркетплейсов">
+            <svg className="quality-trend" viewBox="-4 -4 168 48" width="168" height="48" role="img" aria-label="Динамика общего балла маркетплейсов">
               <polyline points={trendPoints(results, 160, 40)} fill="none" stroke="currentColor" strokeWidth="2" />
             </svg>
           )}

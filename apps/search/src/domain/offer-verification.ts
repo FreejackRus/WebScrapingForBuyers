@@ -45,6 +45,14 @@ export function applyCardFacts(offer: Offer, facts: CardFacts, product: Product,
     return result ? [result] : [];
   });
   const confirmsModel = assessed.some((row) => row.assessment?.group === "match");
+  const assessment = assessed.at(-1)?.assessment;
+  if (assessment?.group === "needs_review") {
+    return {
+      ...offer,
+      assessment,
+      verification: { status: "partial", checkedAt, note: "Вариант на карточке не подтверждён. Сохранена цена из выдачи" },
+    };
+  }
   if (facts.title && assessed.length === 0) {
     const reasons = [...(offer.assessment?.reasons ?? []), "Карточка товара не подтверждает запрошенную модель"];
     return {

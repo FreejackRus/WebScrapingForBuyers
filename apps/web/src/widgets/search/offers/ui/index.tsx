@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState, type PointerEvent, type ReactNode } from "react";
-import { isCurrentComparableOffer, offerAvailabilityStatus, type OfferReviewItem, type OfferTableFilter, type ProductCondition } from "@peremena/contracts";
+import { isCurrentComparableOffer, offerAvailabilityStatus, offerMatchGroup, type OfferReviewItem, type OfferTableFilter, type ProductCondition } from "@peremena/contracts";
 import { downloadOffersCsv, encodeSearchLink, OFFER_PAGE_SIZES, useChannelOffers, useFilteredOffers, useOfferCard, useOfferColumns, useOfferTable } from "features/search";
 import { analysisApi, useAnalysisStore } from "entities/analysis";
-import { conditionLabels, matchLabels, modelGroups, PRICE_ANOMALY_HINT, PRICE_ANOMALY_LABEL, titleSpecs, verificationLabels } from "entities/offer";
+import { conditionLabels, matchGroupLabels, modelGroups, PRICE_ANOMALY_HINT, PRICE_ANOMALY_LABEL, titleSpecs, verificationLabels } from "entities/offer";
 import type { OfferSortColumn } from "entities/offer";
 import { useSearchStore } from "entities/search";
 import { fetchedTime, money } from "shared/lib";
@@ -139,6 +139,7 @@ export function OfferTable() {
   };
 
   const activeChips: Array<{ key: string; label: string; clear: () => void }> = [];
+  if (tableFilter?.matchGroup) activeChips.push({ key: "matchGroup", label: matchGroupLabels[tableFilter.matchGroup], clear: () => updateFilter("matchGroup", undefined) });
   if (offerFilter) activeChips.push({ key: "text", label: `Поиск: ${offerFilter}`, clear: () => setOfferFilter("") });
   if (tableFilter?.inStockOnly) activeChips.push({ key: "stock", label: "В наличии", clear: () => updateFilter("inStockOnly", undefined) });
   if (tableFilter?.cheaperOnly) activeChips.push({ key: "cheaper", label: "Подешевели", clear: () => updateFilter("cheaperOnly", undefined) });
@@ -202,7 +203,7 @@ export function OfferTable() {
         {cell("title", (
           <>
             <div className="offer-title">{offer.title}</div>
-            {titleSpecs(offer.title).length ? (
+            {offer.assessment?.group !== "needs_review" && titleSpecs(offer.title).length ? (
               <div className="offer-specs" aria-label="Характеристики из названия">
                 {titleSpecs(offer.title).map((spec) => <span key={spec}>{spec}</span>)}
               </div>
@@ -231,7 +232,7 @@ export function OfferTable() {
         ))}
         {cell("match", (
           <div className="offer-match">
-            <span className={`match ${offer.match}`}>{matchLabels[offer.match]}</span>
+            <span className={`match ${offer.assessment?.group === "needs_review" ? "doubtful" : offer.match}`}>{matchGroupLabels[offerMatchGroup(offer)]}</span>
             <small>{conditionLabels[offer.condition]}</small>
           </div>
         ))}
@@ -331,7 +332,7 @@ export function OfferTable() {
               type="button"
               className="ghost"
               title="CSV для Excel: строки текущей вкладки с учётом фильтров"
-              onClick={() => downloadOffersCsv(filtered.filter((offer) => offer.assessment?.group !== "needs_review"), (offer) => matchLabels[offer.match], snapshot?.product.name ?? "poisk")}
+              onClick={() => downloadOffersCsv(filtered.filter((offer) => offer.assessment?.group !== "needs_review"), (offer) => matchGroupLabels[offerMatchGroup(offer)], snapshot?.product.name ?? "poisk")}
             >
               Таблица в CSV
             </button>
@@ -417,6 +418,12 @@ export function OfferTable() {
         ) : null}
         <label>Максимальная цена
           <input aria-invalid={budgetInvalid || undefined} inputMode="decimal" value={budgetDraft} onChange={(event) => setBudgetDraft(event.target.value)} onBlur={applyBudget} onKeyDown={(event) => { if (event.key === "Enter") applyBudget(); }} placeholder="Без ограничения" />
+        </label>
+        <label>Соответствие
+          <select value={tableFilter?.matchGroup ?? ""} onChange={(event) => updateFilter("matchGroup", (event.target.value || undefined) as OfferTableFilter["matchGroup"])}>
+            <option value="">Все совпадения</option>
+            {Object.entries(matchGroupLabels).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+          </select>
         </label>
         <label>Состояние товара
           <select value={tableFilter?.conditions?.[0] ?? ""} onChange={(event) => updateFilter("conditions", event.target.value ? [event.target.value as ProductCondition] : undefined)}>
@@ -543,7 +550,7 @@ export function OfferTable() {
       </div>
       <CompareBar />
       {reviewRows.length > 0 && (
-        <details className="offer-review-group">
+        <details className="offer-review-group" open={tableFilter?.matchGroup === "review"}>
           <summary>Требует уточнения — {reviewRows.length}</summary>
           <div className="offer-ai-review">
             <button type="button" className="ghost" disabled={aiReviewState === "loading" || running} onClick={() => void runAiReview()}>

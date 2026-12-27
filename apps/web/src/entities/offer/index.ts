@@ -5,6 +5,7 @@ export {
   groupSameOffers,
   offerGroupKey,
   matchLabels,
+  matchGroupLabels,
   modelGroups,
   nextOfferSort,
   PRICE_ANOMALY_HINT,

@@ -191,19 +191,24 @@ function pageYield(value: string): number | undefined {
 function assessConditions(query: string, product: Product, title: string, reasons: string[]): "match" | "review" | "reject" {
   const fallback = selectedFacts(product);
   let state: "match" | "review" = "match";
-  const wantedCapacity = capacities(query).length > 0 ? capacities(query) : capacities(fallback);
+  const drive = product.category === "SSD" || product.category === "Жёсткие диски";
+  const typed = capacities(query);
+  const wantedCapacity = typed.length > 0 ? typed : capacities(fallback);
+  const offeredCapacity = capacities(drive ? expandCapacityChoices(title) : title);
+  // A 2 TB drive is also listed as 2000 GB. Keep RAM and other device capacities exact.
+  const size = (gb: number) => drive && gb % 1000 === 0 ? gb / 1000 * 1024 : gb;
+  const sizes = new Set(offeredCapacity.map(size));
+  if (drive && sizes.size > 1) {
+    reasons.push("В карточке несколько объёмов. Проверьте цену выбранного варианта");
+    state = "review";
+  }
   if (wantedCapacity.length > 0) {
-    const drive = product.category === "SSD" || product.category === "Жёсткие диски";
-    const offeredCapacity = capacities(drive ? expandCapacityChoices(title) : title);
     if (offeredCapacity.length === 0) {
       reasons.push("Объём не указан");
       state = "review";
-    } else if (wantedCapacity.some((value) => !offeredCapacity.includes(value))) {
+    } else if (wantedCapacity.some((value) => !sizes.has(size(value)))) {
       return "reject";
-    } else if (drive && new Set(offeredCapacity).size > 1) {
-      state = "review";
-      reasons.push("В карточке несколько объёмов. Проверьте цену выбранного варианта");
-    } else {
+    } else if (state === "match") {
       reasons.push("Объём совпадает");
     }
   }
@@ -271,7 +276,7 @@ export function assessOffer(
     if (hasExtraVariantSuffix(product, offer.title.toLowerCase())) return reject("identity");
     // A case can be named after the console. Keep bundles such as «консоль с чехлом».
     const mainItem = offer.title.split(/\s+(?:с|в комплекте с|with)\s+|\s*\+\s*/iu, 1)[0]!;
-    if (/(?:чех(?:ол|л)|защитн\p{L}*\s+стекл|пл[её]нк|аксессуар|наклейк|док-?станци|коннектор|\bcase\b|\bcover\b)/iu.test(mainItem)) return reject("part");
+    if (/(?:чех(?:ол|л)|стекл|пл[её]нк|аксессуар|наклейк|накладк|сумк|док-?станци|коннектор|геймпад|\b(?:case|cover|gamepad|dock|skin)\b)/iu.test(mainItem)) return reject("part");
   }
   // A compatible model can also be copied into the part's article field.
   if (KEYBOARD_PART.test(offer.title) && !KEYBOARD_PART.test(query) && !KEYBOARD_PART.test(product.name)) {
@@ -355,5 +360,6 @@ export function assessOffer(
   const conditions = assessConditions(query, product, offer.title, reasons);
   if (conditions === "reject") return reject("specification");
   if (conditions === "review") group = "needs_review";
-  return { ...offer, ...(analog ? { match: "analog" as const } : {}), assessment: { group, reasons } };
+  const compatible = offeredOrigin === "compatible" && !/(?:^|\s)(?:аналог\p{L}*|replacement)(?=$|\s)/iu.test(offer.title);
+  return { ...offer, ...(analog ? { match: "analog" as const } : {}), assessment: { group, reasons, ...(compatible ? { compatible } : {}) } };
 }

@@ -226,7 +226,10 @@ export function isNetlabCandidate(item: NetlabFeedItem, product: Product): boole
   const haystack = normalizeCode(`${item.pn} ${item.name} ${item.model}`);
   if (mpn.length >= 4 && haystack.includes(mpn)) return true;
   const tokens = identityTokens(`${product.model} ${product.mpn}`);
-  if (tokens.length === 0) return false;
+  if (tokens.length === 0) {
+    const model = normalizeCode(product.model);
+    return expected === "Игровые консоли" && model.length >= 5 && haystack.includes(model);
+  }
   const words = new Set(identityTokens(`${item.pn} ${item.name} ${item.model}`));
   // Whole tokens only: «G102» must not match the switch «SG1024».
   return tokens.every((token) => words.has(token));

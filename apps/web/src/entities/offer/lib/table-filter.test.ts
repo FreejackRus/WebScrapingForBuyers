@@ -34,7 +34,7 @@ it("filters by match group without promoting uncertain or compatible rows to bes
     expect(applyTableFilter(rows, { matchGroup }).map(o => o.id)).toEqual([matchGroup]);
   }
   expect(rows.filter(isCurrentComparableOffer)).toEqual([first]);
-  expect(isCurrentComparableOffer({ ...first, match: "probable", assessment: undefined })).toBe(false);
+  expect(isCurrentComparableOffer({ ...offer("legacy", "В наличии"), match: "probable" })).toBe(false);
   expect(isCurrentComparableOffer({ ...first, assessment: { group: "match", compatible: true, reasons: [] } })).toBe(false);
 });
 
