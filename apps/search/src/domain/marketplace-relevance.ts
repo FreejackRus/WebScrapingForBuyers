@@ -348,11 +348,17 @@ function sameCapacity(left: number, right: number): boolean {
   return Math.abs(left - right) < 1 || Math.abs(left * 1.024 - right) < 1 || Math.abs(right * 1.024 - left) < 1;
 }
 
+/** In marketplace listings one trailing unit may cover several selectable sizes. */
+export function expandCapacityChoices(title: string): string {
+  return title.replace(/(?<![\p{L}\p{N}])((?:\d{1,4}\s*\/\s*){1,6}\d{1,4})\s*(tb|тб|gb|гб)(?![\p{L}\p{N}])/giu,
+    (_, sizes: string, unit: string) => sizes.split("/").map((size) => size.trim() + unit).join(" "));
+}
+
 /** The query names a capacity and the title names only other capacities. */
 export function hasCapacityMismatch(model: string, title: string): boolean {
   const requested = capacitiesGb(model);
   if (requested.length === 0) return false;
-  const offered = capacitiesGb(title);
+  const offered = capacitiesGb(expandCapacityChoices(title));
   if (offered.length === 0) return false;
   return !offered.some((size) => requested.some((wanted) => sameCapacity(size, wanted)));
 }

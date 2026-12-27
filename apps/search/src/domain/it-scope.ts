@@ -1,6 +1,6 @@
 import type { Offer, Product } from "@peremena/contracts";
 
-import { hasKnownBrand, inferCategory, withoutKnownBrands } from "./product-from-query.js";
+import { hasSeparatedArticle, hasKnownBrand, inferCategory, withoutKnownBrands } from "./product-from-query.js";
 
 /**
  * The only blocklist: household goods sold under brands that also make IT equipment
@@ -17,7 +17,7 @@ const NON_IT_MARKERS = [
 ];
 
 const IT_CATEGORIES = new Set([
-  "Смартфоны", "Планшеты", "Графические планшеты", "Серверы", "Ноутбуки", "Компьютеры", "Мониторы", "Проекторы", "Клавиатуры", "Мыши",
+  "Игровые консоли", "Смартфоны", "Планшеты", "Графические планшеты", "Серверы", "Ноутбуки", "Компьютеры", "Мониторы", "Проекторы", "Клавиатуры", "Мыши",
   "SSD", "Видеокарты", "Процессоры", "Материнские платы", "Жёсткие диски",
   "Блоки питания", "Корпуса ПК", "Охлаждение ПК", "Гарнитуры", "Веб-камеры", "Сеть", "ИБП", "Печать", "Док-станции",
   "ОЗУ", "Кабели и адаптеры", "Аксессуары IT",
@@ -60,7 +60,7 @@ function hasProductIdentity(product: Product, offer: Offer): boolean {
   const mpn = product.mpn.trim().toLocaleLowerCase("ru");
   const model = product.model.trim().toLocaleLowerCase("ru");
   return (
-    (mpn.length >= 4 && text.includes(mpn)) ||
+    (mpn.length >= 4 && (text.includes(mpn) || hasSeparatedArticle(text, mpn))) ||
     (model.length >= 4 && text.includes(model)) ||
     identifierTokens(product.name).some((token) => text.includes(token))
   );

@@ -179,7 +179,7 @@ const CATEGORY_HINTS: CategoryHint[] = [
   { pattern: /монитор|monitor/u, category: "Мониторы" },
   { pattern: /ноутбук|laptop|notebook|macbook|thinkpad|ideapad|latitude|inspiron|vivobook|zenbook/u, category: "Ноутбуки" },
   { pattern: /legion|nitro|omen(?![a-z])|predator/u, category: "Ноутбуки", weak: true },
-  { pattern: /планшет|ipad(?![a-z])|galaxy tab|matepad|mi pad|redmi pad|tablet/u, category: "Планшеты" },
+  { pattern: /планшет|ipad(?![a-z])|galaxy tab|matepad|mi pad|redmi pad|tablet|legion\s+y700(?![a-z0-9])/u, category: "Планшеты" },
   { pattern: /смартфон|телефон|iphone|galaxy [sazm]\d|галакси|pixel \d|redmi|poco(?![a-z])|honor(?![a-z])|realme/u, category: "Смартфоны" },
   { pattern: /системн[а-яё]* блок|десктоп|настольн[а-яё]* (?:пк|компьютер)|мини-?пк|моноблок|mac mini|nuc(?![a-z0-9])/u, category: "Компьютеры" },
   { pattern: /компьютер(?!н)/u, category: "Компьютеры" },
@@ -283,6 +283,13 @@ export function hasKnownBrand(text: string): boolean {
 /** The words of a query without brand names, Latin or Cyrillic ("самсунг", "логитек"). */
 export function withoutKnownBrands(text: string): string[] {
   return textTokens(text).filter((token) => !KNOWN_BRANDS.includes(token));
+}
+
+/** Part numbers like 302N494021 are also printed as two blocks, 302N-494021. */
+export function hasSeparatedArticle(text: string, mpn: string): boolean {
+  const parts = /^(\d{1,4}[a-z]{1,3})(\d{4,}[a-z0-9]*)$/i.exec(mpn);
+  if (!parts) return false;
+  return new RegExp("(?<![\\p{L}\\p{N}])" + parts[1] + "[\\s-]+" + parts[2] + "(?![\\p{L}\\p{N}])", "iu").test(text);
 }
 
 export function extractMpn(text: string): string {

@@ -25,6 +25,12 @@ const queryBodySchema = {
 function isDirectLookup(query: string, product: Product): boolean {
   const text = query.trim().toLowerCase();
   if (text === product.mpn.toLowerCase() && /[a-z]/u.test(text)) return true;
+  const identity = text.replace(/\s+оригинальн(?:ый|ая|ые|ое)$/u, "");
+  const branded = product.brand.toLowerCase() + " " + product.mpn.toLowerCase();
+  if (/[a-z]/u.test(product.mpn.toLowerCase()) && (identity === product.mpn.toLowerCase() || identity === branded)) return true;
+  if (product.category === "Игровые консоли" && /^(?:lenovo\s+)?legion go$/u.test(text)) return true;
+  if (["SSD", "Видеокарты"].includes(product.category)
+    && /^(?:(?:samsung|nvidia|amd|geforce|radeon)\s+)?(?:\d{3}\s+(?:pro|evo)|(?:rtx|gtx|rx)\s*\d{3,4}(?:\s+(?:ti|super|xt))?)\s+\d+\s*(?:gb|гб|tb|тб)$/u.test(text)) return true;
   const model = text.replace(/^процессор\s+|\s+процессор$/gu, "");
   return product.category === "Процессоры" && /^[a-z0-9-]+$/u.test(model)
     && /\d/u.test(model) && model === product.model.toLowerCase();
