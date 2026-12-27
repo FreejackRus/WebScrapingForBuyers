@@ -386,7 +386,9 @@ export class NetlabPriceFeedAdapter implements SourceAdapter {
         this.controller = undefined;
         this.loading = undefined;
         if (this.running) {
-          this.timer = setTimeout(() => void this.refresh().catch(() => undefined), delay).unref();
+          // Node replaces an overflowing timeout with 1 ms.
+          const waitMs = Math.min(delay, 2_147_483_647);
+          this.timer = setTimeout(() => void this.refresh().catch(() => undefined), waitMs).unref();
         }
       });
     return this.loading;
