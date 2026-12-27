@@ -15,6 +15,7 @@ import { createCitilinkAgentSources } from "./infrastructure/sources/citilink-ag
 import { createHttpMarketplaceSources } from "./infrastructure/sources/http-marketplace-adapter.js";
 import { createCardVerifiersFromEnv } from "./infrastructure/sources/card-verifiers.js";
 import { createMarketplaceSourcesFromEnv } from "./infrastructure/sources/mcp-marketplace-adapter.js";
+import { NetlabPriceFeedAdapter } from "./infrastructure/sources/netlab-price-feed.js";
 
 /** Local-only fake prices. Never enable in production/hybrid compose. */
 export function allowDemoSources(): boolean {
@@ -41,6 +42,13 @@ export function buildSearchApp(options: { sources?: SourceAdapter[]; logger?: bo
     ? createDemoSources().filter((source) => !realNames.has(source.name))
     : [];
   const sources = options.sources ?? [...realSources, ...demoSources];
+  if (!options.sources && process.env.NODE_ENV === "production") {
+    const feed = realSources.find((source) => source instanceof NetlabPriceFeedAdapter);
+    if (feed) {
+      app.addHook("onReady", async () => feed.start());
+      app.addHook("onClose", async () => feed.stop());
+    }
+  }
   const searchService = new SearchService(sources, undefined, undefined, undefined, options.sources ? [] : createCardVerifiersFromEnv(), undefined, priceHistory);
   void app.register(searchRoutes, {
     searchService,
