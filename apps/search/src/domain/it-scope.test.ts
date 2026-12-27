@@ -31,6 +31,21 @@ function offer(title: string): Offer {
 }
 
 describe("IT assortment scope", () => {
+  it("keeps the handheld but not a Legion laptop, case or tablet", () => {
+    const device = productFromQuery("Lenovo Legion Go");
+    expect(isOfferInItScope(device, offer("Игровая консоль Lenovo Legion Go 8APU1 16/512 ГБ"))).toBe(true);
+    expect(isOfferInItScope(device, offer("Ноутбук Lenovo Legion 5"))).toBe(false);
+    expect(isOfferInItScope(device, offer("Чехол для Lenovo Legion Go"))).toBe(false);
+    expect(isOfferInItScope(device, offer("Планшет Lenovo Legion Y700"))).toBe(false);
+    expect(inferCategory("Lenovo Legion Y700")).toBe("Планшеты");
+  });
+
+  it("recognizes a digit-led article split into blocks, never a longer sibling", () => {
+    const part = productFromQuery("Kyocera 302N494021");
+    expect(isOfferInItScope(part, offer("Узел Kyocera 302N-494021"))).toBe(true);
+    expect(isOfferInItScope(part, offer("Узел Kyocera 302N-494021X"))).toBe(false);
+  });
+
   it("includes smartphones, tablets and their accessories", () => {
     expect(inferCategory("Apple iPhone 15 Pro")).toBe("Смартфоны");
     expect(inferCategory("Samsung Galaxy S24")).toBe("Смартфоны");

@@ -36,6 +36,28 @@ function offer(title: string, overrides: Partial<Offer> = {}): Offer {
 }
 
 describe("offer assessment", () => {
+  it.each(["1 ТБ 2 ТБ", "1TB/2TB", "1/2 ТБ", "1/2/4 ТБ", "2 ТБ, 1 ТБ, 2TB"])("asks to check the price of an SSD with options %s", (variants) => {
+    const ssd = product({ name: "Samsung 990 PRO 2 ТБ", brand: "Samsung", model: "990 PRO", category: "SSD", mpn: "" });
+    const row = assessOffer(ssd, offer(`SSD Samsung 990 PRO ${variants} NVMe`), ssd.name);
+    expect(row?.assessment?.group).toBe("needs_review");
+    expect(row?.assessment?.reasons.join(" ")).toContain("несколько объёмов");
+    expect(row?.assessment?.reasons).not.toContain("Объём совпадает");
+  });
+
+  it("distinguishes repeated SSD capacity, incompatible capacity and a laptop RAM + SSD configuration", () => {
+    const ssd = product({ name: "Samsung 990 PRO 2 ТБ", brand: "Samsung", model: "990 PRO", category: "SSD", mpn: "" });
+    expect(assessOffer(ssd, offer("SSD Samsung 990 PRO 2ТБ (2TB)"), ssd.name)?.assessment?.group).toBe("match");
+    expect(assessOffer(ssd, offer("SSD Samsung 990 PRO 1/4 ТБ"), ssd.name)).toBeNull();
+    const laptop = product({ name: "Lenovo ThinkPad T14 512 ГБ", category: "Ноутбуки", model: "ThinkPad T14", brand: "Lenovo", mpn: "" });
+    expect(assessOffer(laptop, offer("Lenovo ThinkPad T14 16 ГБ 512 ГБ"), laptop.name)?.assessment?.group).toBe("match");
+  });
+
+  it("matches separated Kyocera article blocks only with exact boundaries", () => {
+    const part = product({ name: "Kyocera 302N494021", brand: "Kyocera", model: "302N494021", mpn: "302N494021", category: "Каталог" });
+    expect(assessOffer(part, offer("Узел Kyocera 302N 494021"), part.name)?.assessment?.group).toBe("match");
+    expect(assessOffer(part, offer("Узел Kyocera 302N 494021X"), part.name)).toBeNull();
+  });
+
   it("matches an explicit original identity but does not claim authenticity", () => {
     const assessed = assessOffer(
       product(),

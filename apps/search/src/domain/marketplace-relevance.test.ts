@@ -31,6 +31,7 @@ describe("marketplace relevance (domain)", () => {
 
   it.each([
     ["Samsung 990 PRO 2TB", "SSD Samsung 990 Pro 2 ТБ NVMe", "strong"],
+    ["Samsung 990 PRO 2TB", "SSD Samsung 990 Pro 1/2/4 ТБ NVMe", "strong"],
     ["Samsung 990 PRO 2TB", "SSD Samsung 990 Pro 1 ТБ NVMe", "drop"],
     ["Samsung 990 PRO 2TB", "SSD Samsung 990 Pro 1ТБ, NVMe", "drop"],
     ["Samsung 990 PRO 2TB", "SSD Samsung 990 Pro (1TB) NVMe", "drop"],
@@ -55,6 +56,8 @@ describe("marketplace relevance (domain)", () => {
   });
 
   it("keeps the short Go model qualifier and drops Legion laptops", () => {
+    expect(assessMarketplaceOfferRelevance("Lenovo Legion Go 2 Z2", undefined, undefined, legionGo).kind).toBe("drop");
+    expect(assessMarketplaceOfferRelevance("Lenovo Legion Go S 32GB", undefined, undefined, legionGo).kind).toBe("drop");
     expect(productIdentityTokens(legionGo).strong).toEqual(expect.arrayContaining(["legion", "go"]));
     expect(
       assessMarketplaceOfferRelevance(
