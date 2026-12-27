@@ -36,6 +36,23 @@ function offer(title: string, overrides: Partial<Offer> = {}): Offer {
 }
 
 describe("offer assessment", () => {
+  it("reviews a choice of capacities even without a requested size and recognizes an equivalent GB label", () => {
+    const drive = product({ name: "Samsung 990 PRO", category: "SSD", brand: "Samsung", model: "990 PRO", mpn: "" });
+    expect(assessOffer(drive, offer("Samsung 990 PRO 1ТБ 2ТБ"), drive.name)?.assessment?.group).toBe("needs_review");
+    expect(assessOffer(drive, offer("Samsung 990 PRO 2TB (2000 GB)"), drive.name + " 2ТБ")?.assessment?.group).toBe("match");
+  });
+
+  it("separates compatible consumables from general alternatives", () => {
+    const row = assessOffer(product(), offer("Картридж совместимый Pantum TL-5120"), product().name);
+    expect(row?.assessment?.compatible).toBe(true);
+    expect(row?.match).toBe("analog");
+  });
+
+  it.each(["стекло для экрана", "накладки на стики", "Gamepad"])("rejects a console name followed by %s", (title) => {
+    const device = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
+    expect(assessOffer(device, offer("Lenovo Legion Go " + title), device.name)).toBeNull();
+  });
+
   it("distinguishes the standalone console from an accessory named after the model", () => {
     const console = product({ name: "Lenovo Legion Go", brand: "Lenovo", model: "Legion Go", category: "Игровые консоли", mpn: "" });
     for (const title of ["Lenovo Legion Go, черный чехол", "Для платы расширения жесткого диска Lenovo Legion Go SSD Аксессуар", "Lenovo Legion Go защитное стекло", "Lenovo Legion Go S 512 ГБ"]) {

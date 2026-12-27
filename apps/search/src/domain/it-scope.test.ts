@@ -33,6 +33,7 @@ function offer(title: string): Offer {
 describe("IT assortment scope", () => {
   it("keeps the handheld but not a Legion laptop, case or tablet", () => {
     const device = productFromQuery("Lenovo Legion Go");
+    expect(isOfferInItScope(device, offer("Lenovo Legion Go, 16/512 ГБ"))).toBe(true);
     expect(isOfferInItScope(device, offer("Игровая консоль Lenovo Legion Go 8APU1 16/512 ГБ"))).toBe(true);
     expect(isOfferInItScope(device, offer("Ноутбук Lenovo Legion 5"))).toBe(false);
     expect(isOfferInItScope(device, offer("Чехол для Lenovo Legion Go"))).toBe(false);

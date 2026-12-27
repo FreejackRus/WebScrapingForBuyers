@@ -132,6 +132,18 @@ vi.mock("entities/analysis", () => ({
 import { OfferTable } from "./index";
 
 describe("OfferTable", () => {
+  it("offers a match selector and opens the review section when explicitly selected", () => {
+    mockTableFilter = { matchGroup: "review" };
+    try {
+      const html = renderToStaticMarkup(<OfferTable />);
+      expect(html).toContain("Все совпадения");
+      expect(html).toContain("Совместимый товар");
+      expect(html).toContain("Альтернативная модель");
+      expect(html).toContain("Требуется проверка");
+      expect(html).toMatch(/<details[^>]*offer-review-group[^>]*open/);
+    } finally { mockTableFilter = undefined; }
+  });
+
   it("opens the internal card instead of jumping to the shop", () => {
     const html = renderToStaticMarkup(<OfferTable />);
     expect(html).toContain("offer-row");
