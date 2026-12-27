@@ -1,10 +1,15 @@
 #!/usr/bin/env node
 // Search quality check: runs eval/search-cases.json against a search service and
 // scores the top rows by server rank. Usage: node scripts/eval-search.mjs [baseUrl] [casesFile]
+// Opt in to 100 sequential searches with: npm run eval:search -- --extended
 import { readFileSync, writeFileSync } from "node:fs";
 
-const base = process.argv[2] ?? process.env.SEARCH_URL ?? "http://localhost:3003";
-const cases = JSON.parse(readFileSync(process.argv[3] ?? new URL("../eval/search-cases.json", import.meta.url), "utf8"));
+const args = process.argv.slice(2);
+const [base = process.env.SEARCH_URL ?? "http://localhost:3003", casesFile] = args.filter((arg) => arg !== "--extended");
+const extended = args.includes("--extended");
+if (extended && casesFile) throw new Error("Choose either a custom cases file or --extended.");
+const cases = JSON.parse(readFileSync(casesFile ?? new URL("../eval/search-cases.json", import.meta.url), "utf8"));
+if (extended) cases.push(...JSON.parse(readFileSync(new URL("../eval/search-cases-extra.json", import.meta.url), "utf8")));
 const TOP = 3;
 const DISTRIBUTORS = new Set(["netlab", "ocs", "merlion", "treolan", "марвел", "servermall", "срвтрейд", "онлайнтрейд", "регард", "хардпрайс", "торгpc"]);
 const isDistributor = (o) => DISTRIBUTORS.has(o.source.toLocaleLowerCase("ru"));
@@ -37,6 +42,7 @@ async function run(c) {
   return {
     query: c.query,
     total: offers.length,
+    marketplaceRows: top.length,
     precision: top.length ? hits.length / top.length : 0,
     distributorRows: topDistributors.length,
     distributorPrecision: topDistributors.length ? distributorHits.length / topDistributors.length : undefined,
@@ -56,11 +62,21 @@ for (const c of cases) {
   for (const line of r.top ?? []) console.log(`      ${line}`);
 }
 const ok = results.filter((r) => !r.error);
+const withMarketplaces = ok.filter((r) => r.marketplaceRows > 0);
+const empty = ok.filter((r) => r.total === 0);
+const emptyWithoutErrors = empty.filter((r) => !r.timedOut && !r.errors.length).length;
 const avg = (f) => (ok.length ? ok.reduce((s, r) => s + f(r), 0) / ok.length : 0);
 const summary = {
   cases: results.length,
   failed: results.length - ok.length,
-  empty: ok.filter((r) => r.total === 0).length,
+  empty: empty.length,
+  emptyWithoutErrors,
+  errors: results.length - ok.length + empty.length - emptyWithoutErrors,
+  marketplaceCases: withMarketplaces.length,
+  marketplaceCoverage: results.length ? +(withMarketplaces.length / results.length).toFixed(3) : 0,
+  marketplacePrecisionOnResults: withMarketplaces.length
+    ? +(withMarketplaces.reduce((sum, r) => sum + r.precision, 0) / withMarketplaces.length).toFixed(3) : null,
+  distributorOnly: ok.length - withMarketplaces.length - empty.length,
   precisionTop3: +avg((r) => r.precision).toFixed(3),
   distributorQueries: ok.filter((r) => r.distributorRows > 0).length,
   distributorPrecisionTop3: (() => {

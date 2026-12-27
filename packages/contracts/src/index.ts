@@ -389,9 +389,20 @@ export interface QualityFailedQuery {
 export interface QualityResult {
   at: string;
   cases: number;
+  /** Historical score including zeroes for cases without marketplace rows. */
   marketplacePrecision: number;
+  /** Mean top-3 precision on non-empty marketplace results. Null if none returned. */
+  marketplacePrecisionOnResults?: number | null;
+  /** Fraction of all queries returning at least one marketplace row. */
+  marketplaceCoverage?: number;
+  marketplaceCases?: number;
+  distributorOnly?: number;
   distributorPrecision: number | null;
+  /** All cases with no rows. New reports split these into errors and emptyWithoutErrors. */
   empty: number;
+  /** No rows and a failed search, unavailable source or unfinished collection. */
+  errors?: number;
+  emptyWithoutErrors?: number;
   inStockShare: number;
   perfect: number;
   failedQueries: QualityFailedQuery[];
