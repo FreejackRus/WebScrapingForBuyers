@@ -22,6 +22,15 @@ describe("compare selection", () => {
 });
 
 describe("CompareDialog", () => {
+  it("never highlights a price for an uncertain card or an alternative even in a tie", () => {
+    const offers: Offer[] = [
+      { ...offer("a", 9000), assessment: { group: "needs_review", reasons: [] } },
+      { ...offer("b", 9000), match: "analog" },
+    ];
+    const html = renderToStaticMarkup(<CompareDialog offers={offers} onClose={() => {}} />);
+    expect(html).not.toContain("compare-lowest");
+    expect(html).toContain("Требуется проверка");
+  });
   it("shows one column per offer and highlights the lowest price", () => {
     const html = renderToStaticMarkup(<CompareDialog offers={[offer("a", 30_000), offer("b", 25_000)]} onClose={() => {}} />);
     expect(html).toContain("Shop a");
