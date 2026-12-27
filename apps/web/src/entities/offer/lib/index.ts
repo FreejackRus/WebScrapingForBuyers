@@ -1,4 +1,4 @@
-import { hasCurrentOfferData, offerAvailabilityStatus, offerMatchGroup, type Offer, type OfferMatchGroup, type OfferTableFilter } from "@peremena/contracts";
+import { hasCurrentOfferData, isCurrentComparableOffer, offerAvailabilityStatus, offerMatchGroup, type Offer, type OfferMatchGroup, type OfferTableFilter } from "@peremena/contracts";
 
 export const matchGroupLabels: Record<OfferMatchGroup, string> = {
   match: "Точное совпадение",
@@ -6,13 +6,6 @@ export const matchGroupLabels: Record<OfferMatchGroup, string> = {
   review: "Требуется проверка",
   compatible: "Совместимый товар",
   alternative: "Альтернативная модель",
-};
-
-export const matchLabels = {
-  exact: "Точное",
-  probable: "Вероятное",
-  analog: "Аналог",
-  doubtful: "Сомнительное",
 };
 
 /** Shown next to a price search marked as implausibly low. */
@@ -108,7 +101,7 @@ export interface ModelGroup {
 export function modelGroups(offers: Offer[]): ModelGroup[] {
   const groups = new Map<string, ModelGroup>();
   for (const offer of offers) {
-    if (!offer.modelKey || offer.demo || offer.priceAnomaly === "too_low" || offer.assessment?.group === "needs_review") continue;
+    if (!offer.modelKey || !isCurrentComparableOffer(offer)) continue;
     const price = offer.unitPrice ?? offer.price;
     const group = groups.get(offer.modelKey);
     if (group) {

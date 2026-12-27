@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 
-import { hasCurrentOfferData, offerAvailabilityStatus, offerChannel, type Offer, type Product, type SearchEvent, type SearchSnapshot, type SourceState } from "@peremena/contracts";
+import { hasCurrentOfferData, offerAvailabilityStatus, offerChannel, offerMatchGroup, type Offer, type Product, type SearchEvent, type SearchSnapshot, type SourceState } from "@peremena/contracts";
 
 import { isUnrequestedConsumablePart } from "../domain/consumable-parts.js";
 import { isOfferInItScope } from "../domain/it-scope.js";
@@ -237,7 +237,7 @@ export class SearchService {
             rejected[reason] = (rejected[reason] ?? 0) + 1;
           });
           const rawFound = rawFoundOf(found);
-          const needsReview = offers.filter((offer) => offer.assessment?.group === "needs_review").length;
+          const needsReview = offers.filter((offer) => offerMatchGroup(offer) === "review").length;
           const diagnosis = [
             ...(rawFound > found.length ? [`Подготовка карточек: ${rawFound - found.length}`] : []),
             ...(found.length > inScope.length ? [`Вне IT-каталога: ${found.length - inScope.length}`] : []),

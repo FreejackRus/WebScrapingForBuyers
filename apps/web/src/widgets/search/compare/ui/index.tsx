@@ -1,8 +1,8 @@
 import { useEffect, type ReactNode } from "react";
-import type { Offer } from "@peremena/contracts";
+import { isCurrentComparableOffer, offerAvailabilityStatus, offerMatchGroup, type Offer } from "@peremena/contracts";
 
 import { MAX_COMPARE, useCompareIds, useCompareStore } from "features/compare";
-import { conditionLabels, matchLabels, titleSpecs, verificationLabels } from "entities/offer";
+import { conditionLabels, matchGroupLabels, titleSpecs, verificationLabels } from "entities/offer";
 import { useSearchStore } from "entities/search";
 import { money } from "shared/lib";
 
@@ -55,15 +55,17 @@ export function compareRows(offers: Offer[]): Array<{ label: string; cells: Reac
     { label: "Условия цены", cells: offers.map((o) => o.priceCondition || "—") },
     { label: "Наличие", cells: offers.map((o) => o.availability || "—") },
     { label: "Состояние", cells: offers.map((o) => conditionLabels[o.condition]) },
-    { label: "Совпадение", cells: offers.map((o) => matchLabels[o.match]) },
+    { label: "Совпадение", cells: offers.map((o) => matchGroupLabels[offerMatchGroup(o)]) },
     { label: "Проверка карточки", cells: offers.map((o) => (o.verification ? `${verificationLabels[o.verification.status]}: ${o.verification.note}` : "Не проверялась")) },
-    { label: "Характеристики", cells: offers.map((o) => titleSpecs(o.title).join(", ") || "—") },
+    { label: "Характеристики", cells: offers.map((o) => offerMatchGroup(o) === "review" ? "Проверьте вариант" : titleSpecs(o.title).join(", ") || "—") },
     { label: "Ссылка", cells: offers.map((o) => <a href={o.url} target="_blank" rel="noreferrer">Открыть</a>) },
   ];
 }
 
 export function CompareDialog({ offers, onClose }: { offers: Offer[]; onClose: () => void }) {
-  const lowest = Math.min(...offers.map((offer) => offer.price));
+  const comparable = offers.filter((offer) => isCurrentComparableOffer(offer) && offerAvailabilityStatus(offer) === "in_stock");
+  const lowest = Math.min(...comparable.map((offer) => offer.price));
+  const highlight = (index: number) => comparable.includes(offers[index]!) && offers[index]!.price === lowest;
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") onClose();
@@ -88,9 +90,9 @@ export function CompareDialog({ offers, onClose }: { offers: Offer[]; onClose: (
                 <tr key={row.label}>
                   <th scope="row">{row.label}</th>
                   {row.cells.map((cell, index) => (
-                    <td key={offers[index]!.id} className={row.label === "Цена" && offers[index]!.price === lowest ? "compare-lowest" : undefined}>
+                    <td key={offers[index]!.id} className={row.label === "Цена" && highlight(index) ? "compare-lowest" : undefined}>
                       {cell}
-                      {row.label === "Цена" && offers[index]!.price === lowest ? <small> — самая низкая</small> : null}
+                      {row.label === "Цена" && highlight(index) ? <small> — самая низкая в наличии</small> : null}
                     </td>
                   ))}
                 </tr>

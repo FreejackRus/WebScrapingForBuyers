@@ -203,7 +203,7 @@ export function OfferTable() {
         {cell("title", (
           <>
             <div className="offer-title">{offer.title}</div>
-            {offer.assessment?.group !== "needs_review" && titleSpecs(offer.title).length ? (
+            {offerMatchGroup(offer) !== "review" && titleSpecs(offer.title).length ? (
               <div className="offer-specs" aria-label="Характеристики из названия">
                 {titleSpecs(offer.title).map((spec) => <span key={spec}>{spec}</span>)}
               </div>
@@ -332,7 +332,7 @@ export function OfferTable() {
               type="button"
               className="ghost"
               title="CSV для Excel: строки текущей вкладки с учётом фильтров"
-              onClick={() => downloadOffersCsv(filtered.filter((offer) => offer.assessment?.group !== "needs_review"), (offer) => matchGroupLabels[offerMatchGroup(offer)], snapshot?.product.name ?? "poisk")}
+              onClick={() => downloadOffersCsv(filtered.filter((offer) => offerMatchGroup(offer) !== "review"), (offer) => matchGroupLabels[offerMatchGroup(offer)], snapshot?.product.name ?? "poisk")}
             >
               Таблица в CSV
             </button>
@@ -469,7 +469,7 @@ export function OfferTable() {
           </span>
         </div>
       )}
-      <div className="table-wrap">
+      {(tableFilter?.matchGroup !== "review" || !reviewRows.length) && <div className="table-wrap">
         <table style={{ minWidth: visible.reduce((sum, column) => sum + widthOf(column.key), 116) }}>
           <colgroup>
             {visible.map((column) => (
@@ -547,7 +547,7 @@ export function OfferTable() {
             )}
           </div>
         )}
-      </div>
+      </div>}
       <CompareBar />
       {reviewRows.length > 0 && (
         <details className="offer-review-group" open={tableFilter?.matchGroup === "review"}>

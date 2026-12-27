@@ -1,4 +1,4 @@
-import { hasCurrentOfferData, offerAvailabilityStatus, type AnalysisContext } from "@peremena/contracts";
+import { hasCurrentOfferData, offerAvailabilityStatus, offerMatchGroup, type AnalysisContext } from "@peremena/contracts";
 import { routeProcurementDialogue, filterOffers } from "./procurement-dialogue.js";
 import { groundedNarrator } from "./grounded-narrator.js";
 import { NarrationError } from "../domain/narration-error.js";
@@ -123,8 +123,8 @@ function historyOf(options: AnalyzeOptions): { history?: ChatTurn[] } {
 
 /** What the copilot may say about the open table; computed here, never by the model. */
 function tableFacts(offers: Offer[]): string[] {
-  const review = offers.filter((offer) => offer.assessment?.group === "needs_review");
-  const primary = offers.filter((offer) => offer.assessment?.group !== "needs_review");
+  const review = offers.filter((offer) => offerMatchGroup(offer) === "review");
+  const primary = offers.filter((offer) => offerMatchGroup(offer) !== "review");
   const real = primary.filter((offer) => !offer.demo && hasCurrentOfferData(offer) && offer.priceAnomaly !== "too_low");
   const inStock = real.filter((offer) => offerAvailabilityStatus(offer) === "in_stock");
   const unknown = real.filter((offer) => /неизвестн|уточн/i.test(offer.availability));
@@ -304,8 +304,8 @@ async function analyzeSnapshotRaw(
 ): Promise<AnalysisResult> {
   const incoming = [...snapshot.offers];
   const hasAssessedOffers = incoming.some((offer) => offer.assessment != null);
-  const decisionIncoming = incoming.filter((offer) => offer.assessment?.group !== "needs_review");
-  const reviewOffers = incoming.filter((offer) => offer.assessment?.group === "needs_review");
+  const decisionIncoming = incoming.filter((offer) => offerMatchGroup(offer) !== "review");
+  const reviewOffers = incoming.filter((offer) => offerMatchGroup(offer) === "review");
   const realCount = decisionIncoming.filter((offer) => !offer.demo).length;
   const normalized = prompt.toLocaleLowerCase("ru");
   const searchQuery = extractSearchQuery(prompt);

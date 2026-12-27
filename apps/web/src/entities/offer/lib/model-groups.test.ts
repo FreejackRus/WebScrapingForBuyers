@@ -7,7 +7,7 @@ describe("modelGroups", () => {
   const row = (id: string, modelKey: string | undefined, price: number, extra: Partial<Offer> = {}): Offer => ({
     id, source: "Ozon", seller: "Ozon", title: id, price, priceCondition: "", currency: "RUB", availability: "В наличии",
     condition: "new", match: "probable", url: "https://example.test", fetchedAt: "2026-10-28T10:00:00Z", demo: false,
-    ...(modelKey ? { modelKey } : {}), ...extra,
+    assessment: { group: "match", reasons: [] }, ...(modelKey ? { modelKey } : {}), ...extra,
   });
 
   it("lists the models largest first with the lowest per-unit price", () => {

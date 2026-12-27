@@ -4,7 +4,6 @@ export {
   filterOffers,
   groupSameOffers,
   offerGroupKey,
-  matchLabels,
   matchGroupLabels,
   modelGroups,
   nextOfferSort,

@@ -276,7 +276,7 @@ export function assessOffer(
     if (hasExtraVariantSuffix(product, offer.title.toLowerCase())) return reject("identity");
     // A case can be named after the console. Keep bundles such as «консоль с чехлом».
     const mainItem = offer.title.split(/\s+(?:с|в комплекте с|with)\s+|\s*\+\s*/iu, 1)[0]!;
-    if (/(?:чех(?:ол|л)|стекл|пл[её]нк|аксессуар|наклейк|накладк|сумк|док-?станци|коннектор|геймпад|\b(?:case|cover|gamepad|dock|skin)\b)/iu.test(mainItem)) return reject("part");
+    if (ACCESSORY.test(mainItem) || /(?:стекл|кейс|аксессуар|наклейк|накладк|сумк|док[\s-]?станци|коннектор|геймпад|\b(?:case|cover|gamepad|dock|skin)\b)/iu.test(mainItem)) return reject("part");
   }
   // A compatible model can also be copied into the part's article field.
   if (KEYBOARD_PART.test(offer.title) && !KEYBOARD_PART.test(query) && !KEYBOARD_PART.test(product.name)) {

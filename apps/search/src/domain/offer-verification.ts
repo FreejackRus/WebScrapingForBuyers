@@ -45,7 +45,8 @@ export function applyCardFacts(offer: Offer, facts: CardFacts, product: Product,
     return result ? [result] : [];
   });
   const confirmsModel = assessed.some((row) => row.assessment?.group === "match");
-  const assessment = assessed.at(-1)?.assessment;
+  const card = assessed.at(-1);
+  const assessment = card?.assessment;
   if (assessment?.group === "needs_review") {
     return {
       ...offer,
@@ -66,6 +67,8 @@ export function applyCardFacts(offer: Offer, facts: CardFacts, product: Product,
     ? Math.round(facts.price) : undefined;
   const checked: Offer = {
     ...offer,
+    ...(assessment && (card?.match === "analog" || assessment.compatible)
+      ? { match: card.match, assessment } : {}),
     ...(facts.available === true ? {
       availability: "В наличии (по карточке)",
       availabilityStatus: "in_stock" as const,
